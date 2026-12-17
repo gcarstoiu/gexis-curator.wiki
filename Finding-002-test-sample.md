@@ -73,3 +73,7 @@ Not checked:
 3. Multi-disc matching can't be measured with this source. It needs another source of test data.
 4. MusicBrainz's licence link doesn't always match what the download source states. So where the archive states a licence, only albums where both agree are kept, and the list records who states each album's licence.
 5. Without the per-artist cap, one artist would make up about a third of the sample, and the accuracy figure would largely measure that artist's uploads.
+
+## Addendum, 17 December 2026
+
+Album 33, Kellee Maize's *Age of Feminine*, left the sample: its files' own tags state CC BY-NC-ND 3.0. Glenn Brown's *3 Crows and the Moon* replaced it. It was found by this finding's method, unchanged, run on the licence addresses listed above as not checked, and passed the same checks ([0052](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0052-sample-album-replaced)). The figures above describe the sample as first drawn.

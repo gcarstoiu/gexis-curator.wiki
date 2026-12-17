@@ -57,6 +57,7 @@ George's decisions are short records, paraphrased in the intent of what he said.
 | [0049](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0049-lyrics-off-until-turned-on) | 2026-12-17 | Lyrics off until the user turns them on (LRCLIB states no licence); gaps filled and plain upgraded to synced, synced never touched; no LRCLIB registration for now; instrumental remembered, over 20,000 characters skipped (Claude's calls) |
 | [0050](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0050-documents-on-the-wiki) | 2026-12-17 | Every Markdown document but the READMEs moves to the wiki, the roadmap carrying the phases; CLAUDE.md stays as a pointer; the contract test reads a CI clone of the wiki |
 | [0051](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0051-look-ups-for-chosen-albums) | 2026-12-17 | Look up… for chosen albums (done again, joining a run in progress) and Running now for every job, after George's rc.6 findings (Claude's calls on how) |
+| [0052](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0052-sample-album-replaced) | 2026-12-17 | Album 33 of the test sample (files tagged CC BY-NC-ND) replaced by Glenn Brown's *3 Crows and the Moon*, found by Finding 002's method on the licence addresses it left out; every rule unchanged (George chose to replace; how, Claude's call) |
 
 ## Technical log (Claude)
 
