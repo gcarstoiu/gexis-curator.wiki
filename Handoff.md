@@ -47,6 +47,11 @@ The phases are in [Roadmap](https://github.com/gcarstoiu/gexis-curator/wiki/Road
 4. Look-ups for a selection of albums: "Look up…" in the Library's selection bar and album panel. Chosen albums are done again, and join a run in progress (Claude's calls, [0051](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0051-look-ups-for-chosen-albums)).
 - Release candidate 6 comes once all of them are built. It also carries #52, the fixes from his check of rc.5: the page held still behind sheets, and the phone's bottom band, unconfirmed until he checks it on his phone.
 
+**Release candidate 7** was tagged on 17 December 2026 (327f688) with those fixes, for George's test on Unraid. The same day:
+
+- George chose to replace album 33 of the test sample, whose files state CC BY-NC-ND: [0052](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0052-sample-album-replaced), #79. The second run's files are in `~/projects/scratch/curator-replace33`.
+- George asked for filters in the Library that Look up can then act on, an Artists view with pictures and a page per artist, and Look up for a whole artist. He chose conditions saved by name, with many fields (folder and covers among them), and an artist page listing its albums in the library and then the rest of its discography from MusicBrainz. Drawn on the canvas page "Filters and artists" (version 127); the field list, the layout and how conditions combine are Claude's calls, waiting for his review before building. The decision is recorded as 0053 once he has looked.
+
 **Phase 18 (`ph-first-release`)** started on 16 December 2026 as Phase 12, beside Phase 11, at George's request: everything that doesn't need the mirror. Done so far:
 
 - the library settings ([0037](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0037-libraries-changed-through-sheets)), in which a clean copy's duplicate tracks were found and fixed;
