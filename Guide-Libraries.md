@@ -14,6 +14,17 @@ A library is one music folder and how the curator treats it. All its settings ar
 - Albums already written stay as they are.
 - Put back returns each album the way it was written: a copy is removed, and an album changed in place gets back what it had.
 
+## Watched folder
+
+A library cleaned in place can watch a folder for new music, such as where downloads or rips land: **Watched folder** in its settings. The folder must be inside a mounted folder, outside every library's, and writable. The curator looks there every minute, 5 minutes, 15 minutes or hour (5 at first).
+
+- A new album is checked and matched once its files have stopped changing for 2 minutes, and its folder's listing hasn't changed for 2 minutes either, so a copy still under way is left alone.
+- A sure match waits in the preview, or is applied, as Settings → Matching says. The others wait in Review.
+- Applied, the album is tagged and moved into the library's folder by its names, players and ID3 version. The emptied folder is removed; the watched folder itself never is. **Put back** moves it back and returns its tags.
+- Until then it stays in the watched folder. So does an album whose folder already exists in the library: it is never merged.
+- The watched folder shows in the library picker as **Incoming for** the library, with its own Home, Review and preview; the library's Home lists its new albums among the to-dos.
+- Turning it off leaves the albums there as they are and drops what waits for them. It is refused while an album moved in can still be put back.
+
 ## Folder and file names
 
 The names follow a pattern of fields. The default is:

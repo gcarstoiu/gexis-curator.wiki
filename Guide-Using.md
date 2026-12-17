@@ -8,20 +8,15 @@ The curator works in four steps: check, match, review, apply. The Library page s
 
 ## Home
 
-Home shows the library and its health, from the last check:
+Home shows how the library stands now, from the last check:
 
-- **Health:** five figures, each full when all is well:
-  - albums fully tagged;
-  - albums identified on MusicBrainz;
-  - albums with a front cover;
-  - albums in one folder;
-  - files that can be read.
-
-  Each says what changed since the check before. Where the preview would improve one, it says what it becomes once the preview is applied.
-- **To do:** what waits in the preview and in review, albums to try again, albums a match would take, and what only a person can fix: albums without any tags, albums split across folders, files that can't be read. Each has its button.
-- **Upkeep:** what isn't about albums: the AcoustID key, plugin updates from the catalogue, and the space undo records use.
-- **Latest changes:** the library's last checks, matches, applies, put-backs and edits.
+- **The library:** how many albums and tracks, how many hours of music, its size on disk, and how much is lossless and hi-res (more than 16 bits or above 48 kHz). Below, its facts: formats, sample rates, bit depths and the bit rates of lossy tracks, tempo, keys, moods, lyrics, covers and artist pictures, and the decades of its albums. A bar, a column or a mood opens the Library with the albums it counts. Tempo, keys, moods, bit rates and old tags count once the check has read a file since updating to 0.1.0-rc.10.
+- **Now:** every job running, with how far it has got, and the watched folder, if the library has one.
+- **To do:** what waits in the preview and in review, new albums in the watched folder, albums to try again, albums a match would take, and what only a person can fix: albums without any tags, albums split across folders, files that can't be read. Then what isn't about albums: the AcoustID key, plugin updates from the catalogue, and the space undo records use. Each opens what it needs.
+- **Health:** how many albums pass every check, and each check with how many albums it lists. A check opens its section of the report below.
 - **The health report:** one line per check that found something, folded. Each opens on its albums and their buttons. Plugins can add checks of their own.
+
+On a phone, Now, To do and Health come first.
 
 ## Library
 
@@ -30,10 +25,11 @@ The **Library** page lists every album of the library shown, as the last check r
 - **Views:** Albums, Artists, Genres, Years (by decade) and Folders, as they sit on disk. Each but Artists shows covers or a list; the list's Album, Artist and Year headings sort it too.
 - **Sort:** artist then year, album title, newest or oldest first, or recently added.
 - **Search:** one box searches album and artist names, genres, folders, track titles and file names, in the whole library. An album found by a track or a file says which, such as "Track 3: Neon".
-- **Filters:** **+ Add a condition** narrows the albums shown by what they are (artist, album artist, title, genre, year, folder, format, lossless or lossy, number of tracks, when added: in the last so many minutes, hours, days or weeks, or longer ago than that), by what the curator did (matched, cover, lyrics, tempo, key and moods, artist picture, changed by the curator), or by a section of the health report. Every condition must hold; a condition with several values takes any of them. A chip opens its condition to change it, and its × removes it. **Save as…** keeps the conditions under a name in the **Filters** menu of every library, where they can be renamed or deleted; a folder condition only finds albums in the library it was made in. **Look up these…** looks up the albums shown, as Look up… does for chosen ones. Lyrics, tempo, key, moods and hi-res come from the files themselves: the first check after updating to 0.1.0-rc.8 or later reads every file once more to learn them.
+- **Filters:** **+ Add a condition** narrows the albums shown by what they are (artist, album artist, title, genre, year, folder, format, lossless or lossy, number of tracks, when added: in the last so many minutes, hours, days or weeks, or longer ago than that, and old tags), by their sound (sample rate, bit depth, bit rate, tempo, key and mood: an album counts when one of its tracks does), by what the curator did (matched, cover, lyrics, tempo, key and moods, artist picture, changed by the curator), or by a section of the health report. Every condition must hold; a condition with several values takes any of them. A chip opens its condition to change it, and its × removes it. **Save as…** keeps the conditions under a name in the **Filters** menu of every library, where they can be renamed or deleted; a folder condition only finds albums in the library it was made in. **Look up these…** looks up the albums shown, as Look up… does for chosen ones. Lyrics, tempo, key, moods and hi-res come from the files themselves: the first check after updating to 0.1.0-rc.8 or later reads every file once more to learn them.
 - **Artists:** each album artist with its picture, else its initials, and how many albums it has. With a filter on, only artists with an album it shows. An artist opens its page: its picture, facts, links, biography and credits; how far its albums have got (matched, covers, lyrics, sound); its albums here and the compilations it is on as a track artist; then the rest of its discography from MusicBrainz, asked when the page opens, of the release types chosen with **Release types…** there or in Settings → Libraries (albums, EPs, live albums and compilations at first). **Look up…** there looks up the whole artist: its albums and the artist itself. **Select albums** chooses its albums, to edit them together.
-- **An album** opens beside the list, or in its place on a phone. It shows its cover, what matching made of it, its folder and its tracks. Its buttons depend on that: Open in Review, Open the preview, Match it, or Match again.
-- **Select** picks several albums. **Match again** matches exactly those, after a sheet saying how many and roughly how long. Anything they wait with in review or the preview is replaced. **Look up…** does again for them what is ticked: matching, tempo, key, moods and styles, lyrics, their artists' pictures, and **File and folder names**, which renames their files by the library's names. What it finds waits in the preview. **Edit together** changes their album artist, genre or year.
+- **An album** opens beside the list, or in its place on a phone. It shows its cover, what matching made of it, its release, its folder, its sound (format, bit depth and sample rate, bit rate; the range of its tempos, its moods and how many tracks have lyrics) and its tracks, each with its tempo, key, moods and whether it has synced (S) or plain (P) lyrics. A track opens on every tag it has, its audio and loudness, the old tags other programs left, and its lyrics; **Edit this track** opens Edit there. Its buttons depend on what matching made of it: Open in Review, Open the preview, Match it, or Match again.
+- **Select** picks several albums. **Match again** matches exactly those, after a sheet saying how many and roughly how long. Anything they wait with in review or the preview is replaced. **Look up…** does again for them what is ticked: matching, tempo, key, moods and styles, lyrics, their artists' pictures, **File and folder names**, which renames their files by the library's names, and **Old tags**, which clears tags other programs left that no player uses. What it finds waits in the preview.
+- **Old tags** lists each such tag in the chosen albums, with how many files have it and what one holds, all ticked: rip logs, old IDs, tagging dates, an ID3 comment under a description of its own such as iTunNORM. Untick any to keep them; what you keep starts unticked the next time. Only tags the curator doesn't read are listed: titles, artists, lyrics, moods, loudness, MusicBrainz IDs and the rest are never removed here. The preview shows each tag going; **Put back** returns them. **Edit together** changes their album artist, genre or year.
 
 ## Edit
 
@@ -43,13 +39,11 @@ The **Library** page lists every album of the library shown, as the last check r
 - **Release:** label, catalogue number, barcode, release date, first release date, country, format, release type, status, language, script, disambiguation, ASIN, and whether it is part of a compilation. A date is typed as a year (2012), or with its month (2012-05) and day (2012-05-04). A month or day needs its year.
 - **More:** album artist for sorting, grouping, comments, copyright and web address, written on every track.
 - **Identifiers:** the MusicBrainz release, release group and album artist, with a link to the release. They aren't typed: they change by choosing a release, with Match again or a pasted link in Review.
-- **Each track:** disc, number, title and artist. Three quick fills number the tracks in file order, take titles from the file names, or put the album artist on every track. The arrow at the end of a track opens every other tag of it:
-  - artist for sorting, tracks on the disc, discs;
-  - composer and composer for sorting, lyricist, arranger;
-  - disc title, subtitle;
-  - BPM, key, mood, ISRC and lyrics.
-
-  Below them is what is shown but not edited: the audio (format, length, bitrate, sample rate, bit depth, channels, size), loudness values, the MusicBrainz recording, the AcoustID, and tags other programs wrote under names the curator doesn't know.
+- **Each track:** disc, number, title and artist, and below them its tempo (BPM), key, moods and lyrics. Three quick fills number the tracks in file order, take titles from the file names, or put the album artist on every track.
+  - **Key** opens the 24 keys, written as players read them: m for minor, such as Am; **No key** clears it.
+  - **Moods** are chips: × removes one, and typing adds one, with the moods the sound analysis uses offered. Several moods are written as values of their own, as the analysis writes them; so are several genres typed with a semicolon between them.
+  - **Lyrics** opens an editor. Synced lyrics start each line with its time, [00:12.40]; **Remove the times** makes them plain. Applied, they go in the track's lyrics tag and in a `.lrc` (synced) or `.txt` (plain) file beside it, made only where no such file is there already.
+  - **All tags** opens every other tag of the track: artist for sorting, tracks on the disc, discs; composer and composer for sorting, lyricist, arranger; disc title, subtitle; ISRC. Below them is what is shown but not edited: the audio (format, length, bitrate, sample rate, bit depth, channels, size), loudness values, the MusicBrainz recording, the AcoustID, and old tags other programs wrote under names the curator doesn't know.
 
 The Library page shows an album's release beside its tracks: label, catalogue number, release date and country, first release, format, barcode, with a link to the release on MusicBrainz.
 - **The cover:** choose an image from the mounted folders, starting at the album's own, or upload one from this device. JPEG and PNG only. It is embedded in every file and saved as `cover.jpg` (or `cover.png`); the original stays where it is.
