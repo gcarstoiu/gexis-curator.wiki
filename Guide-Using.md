@@ -27,10 +27,11 @@ Home shows the library and its health, from the last check:
 
 The **Library** page lists every album of the library shown, as the last check read it.
 
-- **Views:** Albums, By artist, By genre, By year (by decade) and Folders, as they sit on disk. Each shows covers or a list; the list's Album, Artist and Year headings sort it too.
+- **Views:** Albums, Artists, Genres, Years (by decade) and Folders, as they sit on disk. Each but Artists shows covers or a list; the list's Album, Artist and Year headings sort it too.
 - **Sort:** artist then year, album title, newest or oldest first, or recently added.
 - **Search:** one box searches album and artist names, genres, folders, track titles and file names, in the whole library. An album found by a track or a file says which, such as "Track 3: Neon".
-- **Filters:** albums not matched yet (their files don't name a MusicBrainz release), and albums without a cover.
+- **Filters:** **+ Add a condition** narrows the albums shown by what they are (artist, album artist, title, genre, year, folder, format, lossless or lossy, number of tracks, when added), by what the curator did (matched, cover, lyrics, tempo, key and moods, artist picture, changed by the curator), or by a section of the health report. Every condition must hold; a condition with several values takes any of them. A chip opens its condition to change it, and its × removes it. **Save as…** keeps the conditions under a name in the **Filters** menu of every library, where they can be renamed or deleted; a folder condition only finds albums in the library it was made in. **Look up these…** looks up the albums shown, as Look up… does for chosen ones. Lyrics, tempo, key, moods and hi-res come from the files themselves: the first check after updating to 0.1.0-rc.8 or later reads every file once more to learn them.
+- **Artists:** each album artist with its picture, else its initials, and how many albums it has. With a filter on, only artists with an album it shows. An artist opens its page: its picture, facts, links, biography and credits; how far its albums have got (matched, covers, lyrics, sound); its albums here and the compilations it is on as a track artist; then the rest of its discography from MusicBrainz, without bootlegs, asked when the page opens. **Look up…** there looks up the whole artist: its albums and the artist itself. **Select albums** chooses its albums, to edit them together.
 - **An album** opens beside the list, or in its place on a phone. It shows its cover, what matching made of it, its folder and its tracks. Its buttons depend on that: Open in Review, Open the preview, Match it, or Match again.
 - **Select** picks several albums. **Match again** matches exactly those, after a sheet saying how many and roughly how long. Anything they wait with in review or the preview is replaced. **Edit together** changes their album artist, genre or year.
 
@@ -138,7 +139,7 @@ Each picture and text comes from the first source in **Settings → Services and
 - `fanart.jpg`, a background, when one was found;
 - `artist.nfo`, with the biography and its credits, read by Jellyfin and Lyrion's Music & Artist Information plugin.
 
-A file already there is never replaced. On the Library page's **By artist** view, an artist's name opens its picture, facts, biography and credits, and **Put back** removes what the curator wrote, each file only while it is unchanged. Gexis Player shows its own picture sources first, so a picture written here shows there only for artists they lack.
+A file already there is never replaced. On the Library page's **Artists** view, an artist opens its page with its picture, facts, biography and credits, and **Put back** removes what the curator wrote, each file only while it is unchanged. Gexis Player shows its own picture sources first, so a picture written here shows there only for artists they lack.
 
 ## Tempo, key, moods and styles
 
