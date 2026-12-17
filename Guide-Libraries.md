@@ -47,6 +47,8 @@ Tags are written so that every ticked player reads them: Gexis Player, Lyrion, J
 
 ## Several libraries
 
+**Artist pages**, below the libraries, sets the release types an artist's page lists from MusicBrainz, for every library: albums, EPs, singles, broadcasts or other, and those that are also live, compilations, soundtracks, remixes, DJ-mixes, mixtapes, demos, spoken word or field recordings. A release shows when its type and everything else it is are ticked, so a live album needs Albums and Live. **Unofficial releases too** adds those that came out only as bootlegs, promotions or pseudo-releases. Albums, EPs, Live and Compilations are ticked at first.
+
 **Add a library** is on Home and in Settings → Libraries. It asks for the same choices as first start. The new library is shown at once, and nothing is read until it is checked.
 
 With two libraries or more, the library card at the foot of the side menu picks the one that Home, Library, Review, Preview and Jobs show. Picking one reads or writes nothing.
