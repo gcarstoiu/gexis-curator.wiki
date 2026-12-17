@@ -1,6 +1,6 @@
 # Settings inventory
 
-Every setting the curator has, and its default. Defaults need George's go-ahead ([Working rules](https://github.com/gcarstoiu/gexis-curator/wiki/Working-rules)). Claude proposes a row, and adds it here only once George has confirmed the default. Started in Phase 1, 14 December 2026. How each setting appears on screen is Phase 2's design.
+Every setting the curator has, and its default. Defaults need George's go-ahead ([Working rules](https://github.com/gcarstoiu/gexis-curator/blob/main/CLAUDE.md)). Claude proposes a row, and adds it here only once George has confirmed the default. Started in Phase 1, 14 December 2026. How each setting appears on screen is Phase 2's design.
 
 | Setting | Scope | Default | Confirmed |
 | --- | --- | --- | --- |

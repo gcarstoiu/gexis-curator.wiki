@@ -3,6 +3,7 @@
 - **Date:** 2026-12-17
 - **Decided by:** George (paraphrased, not his exact words), in Claude Code
 - **Status:** Accepted
+- **Amended by:** [0054](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0054-working-documents-back-in-the-repository): the working documents are back in the repository
 - **Amends:** [0009](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0009-roles-and-working-agreement) (the documents kept in the repository) and [0013](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0013-roadmap-in-repo) (the roadmap in the repository)
 
 ## Decision

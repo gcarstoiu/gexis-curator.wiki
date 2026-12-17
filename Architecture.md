@@ -1,6 +1,6 @@
 # Architecture
 
-How the curator is built: the technical decisions of Phase 1 (`ph-architecture`), with the reasoning and the evidence for each. Each also has one line in the [technical log](https://github.com/gcarstoiu/gexis-curator/wiki/Decisions). What users see and how their files are written still need George's go-ahead ([Working rules](https://github.com/gcarstoiu/gexis-curator/wiki/Working-rules)).
+How the curator is built: the technical decisions of Phase 1 (`ph-architecture`), with the reasoning and the evidence for each. Each also has one line in the [technical log](https://github.com/gcarstoiu/gexis-curator/wiki/Decisions). What users see and how their files are written still need George's go-ahead ([Working rules](https://github.com/gcarstoiu/gexis-curator/blob/main/CLAUDE.md)).
 
 ## 1. How beets runs: one worker process per library
 
@@ -276,7 +276,7 @@ Checked on 14 December 2026:
 
 ## 6. The plugin contract
 
-Version 0, a draft, is in [Plugin contract](https://github.com/gcarstoiu/gexis-curator/wiki/Plugin-contract). It follows the approach in [Development](https://github.com/gcarstoiu/gexis-curator/wiki/Development#plugins) and Gexis Player's contract:
+Version 0, a draft, is in [Plugin contract](https://github.com/gcarstoiu/gexis-curator/wiki/Plugin-contract). It follows the approach in [Development](https://github.com/gcarstoiu/gexis-curator/blob/main/docs/DEVELOPMENT.md#plugins) and Gexis Player's contract:
 
 - **Plugins propose and never write.** Their requests go through the service's limiter, to hosts they name in their manifest.
 - **Two forms:** `python` runs in the workers; `container` is called over HTTP.

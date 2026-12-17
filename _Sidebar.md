@@ -18,13 +18,5 @@
 - [Findings](https://github.com/gcarstoiu/gexis-curator/wiki/Findings)
 - [Research](https://github.com/gcarstoiu/gexis-curator/wiki/Research-2026-12-13-planning-research)
 
-**Working on it**
-- [Working rules](https://github.com/gcarstoiu/gexis-curator/wiki/Working-rules)
-- [Development](https://github.com/gcarstoiu/gexis-curator/wiki/Development)
-- [Handoff](https://github.com/gcarstoiu/gexis-curator/wiki/Handoff)
-- [Lessons](https://github.com/gcarstoiu/gexis-curator/wiki/Lessons)
-- [To-do](https://github.com/gcarstoiu/gexis-curator/wiki/To-do)
-- [Weekly review](https://github.com/gcarstoiu/gexis-curator/wiki/Weekly-review)
-
 **About**
 - [Third-party](https://github.com/gcarstoiu/gexis-curator/wiki/Third-party)

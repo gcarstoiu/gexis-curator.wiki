@@ -14,7 +14,7 @@ George set this in Claude Code on 13 December 2026, when he asked for the phase 
 
 ## Consequences
 
-- The curator has its own plugin contract, drafted in Phase 1 and frozen before the first release ([Development](https://github.com/gcarstoiu/gexis-curator/wiki/Development#plugins)).
+- The curator has its own plugin contract, drafted in Phase 1 and frozen before the first release ([Development](https://github.com/gcarstoiu/gexis-curator/blob/main/docs/DEVELOPMENT.md#plugins)).
 - The first release's own sources and player profiles are written as plugins.
 - Roadmap outcomes M17 and M18 are Must.
 - A catalogue phase comes before the contract is frozen, so the plugins that prove the contract are installed from it.

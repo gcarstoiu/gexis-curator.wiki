@@ -2,7 +2,7 @@
 
 The service is one Docker install with one web interface. It cleans, tags and organises a large music library with minimal supervision, so that any player shows complete, consistent information: Gexis Player, Lyrion, Navidrome, Jellyfin, Plex or Kodi.
 
-How the work towards the first release is split into phases, and how each phase lands. Roles and what needs George's go-ahead: [Working rules](https://github.com/gcarstoiu/gexis-curator/wiki/Working-rules) and [0009](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0009-roles-and-working-agreement). Scope: [Outcomes](#outcomes). The approach follows [Gexis Player's](https://github.com/gcarstoiu/gexis-player/blob/main/docs/DEVELOPMENT.md), adapted.
+How the work towards the first release is split into phases, and how each phase lands. Roles and what needs George's go-ahead: [Working rules](https://github.com/gcarstoiu/gexis-curator/blob/main/CLAUDE.md) and [0009](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0009-roles-and-working-agreement). Scope: [Outcomes](#outcomes). The approach follows [Gexis Player's](https://github.com/gcarstoiu/gexis-player/blob/main/docs/DEVELOPMENT.md), adapted.
 
 **Status:** accepted on 13 December 2026 ([#2](https://github.com/gcarstoiu/gexis-curator/pull/2)). Phase 0 started the same day, on George's go-ahead.
 
@@ -59,7 +59,7 @@ Nothing planned between the first release and the phases below.
 - **Ordered by what cannot be added later.** Undo has to exist before the first write, the plugin contract before features are built on it, and measured accuracy before anything is applied automatically. Screens and wording can change at any time.
 - **Each phase has an ID** (`ph-…`) that never changes. Other documents refer to a phase by its ID. Numbers follow the order: a phase that comes later has a higher number. Closed phases keep their numbers, and a number left behind is not reused.
 - **A phase is done when every acceptance criterion can be shown** through "How to check" steps George follows, not when the code looks finished. Criteria marked *draft* are settled with George when the phase starts.
-- **One phase at a time**, started on George's go-ahead. [Handoff](https://github.com/gcarstoiu/gexis-curator/wiki/Handoff) names the phase in progress and what is left.
+- **One phase at a time**, started on George's go-ahead. [Handoff](https://github.com/gcarstoiu/gexis-curator/blob/main/HANDOFF.md) names the phase in progress and what is left.
 - **One change per pull request**, each leaving `main` working. George sees a change running before it is released.
 - **Findings** record what a measurement or a code reading returned, with its scope and method, apart from conclusions: one wiki page each, `Finding-NNN-title`, numbered, listed in [Findings](https://github.com/gcarstoiu/gexis-curator/wiki/Findings).
 - **A settings inventory** lists every setting and its default. Claude proposes a row and adds it only after George confirms, since defaults need his go-ahead. It starts in Phase 1.

@@ -25,15 +25,6 @@ A self-hosted service that identifies, tags and organises a music library, so th
 - [Findings](https://github.com/gcarstoiu/gexis-curator/wiki/Findings) — what measurements and code readings returned, numbered.
 - [Planning research, 13 December 2026](https://github.com/gcarstoiu/gexis-curator/wiki/Research-2026-12-13-planning-research) — evidence gathered during planning: tools, limits, estimates.
 
-## Working on it
-
-- [Working rules](https://github.com/gcarstoiu/gexis-curator/wiki/Working-rules) — working rules for Claude sessions.
-- [Development](https://github.com/gcarstoiu/gexis-curator/wiki/Development) — the plugin approach and the test tiers.
-- [Handoff](https://github.com/gcarstoiu/gexis-curator/wiki/Handoff) — where the project stands now and what comes next.
-- [Lessons](https://github.com/gcarstoiu/gexis-curator/wiki/Lessons) — mistakes and dead ends, so they are not repeated.
-- [To-do](https://github.com/gcarstoiu/gexis-curator/wiki/To-do) — open tasks, split between George and Claude.
-- [Weekly review](https://github.com/gcarstoiu/gexis-curator/wiki/Weekly-review) — the weekly review checklist.
-
 ## About
 
 - [Third-party](https://github.com/gcarstoiu/gexis-curator/wiki/Third-party) — every third-party component, its licence, and its compatibility with GPL-3.0.
