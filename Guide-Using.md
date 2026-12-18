@@ -4,7 +4,7 @@ The curator works in four steps: check, match, review, apply. The Library page s
 
 ## Check the library
 
-**Check the library**, at the top of Home (**Check again** once it has been checked), reads every file's tags, covers and folder, and writes the health report. It changes no file. Later checks read only what is new or changed.
+**Check the library**, at the top of Home (**Check again** once it has been checked), reads every file's tags, covers and folder, and writes the health report. It changes no file. Later checks read only what is new or changed, unless an update keeps more about each file: the next check then reads those files once more, and **Check again** says how many.
 
 ## Home
 
@@ -13,7 +13,7 @@ Home shows how the library stands now, from the last check:
 - **The library:** how many albums and tracks, how many hours of music, its size on disk, and how much is lossless and hi-res (more than 16 bits or above 48 kHz). Below, its facts: formats, sample rates, bit depths and the bit rates of lossy tracks, tempo, keys, moods, lyrics, covers and artist pictures, and the decades of its albums. A bar, a column or a mood opens the Library with the albums it counts. Tempo, keys, moods, bit rates and old tags count once the check has read a file since updating to 0.1.0-rc.10.
 - **Now:** every job running, with how far it has got, and the watched folder, if the library has one.
 - **To do:** what waits in the preview and in review, new albums in the watched folder, albums to try again, albums a match would take, and what only a person can fix: albums without any tags, albums split across folders, files that can't be read. Then what isn't about albums: the AcoustID key, plugin updates from the catalogue, and the space undo records use. Each opens what it needs.
-- **Health:** how many albums pass every check, and each check with how many albums it lists. A check opens its section of the report below.
+- **Health:** how many albums pass every check, and each check, named after the albums it lists, with how many it found, or "none". A check that found something has an amber dot and opens its section of the report below.
 - **The health report:** one line per check that found something, folded. Each opens on its albums and their buttons. Plugins can add checks of their own.
 
 On a phone, Now, To do and Health come first.
@@ -60,12 +60,12 @@ An album with a file that can't be read can't be edited until that file is set a
 Each finding of the health report, on Home, has a button for what can be done about it.
 
 - **Edit:** for an album with tags missing or disagreeing, track numbers missing or shared, or no release found by matching.
-- **Without MusicBrainz IDs:** **Match it** for an album not matched yet, **Open in Review** for one that waits there, **Edit** otherwise.
-- **Without a front cover:** **Add a cover** opens Edit at the album's folder.
-- **Split across folders:** **Put together** asks which folder the album goes into. When the preview is applied, the other folders' files move there. A file whose name is taken is kept as "name (2)". A folder emptied by the move is removed only if nothing else is in it. Not in a library that builds a clean copy: its originals are never moved. Matched to the same release, the parts land in one folder of the copy.
-- **Files that can't be read:** **Choose** between two things.
+- **Albums without MusicBrainz IDs:** **Match it** for an album not matched yet, **Open in Review** for one that waits there, **Edit** otherwise.
+- **Albums without a front cover:** **Add a cover** opens Edit at the album's folder.
+- **Albums split across folders:** **Put together** asks which folder the album goes into. When the preview is applied, the other folders' files move there. A file whose name is taken is kept as "name (2)". A folder emptied by the move is removed only if nothing else is in it. Not in a library that builds a clean copy: its originals are never moved. Matched to the same release, the parts land in one folder of the copy.
+- **Albums with files that can't be read:** **Choose** between two things.
   - **Move it aside:** into `.set-aside`, a hidden folder in the library's folder, when the preview is applied. Put back returns it. The curator's checks skip hidden folders; whether a player shows them depends on the player, which wasn't checked.
-  - **Leave it:** nothing changes on disk. The file moves to "Left as they are", where **Flag it again** undoes that. Matching and editing skip it, so the rest of its album can be matched and edited.
+  - **Leave it:** nothing changes on disk. The file moves to "Albums with files left as they are", where **Flag it again** undoes that. Matching and editing skip it, so the rest of its album can be matched and edited.
 
 Putting folders together and setting a file aside each change what an album is, so the next **Match new music** matches it again.
 

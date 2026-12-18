@@ -63,6 +63,7 @@ George's decisions are short records, paraphrased in the intent of what he said.
 | [0055](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0055-rc8-findings-added-release-types-new-names) | 2026-12-17 | From George's check of rc.8: Added counted in minutes to weeks; the release types an artist's page lists, as a setting (George chose the default); new file and folder names from Look up (Claude's calls, drawn and approved) |
 | [0056](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0056-rc9-findings-disc-numbers-watched-folder-old-tags) | 2026-12-17 | From George's check of rc.9: each disc numbered from 1, and the health check accepting both numberings; a watched folder whose albums move into the library when applied; clearing only tags the curator doesn't know (George chose all three); Home with the library first, option C (George's pick) |
 | [0057](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0057-the-health-report-names-a-missing-disc) | 2026-12-18 | The health report names a missing disc and numbers each disc's tracks from 1, also on albums numbered straight through (George's request; "disc" rather than "CD" is Claude's call) |
+| [0058](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0058-health-checks-named-by-the-albums-they-count) | 2026-12-18 | Health checks named after the albums they count, with "none" or a number (George's pick); the amber dot as drawn; Check again saying how many files it reads once more after an update (Claude's calls) |
 
 ## Technical log (Claude)
 
