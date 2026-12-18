@@ -3,7 +3,7 @@
 - **Date:** 2026-12-17
 - **Decided by:** George, after checking rc.9 on 17 December 2026: he asked for a watched folder for new music and a way to clear old tags, and chose points 1 to 3 when asked. For point 4 he picked option C of the three drawn on the canvas page "rc.9 findings" (version 136), and had everything on that page built for the next release candidate. The rest are Claude's calls under [0029](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0029-claude-merges-and-carries-on), as drawn there.
 - **Status:** Accepted
-- **Amended by:** [0057](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0057-the-health-report-names-a-missing-disc) (the health check), [0058](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0058-health-checks-named-by-the-albums-they-count) (the health checks' names)
+- **Amended by:** [0057](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0057-the-health-report-names-a-missing-disc) (the health check), [0058](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0058-health-checks-named-by-the-albums-they-count) (the health checks' names), [0059](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0059-rc10-findings-home-facts-jobs-timeline-logo) (Home's moods, keys and lyrics)
 - **Amends:** [0042](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0042-home-every-tag-and-sound) (Home; every tag shown), the [Roadmap](https://github.com/gcarstoiu/gexis-curator/wiki/Roadmap)'s S1 (inbox folders) and S4 (bulk fix rules, its unwanted fields)
 
 ## Decision

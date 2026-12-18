@@ -10,13 +10,19 @@ The curator works in four steps: check, match, review, apply. The Library page s
 
 Home shows how the library stands now, from the last check:
 
-- **The library:** how many albums and tracks, how many hours of music, its size on disk, and how much is lossless and hi-res (more than 16 bits or above 48 kHz). Below, its facts: formats, sample rates, bit depths and the bit rates of lossy tracks, tempo, keys, moods, lyrics, covers and artist pictures, and the decades of its albums. A bar, a column or a mood opens the Library with the albums it counts. Tempo, keys, moods, bit rates and old tags count once the check has read a file since updating to 0.1.0-rc.10.
+- **The library:** how many albums and tracks, how many hours of music, its size on disk, and how much is lossless and hi-res (more than 16 bits or above 48 kHz). Below, its facts: formats, sample rates, bit depths and the bit rates of lossy tracks, tempo, keys, moods, lyrics, covers and artist pictures, and the decades of its albums. **Key** shows every key from C up to B, major above the line and minor below; keys written in other notations (8A, 1m, A minor) count under their key. **Moods** is a profile: each point is the share of analysed tracks with that mood, opposite moods facing each other. **Lyrics** counts synced, plain only, instrumental (the lyrics look-up or the sound analysis found no voice), not found, and not looked up yet, and gives the share of the tracks with words that have lyrics. A bar, a column, a point or a mood opens the Library with the albums it counts. Tempo, keys, moods, bit rates and old tags count once the check has read a file since updating to 0.1.0-rc.10.
 - **Now:** every job running, with how far it has got, and the watched folder, if the library has one.
 - **To do:** what waits in the preview and in review, new albums in the watched folder, albums to try again, albums a match would take, and what only a person can fix: albums without any tags, albums split across folders, files that can't be read. Then what isn't about albums: the AcoustID key, plugin updates from the catalogue, and the space undo records use. Each opens what it needs.
 - **Health:** how many albums pass every check, and each check, named after the albums it lists, with how many it found, or "none". A check that found something has an amber dot and opens its section of the report below.
 - **The health report:** one line per check that found something, folded. Each opens on its albums and their buttons. Plugins can add checks of their own.
 
 On a phone, Now, To do and Health come first.
+
+## Jobs
+
+**Jobs**, in the menu, lists every job in one timeline: **Now**, what runs, with how far it has got, **Pause** and **Cancel**; **Up next**, what waits and for what; then the jobs finished **Today**, **Yesterday** and **Earlier**, newest first, each with what it did in one line. A job opens its report right under it, with what can be done about it: **Undo** for what an apply wrote, **Open Review** or **Open the preview** for what a match or a look-up found, **Open the health report** for the latest check.
+
+The **Jobs** button at the top of every page shows a ring for how far what runs has got and how many jobs run or wait. It opens what runs and waits, the watched folder and the last five jobs, each with **Report**; **All jobs** opens the page. On a phone it sits beside **Menu**.
 
 ## Library
 
