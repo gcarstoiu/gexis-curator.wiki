@@ -13,6 +13,7 @@ Claude's calls:
 - The separate artists come from MusicBrainz when an album is matched, and from the files' own tags when names are worked out again (Look up → File and folder names). Files that carry only the whole credit, written as one name, keep their folder until the album is matched again.
 - What each file's name is made from keeps the separate artists, so a later change of names files them the same way.
 - Settings → Libraries → Folder and file names says so in its notes.
+- Asked by George how compilations and soundtracks fare: an album credited to Various Artists, as MusicBrainz credits compilations (one credit, its special artist `89ad4ac3…`), stays under Various Artists; a score credited to several composers goes under the first. Artist look-ups skip Various Artists, which is no artist to find a picture or biography for.
 
 ## Intent
 
