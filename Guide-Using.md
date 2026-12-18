@@ -132,14 +132,16 @@ Home's to-do list says how many album artists have no picture or biography yet; 
 - they sit in one folder of its own, such as `Example Duo/`, holding no one else's albums;
 - a picture or `artist.nfo` is missing there.
 
-An artist spread over several folders is left out until its albums are in one, which matching and applying them does.
+An album credited to several artists, such as one artist presenting another, is filed under the first credited artist (see [Folder and file names](https://github.com/gcarstoiu/gexis-curator/wiki/Guide-Libraries#folder-and-file-names)), so an artist's collaborations share its folder. An artist whose albums are still in several folders is left out until they are in one, which **Look up → File and folder names**, or matching again, does. Various Artists, which MusicBrainz credits compilations to, is never looked up.
 
 Each picture and text comes from the first source in **Settings → Services and keys → Sources, in order** that has it (see [Services and keys](https://github.com/gcarstoiu/gexis-curator/wiki/Guide-Services)). What is found waits in the **preview**, under **Artists**, with its source and licence. Applying it writes into the artist's folder:
 - `folder.jpg` and `artist.jpg`, the same picture: Jellyfin and Plex look for the first, Lyrion and Gexis Player for the second;
 - `fanart.jpg`, a background, when one was found;
 - `artist.nfo`, with the biography and its credits, read by Jellyfin and Lyrion's Music & Artist Information plugin.
 
-A file already there is never replaced. On the Library page's **Artists** view, an artist opens its page with its picture, facts, biography and credits, and **Put back** removes what the curator wrote, each file only while it is unchanged. Gexis Player shows its own picture sources first, so a picture written here shows there only for artists they lack.
+A file already there is never replaced, except a picture the curator wrote there that is still as it wrote it, when another is chosen. On the Library page's **Artists** view, an artist opens its page with its picture, facts, biography and credits, and **Put back** removes what the curator wrote, each file only while it is unchanged. Gexis Player shows its own picture sources first, so a picture written here shows there only for artists they lack.
+
+**Find a picture…** on an artist's page asks every source at once for its pictures, and for backgrounds under **Background**, and shows all they offer in one grid, largest first, with each one's size and source; Wikimedia Commons' keep their author and licence. A source without its key or switched off says so. The one chosen waits in the preview, as above; **Upload one** takes a JPEG of your own.
 
 ## Tempo, key, moods and styles
 
@@ -194,4 +196,14 @@ The undo records are kept until they are cleared, in Settings → Undo, which sh
 
 - **From the Cover Art Archive:** the release's front cover at 1200 pixels, else at 500. It is used only when its shorter side is at least 500 pixels and its sides differ by at most 5%.
 - **Otherwise** the files keep the cover they have.
+- **Find a cover…**, in an album's panel on the Library page and beside the cover in Edit, asks every source at once: the Cover Art Archive (the release's front, back and booklet, then its release group's front), fanart.tv and TheAudioDB where their keys are set, and the pictures in the album's own folder. All they offer shows in one grid, largest first, each with its size, source and what it is; one smaller than 500 pixels or not square is marked. The one chosen waits in the preview with the album's other changes. **Upload one** sits beside it.
 - **Where it goes:** the cover is embedded in each file and saved in the album's folder as `cover.jpg` (or `cover.png`). A folder's own cover file is kept, unless the cover comes from the Cover Art Archive.
+
+## Diagnostics and errors
+
+**Settings → Diagnostics** shows how the curator is doing, what needs a look first: an outside service busy or refusing, a folder it can't write to or low on space, a worker that stopped. Below:
+- **Debugging** adds Debug entries to the log (each album's step, each request to an outside service, slow requests) and switches itself off after 24 hours.
+- **The log** shows Errors, Warnings and Info, and Debug while debugging is on; it can be searched, and an entry opens its details: an error's reference and trace, **Open the album**, **Open Jobs**. It names albums and artists by their number in the curator, never by name, folder or tag, and holds no keys, passwords or addresses. It keeps 14 days, at most 50 MB. The container's own log in Unraid is the same log.
+- **Download diagnostics** gives a zip of the log, the versions, the settings (keys only as set or not set), each library's counts, the recent jobs without their albums, the plugins and the status, with a README saying what is in it. Nothing leaves the server unless it is sent.
+
+When something doesn't happen, its message says what and why, and what to do, in a message with an amber mark that stays until **Close**. An unexpected failure carries a reference, such as E-7F3A, and **Show in log** opens its entry.

@@ -38,6 +38,7 @@ For example, `AAGSF/2009 - Galaxy Sleep/01 Star.mp3`.
 **The rules:**
 - Folders may use album fields only: `%albumartist%`, `%album%`, `%year%`, `%original_year%`, `%albumtype%`, `%label%`, `%country%`. That way an album is never split across folders.
 - The file name may also use `%artist%`, `%title%`, `%track%`, `%tracktotal%`, `%disc%` and `%disctotal%`, and needs `%track%` or `%title%`, so two tracks never get the same name.
+- In a folder's name, `%albumartist%` is the first credited artist of an album credited to several: "X presents Y" is filed under `X/`. The tags, and `%albumartist%` in a file's name, keep the whole credit. Albums credited to Various Artists stay under `Various Artists/`.
 - Each disc of an album is numbered from 1. On an album of several discs, a name without `%disc%` starts with the disc: `2-01 Title`.
 - Track and disc numbers are written with two digits.
 
