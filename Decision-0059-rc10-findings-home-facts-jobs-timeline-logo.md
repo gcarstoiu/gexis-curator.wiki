@@ -4,6 +4,7 @@
 - **Decided by:** George, on 18 December 2026, after checking rc.10. He asked for options for Home's moods (a pie or something like it), its keys (from low to high) and its lyrics (instrumental tracks shown, so fewer don't seem to be missing than are), the logo in place of the word "gexis", and three mock-ups of the jobs and their reports plus one as a drop-down from the header. All were drawn on the canvas page "rc.10 findings" (version 147); he picked one of each. The rest are Claude's calls under [0029](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0029-claude-merges-and-carries-on).
 - **Status:** Accepted
 - **Amends:** [0056](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0056-rc9-findings-disc-numbers-watched-folder-old-tags) (point 4, Home's facts), [0038](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0038-unraid-template-icon-and-candidate) (where the icon is shown)
+- **Amended by:** [0060](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0060-rc11-findings-jobs-grouped-toast-fixed) (points 5 and 6: jobs grouped by what started them)
 
 ## Decision
 

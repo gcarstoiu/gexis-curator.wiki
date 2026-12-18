@@ -20,9 +20,9 @@ On a phone, Now, To do and Health come first.
 
 ## Jobs
 
-**Jobs**, in the menu, lists every job in one timeline: **Now**, what runs, with how far it has got, **Pause** and **Cancel**; **Up next**, what waits and for what; then the jobs finished **Today**, **Yesterday** and **Earlier**, newest first, each with what it did in one line. A job opens its report right under it, with what can be done about it: **Undo** for what an apply wrote, **Open Review** or **Open the preview** for what a match or a look-up found, **Open the health report** for the latest check.
+**Jobs**, in the menu, lists what was started in one timeline, each with every job it took: a check with its health report, a match with the apply of its sure matches, and each look at a watched folder with its check, match and apply, marked **Watched folder**. **Now** is what runs, with how far it has got, **Pause** and **Cancel**; **Up next**, what waits and for what; then what finished **Today**, **Yesterday** and **Earlier**, newest first, each saying in one line what it came to, such as "2 albums came in · 1 moved into Music · 1 waits in Review". Each opens one report for all its jobs, with what can be done about it: **Undo** for what an apply wrote, **Open Review** or **Open the preview** for what a match or a look-up found, **Open the health report** for the latest check. Its jobs follow, each opening its own report.
 
-The **Jobs** button at the top of every page shows a ring for how far what runs has got and how many jobs run or wait. It opens what runs and waits, the watched folder and the last five jobs, each with **Report**; **All jobs** opens the page. On a phone it sits beside **Menu**.
+The **Jobs** button at the top of every page shows a ring for how far what runs has got and how many jobs run or wait. It opens what runs and waits, the watched folder and the last five things finished, each with **Report**; **All jobs** opens the page. On a phone it sits beside **Menu**.
 
 ## Library
 
