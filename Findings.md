@@ -17,3 +17,4 @@ What a measurement or a code reading returned, with its scope and method, apart 
 | [011](https://github.com/gcarstoiu/gexis-curator/wiki/Finding-011-essentia-in-the-image) | 2026-12-17 | `ph-sound-analysis` | Essentia with TensorFlow inside the image: cost on the test sample |
 | [012](https://github.com/gcarstoiu/gexis-curator/wiki/Finding-012-sound-tags-on-players) | 2026-12-17 | `ph-sound-analysis` | Tempo, key, moods and styles on running players |
 | [013](https://github.com/gcarstoiu/gexis-curator/wiki/Finding-013-lyrics-on-players) | 2026-12-17 | `ph-lyrics` | Lyrics on running players: where they are stored, and their timing |
+| [014](https://github.com/gcarstoiu/gexis-curator/wiki/Finding-014-old-tags-players-read) | 2026-12-18 | `ph-first-release` | Old tags on running players: which ones Lyrion, Jellyfin and Plex use |
