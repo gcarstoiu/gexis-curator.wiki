@@ -4,7 +4,7 @@ The curator works in four steps: check, match, review, apply. The Library page s
 
 ## Check the library
 
-**Check the library**, at the top of Home (**Check again** once it has been checked), reads every file's tags, covers and folder, and writes the health report. It changes no file. Later checks read only what is new or changed, unless an update keeps more about each file: the next check then reads those files once more, and **Check again** says how many.
+**Check the library**, at the top of Home (**Check again** once it has been checked), reads every file's tags, covers and folder, and writes the health report. It changes no file. A check also runs by itself after albums are applied or put back, so Home stays current; Jobs shows it with what it follows. Later checks read only what is new or changed, unless an update keeps more about each file: the next check then reads those files once more, and **Check again** says how many.
 
 ## Home
 
@@ -123,7 +123,7 @@ The preview shows every change, album by album, before anything is written:
 
 Untick an album to leave it out, or send it back to review to pick another release.
 
-**Apply** writes the ticked albums. Its sheet says how many albums and files are written. Each file is written as a copy first, then swapped in, and the undo record keeps what each file had. An album whose files changed since it was matched is not applied: match it again.
+**Apply** writes the ticked albums. Its sheet says how many albums and files are written. Each file is written as a copy first, then swapped in, and the undo record keeps what each file had. An album whose files changed since it was matched is not applied: match it again. While a sound analysis or a lyrics look-up is still to do on some of the albums, a note above the list says so, with the time it should take, and each such album is tagged; the Apply sheet offers **Wait**, so the albums are applied once. Results that came while an album was busy are proposed by themselves once it is free.
 
 ## Artist pictures and biographies
 
