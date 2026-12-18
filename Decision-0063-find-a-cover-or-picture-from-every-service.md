@@ -3,6 +3,7 @@
 - **Date:** 2026-12-18
 - **Decided by:** George, on 18 December 2026: he asked for a look-up on demand for an album's cover and an artist's picture, offering what every available service has to choose from, and for three mock-ups. He picked option A of those drawn on the canvas page "Find covers and pictures" (version 161). The rest are Claude's calls under [0029](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0029-claude-merges-and-carries-on).
 - **Status:** Accepted
+- **Amended by:** [0064](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0064-chosen-pictures-written-at-once) (a choice is written at once)
 
 ## Decision
 
