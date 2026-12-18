@@ -3,6 +3,7 @@
 - **Date:** 2026-12-17
 - **Decided by:** George, after checking rc.9 on 17 December 2026: he asked for a watched folder for new music and a way to clear old tags, and chose points 1 to 3 when asked. For point 4 he picked option C of the three drawn on the canvas page "rc.9 findings" (version 136), and had everything on that page built for the next release candidate. The rest are Claude's calls under [0029](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0029-claude-merges-and-carries-on), as drawn there.
 - **Status:** Accepted
+- **Amended by:** [0057](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0057-the-health-report-names-a-missing-disc) (the health check)
 - **Amends:** [0042](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0042-home-every-tag-and-sound) (Home; every tag shown), the [Roadmap](https://github.com/gcarstoiu/gexis-curator/wiki/Roadmap)'s S1 (inbox folders) and S4 (bulk fix rules, its unwanted fields)
 
 ## Decision
@@ -21,7 +22,7 @@ George found two albums the health report called incomplete though MusicBrainz s
 ## Consequences
 
 - Albums matched before this keep their numbering until matched again; the check no longer reports them.
-- The two single-disc albums George found are not explained by point 1. Their cause is still open.
+- The two single-disc albums George found are not explained by point 1. On 18 December 2026 one turned out a misreading and the other the first CD of a release of two; the report now names a missing disc ([0057](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0057-the-health-report-names-a-missing-disc)).
 - Tempo, key, moods and lyrics are shown on every track in the Library's album panel and edited in each track's row in Edit. In Edit they sit on a second line under each track's title and artist, rather than in one long row as drawn, so the row fits a sheet.
 - Several moods or genres typed in Edit, "Relaxed; Sad", are written as values of their own, as the sound analysis writes them; before, they would have been written as one value.
 - Lyrics typed in Edit also get a `.lrc` or `.txt` file beside the track, as LRCLIB's do, and only where no such file is there.
