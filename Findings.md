@@ -18,3 +18,4 @@ What a measurement or a code reading returned, with its scope and method, apart 
 | [012](https://github.com/gcarstoiu/gexis-curator/wiki/Finding-012-sound-tags-on-players) | 2026-12-17 | `ph-sound-analysis` | Tempo, key, moods and styles on running players |
 | [013](https://github.com/gcarstoiu/gexis-curator/wiki/Finding-013-lyrics-on-players) | 2026-12-17 | `ph-lyrics` | Lyrics on running players: where they are stored, and their timing |
 | [014](https://github.com/gcarstoiu/gexis-curator/wiki/Finding-014-old-tags-players-read) | 2026-12-18 | `ph-first-release` | Old tags on running players: which ones Lyrion, Jellyfin and Plex use |
+| [015](https://github.com/gcarstoiu/gexis-curator/wiki/Finding-015-musicbrainz-credits-on-players) | 2026-12-19 | `ph-first-release` | MusicBrainz credits on running players: what Lyrion, Jellyfin and Plex show of the fields 0067 adds |

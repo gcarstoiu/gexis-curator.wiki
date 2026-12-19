@@ -86,6 +86,15 @@ Putting folders together and setting a file aside each change what an album is, 
 
 Before it starts, the sheet says how many albums, which services are asked, and roughly how long it takes: at the pace of the library's last match, or else at the public MusicBrainz's pace.
 
+**What a match writes,** from the release chosen:
+- titles, artists and album artists with their sort names, track and disc numbers, the release type, label and country, and the MusicBrainz IDs;
+- the release date and the first release date, whole; the disc subtitle; composers with the composer's sort name, lyricists, arrangers and remixers; the work's MusicBrainz ID and the ISRC; the catalogue number, barcode, ASIN, status, format (CD, vinyl, digital), script, language and the release's disambiguation;
+- conductors, performers with what they play or sing ("Name (violin)"), the orchestra, producers, engineers and mixers; the work, and for a movement the work it belongs to, with the movement's name and number.
+
+What MusicBrainz has no value for, the file keeps; a date's month and day change with its year. ID3v2.3 files don't take the first release's month and day, which that version can't hold; MP4 and WMA files don't take performers, WMA files no movements. The tags are Picard's names, so other programs read them as Picard's; an orchestra is also written as BAND, which Lyrion shows. Albums matched before get these on their next match.
+
+What the players show of them ([Finding 015](https://github.com/gcarstoiu/gexis-curator/wiki/Finding-015-musicbrainz-credits-on-players)): Lyrion the composer (sorted by its sort name), conductor, orchestra, disc subtitle and, for classical albums with a composer, the work; Jellyfin the composer and the full release date; Plex the full release or first release date on the album. The rest stays in the files for other programs.
+
 **How sure a match must be:**
 - An album is **sure** when its best release is within the distance set in **Settings → Matching** (0.04 unless changed), and AcoustID agrees on every file whose fingerprint it knows. Distance 0 is a perfect match.
 - Sure albums wait in the **preview**, unless Settings → Matching says to apply them when matching ends.
