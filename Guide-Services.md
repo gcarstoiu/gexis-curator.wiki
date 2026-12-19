@@ -53,7 +53,7 @@ LRCLIB (lrclib.net) has plain and synced lyrics, free and crowd-sourced; it asks
 
 ## Sources, in order
 
-**Settings → Services and keys → Sources, in order** sets, for each kind of picture and text, which source comes first:
+**Sources, in order**, in each profile in Settings → Profiles, sets for each kind of picture and text which source comes first:
 
 | What | Sources, in the default order |
 |---|---|

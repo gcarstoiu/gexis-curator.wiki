@@ -18,7 +18,7 @@ The curator's page always asks for a password, which is set here.
   - **Build a clean copy** leaves the originals untouched and writes a tidied copy into another folder, chosen the same way. That needs room for a second copy, and a folder mounted with write access, outside the library's own.
 - **The players that read it:** Gexis Player, Lyrion, Jellyfin and Plex. Tags are written so that every ticked player reads them; see [Libraries](https://github.com/gcarstoiu/gexis-curator/wiki/Guide-Libraries).
 
-All three can be changed later in Settings → Libraries.
+They become the library's profile, named after it, and can be changed later in Settings → Profiles.
 
 ## 3. AcoustID
 
@@ -33,4 +33,4 @@ AcoustID identifies a song by its sound, which matters for files whose tags are 
 - **Open the curator:** opens it without reading anything, to look around first.
 - **Check the library now:** reads each file's tags, covers and folder for the health report. It changes nothing.
 
-Either way, nothing is written until a change has been seen in the preview and applied, unless Settings → Matching is later set to apply sure matches when matching ends.
+Either way, nothing is written until a change has been seen in the preview and applied, unless the library's profile is later set to apply sure matches when matching ends.

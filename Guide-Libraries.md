@@ -1,6 +1,32 @@
 # Libraries
 
-A library is one music folder and how the curator treats it. All its settings are in Settings → Libraries.
+A library is one music folder and how the curator treats it.
+
+- **Its profile** says how its files are written and what is looked up for them. Several libraries can share one. Profiles are in **Settings → Profiles**.
+- **What is the library's own:** its folder, where its copies go and its watched folder. These are in **Settings → Libraries**, beside the profile it uses.
+
+## Profiles
+
+A profile holds:
+
+- what it does with the files;
+- the players that read them, the one favoured for tracks with several artists, and the ID3 version for MP3;
+- the folder and file names;
+- how close a match must be to be chosen without asking, and what sure matches do;
+- the sources asked for pictures, biographies and covers, in order, and whether lyrics are looked up;
+- how sure the sound analysis must be before a value is written;
+- the release types artist pages list.
+
+**Making profiles:**
+- **New profile** and **Make a copy** start from an existing profile, with every setting the same.
+- A profile can be renamed.
+- A profile can be removed once no library uses it.
+
+**Changing a profile** changes every library that uses it. Albums waiting in their previews are worked out again, with no new look-ups. Albums already written stay as they are. Matching's settings are used from the next match.
+
+**Which profile a library uses** is its **Profile** row in Settings → Libraries. Another one works its waiting albums out again in the same way.
+
+**Libraries made before profiles** each got a profile of their own, named after them, holding their settings as they were.
 
 ## What it does with the files
 
@@ -9,7 +35,7 @@ A library is one music folder and how the curator treats it. All its settings ar
 
 **Copying into another library:** when a library's copies go into another library's folder, they are written the way that library is: its players, names and ID3 version. One folder never mixes two styles.
 
-**Changing it later:** both can be changed at any time.
+**Changing it later:** it is the profile's, and can be changed there at any time. A profile that builds a clean copy asks, for each library that uses it, where its copies go.
 - Albums waiting in the preview are worked out again for the new place, with no new lookups.
 - Albums already written stay as they are.
 - Put back returns each album the way it was written: a copy is removed, and an album changed in place gets back what it had.
@@ -19,7 +45,7 @@ A library is one music folder and how the curator treats it. All its settings ar
 A library cleaned in place can watch a folder for new music, such as where downloads or rips land: **Watched folder** in its settings. The folder must be inside a mounted folder, outside every library's, and writable. The curator looks there every minute, 5 minutes, 15 minutes or hour (5 at first).
 
 - A new album is checked and matched once its files have stopped changing for 2 minutes, and its folder's listing hasn't changed for 2 minutes either, so a copy still under way is left alone.
-- A sure match waits in the preview, or is applied, as Settings → Matching says. The others wait in Review.
+- A sure match waits in the preview, or is applied, as the library's profile says. The others wait in Review.
 - Applied, the album is tagged and moved into the library's folder by its names, players and ID3 version. The emptied folder is removed; the watched folder itself never is. **Put back** moves it back and returns its tags.
 - Until then it stays in the watched folder. So does an album whose folder already exists in the library: it is never merged.
 - The watched folder shows in the library picker as **Incoming for** the library, with its own Home, Review and preview; the library's Home lists its new albums among the to-dos.
@@ -60,10 +86,19 @@ Tags are written so that every ticked player reads them: Gexis Player, Lyrion, J
 
 ## Several libraries
 
-**Artist pages**, below the libraries, sets the release types an artist's page lists from MusicBrainz, for every library: albums, EPs, singles, broadcasts or other, and those that are also live, compilations, soundtracks, remixes, DJ-mixes, mixtapes, demos, spoken word or field recordings. A release shows when its type and everything else it is are ticked, so a live album needs Albums and Live. **Unofficial releases too** adds those that came out only as bootlegs, promotions or pseudo-releases. Albums, EPs, Live and Compilations are ticked at first.
+**Release types**, in each profile under Artist pages, sets the release types an artist's page lists from MusicBrainz: albums, EPs, singles, broadcasts or other, and those that are also live, compilations, soundtracks, remixes, DJ-mixes, mixtapes, demos, spoken word or field recordings. A release shows when its type and everything else it is are ticked, so a live album needs Albums and Live. **Unofficial releases too** adds those that came out only as bootlegs, promotions or pseudo-releases. Albums, EPs, Live and Compilations are ticked at first.
 
-**Add a library** is on Home and in Settings → Libraries. It asks for the same choices as first start. The new library is shown at once, and nothing is read until it is checked.
+**New library** is on the Library page, and in the list of libraries. It asks in three steps:
+1. a profile;
+2. the folder, and where copies go if the profile builds a copy;
+3. a name.
 
-With two libraries or more, the library card at the foot of the side menu picks the one that Home, Library, Review, Preview and Jobs show. Picking one reads or writes nothing.
+The new library is shown at once. **Add and check it** starts its first check, which only reads; **Add it** reads nothing yet.
 
-**While a job of a library runs** (a match, an apply or a put back), changes to what it does with the files and to its names wait until the job has finished.
+**The library shown:** Home, Library, Review, Preview and Jobs show one library.
+- On a computer it is named at the top of the side menu.
+- On a phone it is named in the top bar, beside the page.
+- Tapping it lists every library, with **New library** and **Library settings**.
+- Picking one reads or writes nothing.
+
+**While a job of a library runs** (a match, an apply or a put back), changes to its profile wait until the job has finished.
