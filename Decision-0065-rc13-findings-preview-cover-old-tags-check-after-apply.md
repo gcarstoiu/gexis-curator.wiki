@@ -9,6 +9,7 @@
 1. **Change the cover…** in the preview's Artwork: every source and the album's own pictures; the choice replaces the preview's cover and is written with the album's other changes when applied. A cover that can't be loaded says so, with Try again.
 2. **Old tags said plainly:** "Tags to clear", with how many are cleared and kept, the rule above the list, CLEAR or KEEP on each row, Clear all and Keep all, and the button saying how many it clears.
 3. **Tags a player reads start unticked**, saying which player shows them as what, once the players are checked ([Finding 014](https://github.com/gcarstoiu/gexis-curator/wiki/Finding-014-old-tags-players-read)); they can still be cleared.
+   - **Amended by George, 19 December 2026:** the five Lyrion shows even over what the curator writes (ORIGINALYEAR, TXXX:YEAR, UNSYNCEDLYRICS, SETSUBTITLE, GRP1) start ticked, so Lyrion shows only the curator's values; for the year tags, Lyrion then shows the release year.
 4. **A check runs by itself after changes are applied**, so Home and the health report stay current without starting one.
 
 Claude's calls:
