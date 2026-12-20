@@ -134,6 +134,8 @@ Untick an album to leave it out, or send it back to review to pick another relea
 
 **Apply** writes the ticked albums. Its sheet says how many albums and files are written. Each file is written as a copy first, then swapped in, and the undo record keeps what each file had. An album whose files changed since it was matched is not applied: match it again. While a sound analysis or a lyrics look-up is still to do on some of the albums, a note above the list says so, with the time it should take, and each such album is tagged; the Apply sheet offers **Wait**, so the albums are applied once. Results that came while an album was busy are proposed by themselves once it is free.
 
+Audio files in an album's folder that fit none of its tracks stay where they are, with their lyrics files; they are neither moved nor copied with the album. Covers, booklets and the other files that aren't audio go with it. The next check of the library reads the old folder on its own, and the next match takes it as a new album.
+
 ## Artist pictures and biographies
 
 Home's to-do list says how many album artists have no picture or biography yet; **Find them** looks them up, after a sheet saying how many and from which sources. An artist is looked up when:
