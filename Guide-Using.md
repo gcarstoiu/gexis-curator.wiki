@@ -37,6 +37,8 @@ The **Library** page lists every album of the library shown, as the last check r
 - **Select** picks several albums. **Match again** matches exactly those, after a sheet saying how many and roughly how long. Anything they wait with in review or the preview is replaced. **Look up…** does again for them what is ticked: matching, tempo, key, moods and styles, lyrics, their artists' pictures, **File and folder names**, which renames their files by the library's names, and **Old tags**, which clears tags other programs left that no player uses. What it finds waits in the preview.
 - **Old tags** lists the tags other programs left in the chosen albums that the curator doesn't read, under **Tags to clear**, with how many files have each and what one holds: rip logs, old IDs, tagging dates, an ID3 comment under a description of its own such as iTunNORM. Ticked tags are cleared when the preview is applied; **Clear all** and **Keep all** tick or untick them all, and the button says how many are cleared. What you untick is remembered for the next time. A tag Lyrion, Jellyfin or Plex was seen using says which and how, and starts unticked; the five Lyrion shows even over what the curator writes (ORIGINALYEAR, TXXX:YEAR, UNSYNCEDLYRICS, SETSUBTITLE, GRP1) start ticked, so Lyrion shows the curator's values ([Finding 014](https://github.com/gcarstoiu/gexis-curator/wiki/Finding-014-old-tags-players-read)). Titles, artists, lyrics, moods, loudness, MusicBrainz IDs and the rest are never cleared here. The preview shows each tag going; **Put back** returns them. **Edit together** changes their album artist, genre or year.
 
+**Folders** shows how the curator grouped the library's folders into albums: one row per album, with its folder, the score, the release and where its files will go. Anything not plainly sure says why, with its choices. Opened, a row lists the releases the album could be, with their scores, to pick another, then each track beside its file and the files that stay where they are. Nothing moves until the preview is applied.
+
 ## Edit
 
 **Edit**, on an album of the Library page or a finding of the health report, changes an album's tags by hand. It opens on what the files have, or on what already waits in the preview for them.
@@ -109,6 +111,20 @@ Nothing is written to a file during a match.
   - **Apply when matching ends:** once the match ends, its sure albums are written without being shown first, as one job on **Jobs** ("Applying sure matches"). A wrong release is written before anyone sees it; each album can still be put back from Jobs. Albums picked in review or edited by hand always wait in the preview.
 
 Both apply from the next match; a match holds to the settings it started with. Albums matched already stay where they wait until they are matched again.
+
+**How folders make albums.** A folder holding audio files is an album, with these exceptions:
+- **Disc folders** (CD1 and CD2, Disc 1 and Disc 2) inside one folder are matched as one album and end up in one folder, each file numbered by its disc (1-01, 2-01).
+- **A folder holding two albums** is split when the files the best release leaves over are another album, and both are sure enough on their own: each goes to its own folder.
+- **Tracks stored in another album's folder** go to their own album's folder when it is applied, found by their fingerprints, or without AcoustID by their tags.
+- Audio files that fit no track stay where they are.
+
+Each can be turned off for one album in **Library → Folders**: Match each folder on its own, Match as one album, Leave them there.
+
+**Same new folder**, in each library's profile (Names): when two albums match the same release, such as a FLAC and an MP3 copy, both would be renamed into one folder.
+- **Leave one where it is**, the default: the better copy moves (lossless first, then the higher bit rate); the other keeps its folder, names and tags, and is neither in the preview nor in review.
+- **Keep them apart:** the second copy gets a folder of its own, named after its format, such as 2012 - Paper Lanterns (MP3).
+- **Wait for you:** neither moves until you choose for the two, in review or in Library → Folders.
+- **Put them together:** both go into one folder, and players show every track twice.
 
 Matching can be paused and resumed on **Jobs**, and carries on after a restart. Each outside service keeps its own limit, shared by every library.
 
