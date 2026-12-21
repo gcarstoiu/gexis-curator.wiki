@@ -96,14 +96,14 @@ What MusicBrainz has no value for, the file keeps; a date's month and day change
 What the players show of them ([Finding 015](https://github.com/gcarstoiu/gexis-curator/wiki/Finding-015-musicbrainz-credits-on-players)): Lyrion the composer (sorted by its sort name), conductor, orchestra, disc subtitle and, for classical albums with a composer, the work; Jellyfin the composer and the full release date; Plex the full release or first release date on the album. The rest stays in the files for other programs.
 
 **How sure a match must be:**
-- An album is **sure** when its best release is within the distance set in the library's profile, in **Settings → Profiles** (0.04 unless changed), and AcoustID agrees on every file whose fingerprint it knows. Distance 0 is a perfect match.
+- An album is **sure** when its best release scores at least the score set in the library's profile, in **Settings → Profiles** (96% unless changed), and AcoustID agrees on every file whose fingerprint it knows. 100% is a perfect match: every track, length and tag agrees.
 - Sure albums wait in the **preview**, unless the library's profile says to apply them when matching ends.
 - Every other album waits in **review**.
 
 Nothing is written to a file during a match.
 
 **Matching, in each library's profile (Settings → Profiles):**
-- **Sure enough below distance**, from 0 to 0.25. A higher value sends fewer albums to review, but more of those chosen without asking can be the wrong release: another edition, or another album with the same songs. A lower one sends more to review.
+- **Sure enough at**, from 75% to 100%. A lower score sends fewer albums to review, but more of those chosen without asking can be the wrong release: another edition, or another album with the same songs. A higher one sends more to review.
 - **Matches that are sure enough:**
   - **Wait in the preview**, the default: nothing is written until the preview is applied.
   - **Apply when matching ends:** once the match ends, its sure albums are written without being shown first, as one job on **Jobs** ("Applying sure matches"). A wrong release is written before anyone sees it; each album can still be put back from Jobs. Albums picked in review or edited by hand always wait in the preview.
@@ -114,7 +114,7 @@ Matching can be paused and resumed on **Jobs**, and carries on after a restart. 
 
 ## Review
 
-Each album in review shows its candidates, ranked, with why: the distance, the track count and lengths, and the fingerprints. For each album:
+Each album in review shows its candidates, ranked, with why: the score, the track count and lengths, and the fingerprints. For each album:
 
 - **pick** a candidate, which sends it to the preview;
 - **paste a link** to a MusicBrainz release, or to a Discogs release once the Discogs plugin is on;
