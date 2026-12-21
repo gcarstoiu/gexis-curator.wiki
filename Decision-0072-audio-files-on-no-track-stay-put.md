@@ -25,5 +25,5 @@ Audio files that fit no track of the album stay where they are when it is applie
 ## Consequences
 
 - After an apply the old folder can still hold audio files. The index drops the folder with the album, so the next check of the library reads it as a folder of its own, and the next match takes it as a new album.
-- Which files stay is not shown before applying yet. That comes with the Library's view of folders and matches, still to be chosen from the canvas.
-- The folder that held two albums and the tracks stored with the wrong album are still not found by the curator. Those are open questions for George.
+- Which files stay is not shown before applying yet. That comes with the Library's view of folders and matches, still to be chosen from the canvas. (Chosen in [0073](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0073-library-folders-and-matches).)
+- The folder that held two albums and the tracks stored with the wrong album are still not found by the curator. Those are open questions for George. (Decided in [0077](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0077-two-albums-in-one-folder-split) and [0078](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0078-tracks-go-to-their-album).)
