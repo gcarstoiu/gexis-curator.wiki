@@ -2,7 +2,7 @@
 
 - **Date:** 2026-12-14
 - **Decided by:** George (paraphrased, not his exact words)
-- **Status:** Accepted
+- **Status:** Superseded by [0079](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0079-identify-and-library-apart): a release used is written at once
 
 ## Decision
 

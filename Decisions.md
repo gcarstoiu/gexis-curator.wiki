@@ -84,6 +84,7 @@ George's decisions are short records, paraphrased in the intent of what he said.
 | [0076](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0076-disc-folders-joined) | 2026-12-21 | Folders holding the discs of one release are matched as one album, in one folder (George's); Match each folder on its own on the row (Claude's) |
 | [0077](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0077-two-albums-in-one-folder-split) | 2026-12-21 | A folder holding two albums is split, each to its own folder, each sure enough on its own or the folder waits in Review (George's); Match as one album on the row (Claude's) |
 | [0078](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0078-tracks-go-to-their-album) | 2026-12-21 | Tracks stored in another album's folder go to their album's folder when it is applied (George's); Leave them here or there on the rows, found by fingerprints or tags (Claude's) |
+| [0079](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0079-identify-and-library-apart) | 2026-12-22 | Identify and Library apart: a release used is written at once (tags only); Library shows identified albums as today's page and acts on one album in place or on several through the preview; joins at Rename; Actions page, recipes and Review go; M2 reworded (George's); one panel acts on the albums shown or selected (Claude's) |
 
 ## Technical log (Claude)
 

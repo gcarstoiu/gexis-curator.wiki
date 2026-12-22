@@ -2,7 +2,7 @@
 
 - **Date:** 2026-12-19
 - **Decided by:** George, on 19 December 2026, from the canvas pages "Actions and flows" and "Actions · three takes on A".
-- **Status:** Accepted
+- **Status:** Accepted; the Actions page and recipes withdrawn by [0079](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0079-identify-and-library-apart), Waiting for you kept
 
 ## Context
 

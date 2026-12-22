@@ -2,7 +2,7 @@
 
 - **Date:** 2026-12-20
 - **Decided by:** George, on 20 December 2026, in Claude Code (paraphrased, not his exact words). The details under "Claude's calls" are Claude's, under [0029](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0029-claude-merges-and-carries-on), for his review.
-- **Status:** Accepted
+- **Status:** Accepted; its rows moved to Identify by [0079](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0079-identify-and-library-apart)
 
 ## Context
 
