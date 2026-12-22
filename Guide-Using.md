@@ -1,6 +1,6 @@
 # Everyday use
 
-The curator works in three places. **Identify** holds every folder a check finds and the release it is; using a release writes its tags. **Library** holds the albums identified, and its actions rename, find covers, clear old tags, analyse the sound, find lyrics and find artist pictures. The **preview** holds what those actions find for several albums until it is applied. Each step that starts a job first says what will happen, and starts only when it is confirmed.
+The curator works in three places. **Identify** holds every folder a check finds and the release it is; using a release writes its tags. **Library** holds the albums identified, and its actions rename, find covers, clear old tags, analyse the sound, find lyrics and find artist pictures. What an action finds for several albums waits in the sheet that started it, to be checked and written there. Each step that starts a job first says what will happen, and starts only when it is confirmed.
 
 ## Check the library
 
@@ -12,23 +12,25 @@ Home shows how the library stands now, from the last check. **Open Identify**, a
 
 - **The library:** how many albums and tracks, how many hours of music, its size on disk, and how much is lossless and hi-res (more than 16 bits or above 48 kHz). Below, its facts: formats, sample rates, bit depths and the bit rates of lossy tracks, tempo, keys, moods, lyrics, covers and artist pictures, and the decades of its albums. **Key** shows every key from C up to B, major above the line and minor below; keys written in other notations (8A, 1m, A minor) count under their key. **Moods** is a profile: each point is the share of analysed tracks with that mood, opposite moods facing each other. **Lyrics** counts synced, plain only, instrumental (the lyrics look-up or the sound analysis found no voice), not found, and not looked up yet, and gives the share of the tracks with words that have lyrics. A bar, a column, a point or a mood opens the Library with the albums it counts. Tempo, keys, moods, bit rates and old tags count once the check has read a file since updating to 0.1.0-rc.10.
 - **Now:** every job running, with how far it has got, and the watched folder, if the library has one.
-- **To do:** albums sure of their release, albums that need a release picked, albums not identified yet, albums to try again, new albums in the watched folder, what waits in the preview, and what only a person can fix: albums without any tags, albums split across folders, files that can't be read. Then what isn't about albums: the AcoustID key, plugin updates from the catalogue, and the space undo records use. Each opens what it needs.
+- **To do:** albums sure of their release, albums that need a release picked, albums not identified yet, albums to try again, new albums in the watched folder, albums ready to write, and what only a person can fix: albums without any tags, albums split across folders, files that can't be read. Then what isn't about albums: the AcoustID key, plugin updates from the catalogue, and the space undo records use. Each opens what it needs.
 - **Health:** how many albums pass every check, and each check, named after the albums it lists, with how many it found, or "none". A check that found something has an amber dot and opens its section of the report below.
 - **The health report:** one line per check that found something, folded. Each opens on its albums and their buttons. Plugins can add checks of their own.
 
 On a phone, Now, To do and Health come first.
 
-**Waiting for you**, on every page, shows how many folders wait in Identify and how many albums are ready to apply in the preview: under the top bar on a computer, at the bottom of the screen on a phone.
+**Waiting for you**, on every page, shows how many folders wait in Identify and how many albums are ready to write, which opens Library: under the top bar on a computer, at the bottom of the screen on a phone.
 
 ## Identify
 
 **Identify** lists every folder the check found, and the release each one is. Its chips show **To do**, then each state: **Not identified**, **Sure**, **Pick a release**, **No match**, **Edited** and **In Library**.
 
 - **Not identified:** **Identify** looks the folder up on MusicBrainz, after a sheet saying how many folders, which services are asked, and roughly how long it takes. Tick several to identify them together.
-- **Sure:** its best release scores at least the library's **Sure enough at**, and AcoustID agrees on every file whose fingerprint it knows. It still waits for you: **Use** writes the release's tags into the folder's files, at once, without the preview, and the album moves to Library. Names, covers and the rest are done in Library. Jobs can undo it. Tick several sure folders to use them together.
+- **Sure:** its best release scores at least the library's **Sure enough at**, and AcoustID agrees on every file whose fingerprint it knows. It still waits for you: **Use** writes the release's tags into the folder's files, at once, and the album moves to Library. Names, covers and the rest are done in Library, where the album's **Changes** can undo it. Tick several sure folders to use them together.
 - **Pick a release:** no release came close enough. Open the row to see the releases it could be, with their scores, and each track beside its file; choose one and **Use** it. **Paste a release link** takes a MusicBrainz release, or a Discogs release once the Discogs plugin is on.
 - **No match:** nothing was found. **Edit** sets every tag by hand. **Save** writes them into the files at once; the folder stays in Identify, marked **Edited**, until **Add to Library** moves it there.
 - **In Library:** the folders already identified; **Open in Library** goes to the album.
+
+An opened folder that had something written to it, such as an edit, shows its **Changes**, each with **Undo** (see [Put back](#put-back)).
 
 A folder that failed because a service was busy or couldn't be reached is tried again with **Identify**.
 
@@ -55,15 +57,15 @@ What the players show of them ([Finding 015](https://github.com/gcarstoiu/gexis-
 - **Sure enough at**, from 75% to 100% (96% unless changed). 100% is a perfect match: every track, length and tag agrees. A lower score asks you to pick a release for fewer folders, but more of the sure ones can be the wrong release: another edition, or another album with the same songs. A higher one asks you about more.
 - **Releases that are sure enough:**
   - **Wait for Use**, the default: nothing is written until you use the release in Identify.
-  - **Write when identifying ends:** their tags are written as soon as identifying ends, without being shown first, as one job on **Jobs** ("Write sure releases"). A wrong release is written before anyone sees it; each album can still be undone from Jobs.
+  - **Write when identifying ends:** their tags are written as soon as identifying ends, without being shown first, as one job on **Jobs** ("Write sure releases"). A wrong release is written before anyone sees it; each album can still be undone from its **Changes**, in Library.
 
 Both hold from the next time folders are identified; folders identified already stay as they are until they are identified again. Identifying can be paused and resumed on **Jobs**, and carries on after a restart. Each outside service keeps its own limit, shared by every library.
 
 ## Jobs
 
-**Jobs**, in the menu, lists what was started in one timeline, each with every job it took: a check with its health report, identifying with the writing of its sure releases, and each look at a watched folder with its check, identifying and writing, marked **Watched folder**. **Now** is what runs, with how far it has got, **Pause** and **Cancel**; **Up next**, what waits and for what; then what finished **Today**, **Yesterday** and **Earlier**, newest first, each saying in one line what it came to, such as "2 albums identified · 1 sure, waiting for Use · 1 waits for a release to be picked". Each opens one report for all its jobs, with what can be done about it: **Undo** for what was written, **Open Identify** or **Open the preview** for what was found, **Open the health report** for the latest check. Its jobs follow, each opening its own report.
+**Jobs**, in the menu, shows what runs now, each thing started with every job it takes: a check with its health report, identifying with the writing of its sure releases, and each look at a watched folder with its check, identifying and writing, marked **Watched folder**. **Now** is what runs, with how far it has got, **Pause** and **Cancel**; **Up next**, what waits and for what. Finished jobs aren't listed: what was written is in each album's **Changes**, in Library, with **Undo**, and what an action found waits in its sheet, on Library.
 
-The **Jobs** button at the top of every page shows a ring for how far what runs has got and how many jobs run or wait. It opens what runs and waits, the watched folder and the last five things finished, each with **Report**; **All jobs** opens the page. On a phone it sits beside **Menu**.
+The **Jobs** button at the top of every page shows a ring for how far what runs has got and how many jobs run or wait. It opens what runs and waits, and the watched folder; **All jobs** opens the page. On a phone it sits beside **Menu**.
 
 ## Library
 
@@ -75,7 +77,7 @@ The **Library** page lists the albums of the library shown that are identified: 
 - **Filters:** **+ Add a condition** narrows the albums shown by what they are (artist, album artist, title, genre, year, folder, format, lossless or lossy, number of tracks, when added: in the last so many minutes, hours, days or weeks, or longer ago than that, and old tags), by their sound (sample rate, bit depth, bit rate, tempo, key and mood: an album counts when one of its tracks does), by what the curator did (cover, lyrics, tempo, key and moods, artist picture, changed by the curator), or by a section of the health report. Every condition must hold; a condition with several values takes any of them. A chip opens its condition to change it, and its × removes it. **Save as…** keeps the conditions under a name in the **Filters** menu of every library, where they can be renamed or deleted; a folder condition only finds albums in the library it was made in. Lyrics, tempo, key, moods and hi-res come from the files themselves: the first check after updating to 0.1.0-rc.8 or later reads every file once more to learn them.
 - **What each album could use** shows as small icons on its card, and in the list's **Could use** column.
 
-**Library's actions,** in one panel above the albums, "What the 6 albums could use": **Rename**, **Covers**, **Clean up**, **Sound**, **Lyrics** and **Artist pictures**, each counting the albums that need it, such as "3 named differently" or "7 without a cover". They act on the albums shown, after search and filter; once albums are selected (**Select**), on those, and the panel stays in view while you select. Each opens a sheet saying for which albums, what it changes, which services it asks and how long it takes, then **Start**. Each acts only on the albums that need it, and what it finds waits in the **preview**.
+**Library's actions,** in one panel above the albums, "What the 6 albums could use": **Rename**, **Covers**, **Clean up**, **Sound**, **Lyrics** and **Artist pictures**, each counting the albums that need it, such as "3 named differently" or "7 without a cover". They act on the albums shown, after search and filter; once albums are selected (**Select**), on those, and the panel stays in view while you select. Each acts only on the albums that need it. A tile counts what its action found and isn't written yet ("2 found · not written"), or how far it has got ("Finding · 3 of 12"), and opens it. Writing is done in the action's own sheet, in three steps shown at its top (see [Check and write](#check-and-write)): **Start**, **Find**, **Check and write**.
 
 - **Rename:** folder and file names, by the library's names (see [Folder and file names](https://github.com/gcarstoiu/gexis-curator/wiki/Guide-Libraries#folder-and-file-names)). It puts disc folders in one folder, numbering each file by its disc (1-01, 2-01); brings an album's tracks from another album's folder; and gives each album of a folder holding two its own folder. Audio files that fit no track stay where they are. No tag is touched.
 - **Covers:** the front cover of each album, from the first of your cover sources, in the order set in **Settings → Profiles**, that has one for the release its files name. Embedded in its files and saved as `cover.jpg`.
@@ -84,11 +86,13 @@ The **Library** page lists the albums of the library shown that are identified: 
 - **Lyrics:** from LRCLIB, once turned on in the library's profile (see below).
 - **Artist pictures:** pictures, backgrounds and biographies for the albums' artists (see below).
 
-**Edit together**, with albums selected, changes their album artist, genre or year.
+**Edit together**, with albums selected, changes their album artist, genre or year. **Work out the changes** shows what each album would get, to check and write as an action's are.
 
 **An album** opens beside the list, or in its place on a phone. It shows its cover, its tag (**Identified**, or **Edited** for one added by hand), its release, its folder, its sound (format, bit depth and sample rate, bit rate; the range of its tempos, its moods and how many tracks have lyrics) and its tracks, each with its tempo, key, moods and whether it has synced (S) or plain (P) lyrics. A track opens on every tag it has, its audio and loudness, the old tags other programs left, and its lyrics; **Edit this track** opens Edit there. **Edit** and **Identify again** come first.
 
-**For this album**, in the album's panel, lists the same actions, each saying what the album has, such as "No front cover yet", "Analysed" or "In 2 disc folders; Rename puts them in one", with its button. **Rename…**, **Analyse…** and **Find lyrics…** work out what they would change for this album, then show it: the folders and file names now and after, each track's tempo, key and moods, or what LRCLIB had for each track. **Rename**, **Write these tags** or **Write lyrics** writes it at once, without the preview; **Cancel** leaves the album as it was. **Clean up…** lists the album's old tags, then **Remove them** writes at once. **Find a cover…** and **Find a picture…** open the finders below. Jobs can undo what they write. While changes for the album wait in the preview, Rename, Clean up, Sound and Lyrics wait until those are applied or removed from the preview.
+**For this album**, in the album's panel, lists the same actions, each saying what the album has, such as "No front cover yet", "Analysed" or "In 2 disc folders; Rename puts them in one", with its button. **Rename…**, **Analyse…** and **Find lyrics…** work out what they would change for this album, then show it: the folders and file names now and after, each track's tempo, key and moods, or what LRCLIB had for each track. **Rename**, **Write these tags** or **Write lyrics** writes it at once; **Cancel** leaves the album as it was. **Clean up…** lists the album's old tags, then **Remove them** writes at once. **Find a cover…** and **Find a picture…** open the finders below. While what an action found for several albums waits to be written, the album's row says **Found, not written yet**, with **Open** for that action's sheet; Rename, Clean up, Sound and Lyrics wait until it is written or discarded.
+
+**Changes**, in the album's panel, lists what was written to the album, newest first, each with when and **Undo**, for as long as the undo records are kept (see [Put back](#put-back)).
 
 An album's sound analysis or lyrics look-up asked for here runs at once, whatever the hours set in **Settings → Sound**.
 
@@ -113,9 +117,9 @@ An album's sound analysis or lyrics look-up asked for here runs at once, whateve
   - **All tags** opens every other tag of the track: artist for sorting, tracks on the disc, discs; composer and composer for sorting, lyricist, arranger; disc title, subtitle; ISRC. Below them is what is shown but not edited: the audio (format, length, bitrate, sample rate, bit depth, channels, size), loudness values, the MusicBrainz recording, the AcoustID, and old tags other programs wrote under names the curator doesn't know.
 - **The cover:** choose an image from the mounted folders, starting at the album's own, or upload one from this device. JPEG and PNG only. It is embedded in every file and saved as `cover.jpg` (or `cover.png`); the original stays where it is.
 
-**Save** writes the changes into the files at once, without the preview, and Jobs can undo it. An edit never renames: names are Rename's, in Library. From Identify, the folder then stays there, marked **Edited**, until **Add to Library**. An album whose changes already wait in the preview is edited there instead: **Add to the preview** joins the changes to what waits.
+**Save** writes the changes into the files at once, and the album's **Changes**, in Library, can undo it. An edit never renames: names are Rename's, in Library. From Identify, the folder then stays there, marked **Edited**, until **Add to Library**. An album with what an action found waiting to be written is edited once that is written or discarded.
 
-Fields edited by hand stay as they were set. Identifying the album again leaves them alone. **Undo** on Jobs returns the files as they were, and the fields count as edited no longer.
+Fields edited by hand stay as they were set. Identifying the album again leaves them alone. **Undo**, in the album's Changes, returns the files as they were, and the fields count as edited no longer.
 
 An album with a file that can't be read can't be edited until that file is set aside or left as it is.
 
@@ -124,27 +128,26 @@ An album with a file that can't be read can't be edited until that file is set a
 Each finding of the health report, on Home, has a button for what can be done about it.
 
 - **Edit:** for an album with tags missing or disagreeing, track numbers missing or shared, or no release found.
-- **Albums without MusicBrainz IDs:** **Identify** for an album not identified yet, **Open Identify** for one that waits there, **Open the preview** for one whose changes wait there, **Edit** otherwise.
+- **Albums without MusicBrainz IDs:** **Identify** for an album not identified yet, **Open Identify** for one that waits there, **Open Library** for one with changes waiting to be written, **Edit** otherwise.
 - **Albums without a front cover:** **Add a cover** opens Edit at the album's folder.
-- **Albums split across folders:** **Put together** asks which folder the album goes into. When the preview is applied, the other folders' files move there. A file whose name is taken is kept as "name (2)". A folder emptied by the move is removed only if nothing else is in it. Not in a library that builds a clean copy: its originals are never moved. Identified as the same release, the parts land in one folder of the copy.
+- **Albums split across folders:** **Put together** asks which folder the album goes into; the other folders' files move there at once. A file whose name is taken is kept as "name (2)". A folder emptied by the move is removed only if nothing else is in it. Not in a library that builds a clean copy: its originals are never moved. Identified as the same release, the parts land in one folder of the copy.
 - **Albums with files that can't be read:** **Choose** between two things.
-  - **Move it aside:** into `.set-aside`, a hidden folder in the library's folder, when the preview is applied. Undo returns it. The curator's checks skip hidden folders; whether a player shows them depends on the player, which wasn't checked.
+  - **Move it aside:** into `.set-aside`, a hidden folder in the library's folder, at once. **Undo**, in the album's Changes, returns it. The curator's checks skip hidden folders; whether a player shows them depends on the player, which wasn't checked.
   - **Leave it:** nothing changes on disk. The file moves to "Albums with files left as they are", where **Flag it again** undoes that. Identifying and editing skip it, so the rest of its album can be identified and edited.
 
 Putting folders together and setting a file aside each change what an album is, so it is identified again.
 
-## Preview
+## Check and write
 
-The preview holds what Library's actions find for several albums, and the artist pictures and biographies found from Home, before anything is written:
+An action started for several albums, in Library's panel or from Home, runs in its own sheet, in three steps:
 
-- tags, from and to;
-- the cover, and where it comes from;
-- the new folder and file names;
-- each track's tempo, key and moods (**Sound**), and each track's lyrics (**Lyrics**).
+- **Start:** for which albums, what it changes, which services it asks, how long it takes, and that nothing is written until you write it. Albums with something else waiting to be written are left out, and the sheet says which. Clean up's sheet lists the old tags to clear, with ticks.
+- **Find:** how far it has got, with **Stop**. **Close** leaves it running: a chip under Library's heading names the action, how many albums and how far it has got, and **Open** shows the sheet again. A sound analysis waits for its hours, as set in **Settings → Sound**.
+- **Check and write:** every album it found something for, ticked. An album opens on what changes: the folders and file names now and after; the old tags removed; the cover and where it comes from; each track's tempo, key and moods; each track's lyrics; or each tag from and to. Untick an album to leave it as it is.
 
-Untick an album to leave it out. **Remove from the preview**, or **Remove the edit**, takes an album out: it stays as it was.
+**Write** writes the ticked albums, and the unticked ones stay as they were. Each file is written as a copy first, then swapped in, and the undo record keeps what each file had. Right after, the message at the bottom offers **Undo** for the whole run; later, each album's **Changes** can undo it. **Discard** writes nothing, and every album stays as it was. Closed at this step, the run keeps its chip on Library until it is written or discarded.
 
-**Apply** writes the ticked albums. Its sheet says how many albums and files are written. Each file is written as a copy first, then swapped in, and the undo record keeps what each file had. An album whose files changed since its changes were worked out is not applied: do the action again. While a sound analysis or a lyrics look-up is still to do on some of the albums, a note above the list says so, with the time it should take, and each such album is tagged; the Apply sheet offers **Wait**, so the albums are applied once. Results that came while an album was busy are proposed by themselves once it is free.
+An album whose files changed since its changes were worked out is not written, and its row says why: do the action again. A run that found nothing to write says so, and why. Results that came while an album was busy with another job are shown once it is free.
 
 Audio files in an album's folder that fit none of its tracks stay where they are, with their lyrics files; they are neither moved nor copied with the album. Covers, booklets and the other files that aren't audio go with it. The next check of the library reads the old folder on its own, and it waits in Identify as a new folder.
 
@@ -157,7 +160,7 @@ Home's to-do list says how many album artists have no picture or biography yet; 
 
 An album credited to several artists, such as one artist presenting another, is filed under the first credited artist (see [Folder and file names](https://github.com/gcarstoiu/gexis-curator/wiki/Guide-Libraries#folder-and-file-names)), so an artist's collaborations share its folder. An artist whose albums are still in several folders is left out until they are in one, which **Rename**, in Library, does. Various Artists, which MusicBrainz credits compilations to, is never looked up.
 
-Each picture and text comes from the first source, in the order the library's profile sets in **Settings → Profiles**, that has it (see [Services and keys](https://github.com/gcarstoiu/gexis-curator/wiki/Guide-Services)). **Artist pictures**, in Library's panel, does the same for the albums shown or selected. What is found waits in the **preview**, under **Artists**, with its source and licence. Applying it writes into the artist's folder:
+Each picture and text comes from the first source, in the order the library's profile sets in **Settings → Profiles**, that has it (see [Services and keys](https://github.com/gcarstoiu/gexis-curator/wiki/Guide-Services)). **Artist pictures**, in Library's panel, does the same for the albums shown or selected. What is found shows in the **Artist pictures** sheet, each picture and text with its source and licence, to check and write (see [Check and write](#check-and-write)). **Write** puts into the artist's folder:
 - `folder.jpg` and `artist.jpg`, the same picture: Jellyfin and Plex look for the first, Lyrion and Gexis Player for the second;
 - `fanart.jpg`, a background, when one was found;
 - `artist.nfo`, with the biography and its credits, read by Jellyfin and Lyrion's Music & Artist Information plugin.
@@ -170,7 +173,7 @@ A file already there is never replaced, except a picture the curator wrote there
 
 Home's to-do list says how many albums haven't been analysed; **Analyse** (or **Sound**, in Library's panel, for the albums shown or selected) works out each track's tempo and key from its sound, on your own server, after a sheet saying how many albums, roughly how long at your settings, and that nothing is written yet. Nothing is sent anywhere. Moods (happy, sad, relaxed, aggressive, party, danceable, acoustic, electronic, instrumental) and about 400 styles need the mood and style models, which you download once in **Settings → Sound** (see [Services and keys](https://github.com/gcarstoiu/gexis-curator/wiki/Guide-Services)).
 
-What is found waits in the **preview** with a **Sound** tab listing each track's values. For one album, **Analyse…** in its panel shows them, and **Write these tags** writes them at once:
+What is found shows in the **Sound** sheet, each album opening on its tracks' values, to check and write. For one album, **Analyse…** in its panel shows them, and **Write these tags** writes them at once:
 - a tempo or key is written only to a file that has none, in standard notation for the key ("Am");
 - moods are added to the file's moods, and up to three styles to its genres; nothing already there is removed;
 - a value the analysis isn't sure enough of is shown in grey and not written. **Written when the analysis is**, in the library's profile, sets how sure: Sure, Fairly sure or Every value.
@@ -193,7 +196,7 @@ It runs beside identifying and writing, which don't wait for it, and carries on 
 
 Lyrics are off until you turn them on in the library's profile: **Settings → Profiles → Lyrics from LRCLIB**. Its sheet says first where they come from: LRCLIB, a free, crowd-sourced collection that states no licence for its lyrics, so keeping them in your files is your choice.
 
-With lyrics on, Home's to-do list says how many tracks haven't been looked up; **Find lyrics** (or **Lyrics**, in Library's panel, for the albums shown or selected) asks LRCLIB for each track without synced lyrics, by its title, artist, album and length. What is found waits in the **preview**, with a **Lyrics** tab showing each track's result and the text. For one album, **Find lyrics…** in its panel shows what was found, and **Write lyrics** writes it at once:
+With lyrics on, Home's to-do list says how many tracks haven't been looked up; **Find lyrics** (or **Lyrics**, in Library's panel, for the albums shown or selected) asks LRCLIB for each track without synced lyrics, by its title, artist, album and length. What is found shows in the **Lyrics** sheet, each album opening on each track's result, to check and write. For one album, **Find lyrics…** in its panel shows what was found, and **Write lyrics** writes it at once:
 - **synced lyrics** are saved in the track and in a `.lrc` file beside it, with the same name;
 - **plain lyrics** are saved in the track and in a `.txt` file;
 - lyrics already synced are never changed, and plain ones are replaced only by synced ones;
@@ -208,18 +211,18 @@ What the players show, checked with their default settings:
 
 ## Put back
 
-On **Jobs**, each apply job has a report: the albums written, those not applied and why, and the covers saved.
+Each album's **Changes**, in its panel on the Library page, or on its opened row in Identify, lists what was written to it: Identify's Use, a run's Write, one album's action, a cover, Edit, putting folders together or setting a file aside, each with when.
 
-- **Undo** puts back one album, or every album of the job: what Use, the preview's Apply or one album's action wrote.
-- A file changed since it was written is left as it is, and the report says which.
+- **Undo** asks first, then puts back the album's files as they were before that write. Right after a run's Write, the message at the bottom offers **Undo** for every album of the run.
+- A file changed since it was written is left as it is, and a message names it.
 
 The undo records are kept until they are cleared, in Settings → Undo, which shows the space they use.
 
 ## Covers
 
-- **Covers**, in Library's panel, finds the front cover of the albums shown or selected, by the release their files name, from the first of your cover sources, in the order set in **Settings → Profiles**, that has one. What it finds waits in the preview. From the Cover Art Archive it takes the release's front cover at 1200 pixels, else at 500, used only when its shorter side is at least 500 pixels and its sides differ by at most 5%.
+- **Covers**, in Library's panel, finds the front cover of the albums shown or selected, by the release their files name, from the first of your cover sources, in the order set in **Settings → Profiles**, that has one. What it finds shows in its sheet to check and write. From the Cover Art Archive it takes the release's front cover at 1200 pixels, else at 500, used only when its shorter side is at least 500 pixels and its sides differ by at most 5%.
 - **Otherwise** the files keep the cover they have.
-- **Find a cover…**, in an album's panel on the Library page and beside the cover in Edit, asks every source at once: the Cover Art Archive (the release's front, back and booklet, then its release group's front), fanart.tv and TheAudioDB where their keys are set, and the pictures in the album's own folder. All they offer shows in one grid, largest first, each with its size, source and what it is; one smaller than 500 pixels or not square is marked. From an album's panel, **Write this cover** writes the one chosen at once, and Jobs can undo it; from Edit, it goes back to Edit and is written with Save. **Upload one** sits beside it.
+- **Find a cover…**, in an album's panel on the Library page and beside the cover in Edit, asks every source at once: the Cover Art Archive (the release's front, back and booklet, then its release group's front), fanart.tv and TheAudioDB where their keys are set, and the pictures in the album's own folder. All they offer shows in one grid, largest first, each with its size, source and what it is; one smaller than 500 pixels or not square is marked. From an album's panel, **Write this cover** writes the one chosen at once, and the album's Changes can undo it; from Edit, it goes back to Edit and is written with Save. **Upload one** sits beside it.
 - **Where it goes:** the cover is embedded in each file and saved in the album's folder as `cover.jpg` (or `cover.png`). A folder's own cover file is kept, unless the cover comes from the Cover Art Archive.
 
 ## Diagnostics and errors

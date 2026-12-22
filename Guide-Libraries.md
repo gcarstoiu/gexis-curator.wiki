@@ -22,7 +22,7 @@ A profile holds:
 - A profile can be renamed.
 - A profile can be removed once no library uses it.
 
-**Changing a profile** changes every library that uses it. Albums waiting in their previews are worked out again, with no new look-ups. Albums already written stay as they are. Matching's settings are used from the next match.
+**Changing a profile** changes every library that uses it. Albums with changes waiting to be written are worked out again, with no new look-ups. Albums already written stay as they are. Matching's settings are used from the next match.
 
 **Which profile a library uses** is its **Profile** row in Settings → Libraries. Another one works its waiting albums out again in the same way.
 
@@ -30,13 +30,13 @@ A profile holds:
 
 ## What it does with the files
 
-- **Clean in place:** changes the files where they are, after a preview. The undo record keeps what each file had.
+- **Clean in place:** changes the files where they are, once you have checked what changes. The undo record keeps what each file had.
 - **Build a clean copy:** leaves the originals untouched and writes a tidied copy into another folder. The originals are never written to.
 
 **Copying into another library:** when a library's copies go into another library's folder, they are written the way that library is: its players, names and ID3 version. One folder never mixes two styles.
 
 **Changing it later:** it is the profile's, and can be changed there at any time. A profile that builds a clean copy asks, for each library that uses it, where its copies go.
-- Albums waiting in the preview are worked out again for the new place, with no new lookups.
+- Albums with changes waiting to be written are worked out again for the new place, with no new lookups.
 - Albums already written stay as they are.
 - Put back returns each album the way it was written: a copy is removed, and an album changed in place gets back what it had.
 
@@ -48,7 +48,7 @@ A library cleaned in place can watch a folder for new music, such as where downl
 - A sure release waits in Identify for Use, or is written when identifying ends, as the library's profile says. For the others, you pick the release in Identify.
 - Applied, the album is tagged and moved into the library's folder by its names, players and ID3 version. The emptied folder is removed; the watched folder itself never is. **Put back** moves it back and returns its tags.
 - Until then it stays in the watched folder. So does an album whose folder already exists in the library: it is never merged.
-- The watched folder shows in the library picker as **Incoming for** the library, with its own Home, Identify and preview; the library's Home lists its new albums among the to-dos.
+- The watched folder shows in the library picker as **Incoming for** the library, with its own Home, Identify and Library; the library's Home lists its new albums among the to-dos.
 - Turning it off leaves the albums there as they are and drops what waits for them. It is refused while an album moved in can still be put back.
 
 ## Folder and file names
@@ -68,7 +68,7 @@ For example, `AAGSF/2009 - Galaxy Sleep/01 Star.mp3`.
 - Each disc of an album is numbered from 1. On an album of several discs, a name without `%disc%` starts with the disc: `2-01 Title`.
 - Track and disc numbers are written with two digits.
 
-**Changing the pattern:** albums waiting in the preview take the new names, with no new lookups. Albums already written keep theirs.
+**Changing the pattern:** albums with changes waiting to be written take the new names, with no new lookups. Albums already written keep theirs.
 
 ## The players that read it
 
@@ -82,7 +82,7 @@ Tags are written so that every ticked player reads them: Gexis Player, Lyrion, J
 - ID3v2.4 is the default, and keeps several artists apart.
 - ID3v2.3 is for players that read only that version. In it, several artists can't be kept apart, except in Lyrion and Gexis Player.
 
-**Changing the players or the ID3 version:** albums waiting in the preview follow at once. Albums already written keep their tags.
+**Changing the players or the ID3 version:** albums with changes waiting to be written follow at once. Albums already written keep their tags.
 
 ## Several libraries
 
@@ -95,7 +95,7 @@ Tags are written so that every ticked player reads them: Gexis Player, Lyrion, J
 
 The new library is shown at once. **Add and check it** starts its first check, which only reads; **Add it** reads nothing yet.
 
-**The library shown:** Home, Identify, Library, Preview and Jobs show one library.
+**The library shown:** Home, Identify, Library and Jobs show one library.
 - On a computer it is named at the top of the side menu.
 - On a phone it is named in the top bar, beside the page.
 - Tapping it lists every library, with **New library** and **Library settings**.

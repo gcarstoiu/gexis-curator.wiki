@@ -20,3 +20,15 @@
 
 - Nothing is written before it has been seen, and each album can still be put back.
 - Everything else that waited in the preview finds its place in the sheet that started it: Home's look-ups, the health report's Put together and Move aside, Edit, and an artist's pictures.
+
+## Claude's calls while building it (#136, #137)
+
+For George's review at the phase's end:
+
+- **Unticked albums** are discarded when the ticked ones are written, so a run leaves nothing half-waiting.
+- **The health report's Put together and Move it aside** write at once after their sheet, as Edit does, with Undo beside the message, since each concerns one album and its sheet already shows what moves.
+- **A run that finds nothing** says so in its sheet, and why, from its job's albums. **A write refused** for an album (its files changed since) says why on its row.
+- **An Undo that leaves files** changed since they were written names them in a message that stays until closed, as Jobs' report used to.
+- **Changes on an opened row in Identify** too, for a folder written to before it is in Library (an edit, putting together, setting aside), so Undo isn't lost there with Jobs' history gone.
+- **Waiting changes from older versions**, whose job is no action, are named after what they do: Rename when files move, else Edit.
+

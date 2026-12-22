@@ -12,4 +12,4 @@ Every browser is asked for the password set at first start. **Change the passwor
 
 ## A forgotten password
 
-Remove the file `password` in the curator's data folder (`/config/password` inside the container). Then open the page again and set a new password. The libraries, the preview and the undo records are kept.
+Remove the file `password` in the curator's data folder (`/config/password` inside the container). Then open the page again and set a new password. The libraries, the changes waiting to be written and the undo records are kept.

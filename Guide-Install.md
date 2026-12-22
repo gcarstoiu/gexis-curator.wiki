@@ -78,7 +78,7 @@ The curator can sit behind a reverse proxy. A request that comes through a proxy
 
 ## Updating
 
-Pull the new version's image and recreate the container with the same folders. The database is upgraded when the new version starts. Albums waiting in the preview and the undo records are kept.
+Pull the new version's image and recreate the container with the same folders. The database is upgraded when the new version starts. Changes waiting to be written and the undo records are kept.
 
 ## What it contacts
 

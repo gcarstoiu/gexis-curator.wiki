@@ -14,7 +14,7 @@ The curator's page always asks for a password, which is set here.
 
 - **Folder:** Browse opens the folders mounted into the container; open folders until you're in the one that holds the library's music, then use it. It can be a whole mounted folder or any folder inside one, but not a folder inside another library, nor one that holds another library. A folder mounted read-only can only build a clean copy.
 - **What it does with the files:**
-  - **Clean in place** changes the files where they are, after a preview. The undo record keeps what each file had.
+  - **Clean in place** changes the files where they are, once you have checked what changes. The undo record keeps what each file had.
   - **Build a clean copy** leaves the originals untouched and writes a tidied copy into another folder, chosen the same way. That needs room for a second copy, and a folder mounted with write access, outside the library's own.
 - **The players that read it:** Gexis Player, Lyrion, Jellyfin and Plex. Tags are written so that every ticked player reads them; see [Libraries](https://github.com/gcarstoiu/gexis-curator/wiki/Guide-Libraries).
 
@@ -33,4 +33,4 @@ AcoustID identifies a song by its sound, which matters for files whose tags are 
 - **Open the curator:** opens it without reading anything, to look around first.
 - **Check the library now:** reads each file's tags, covers and folder for the health report. It changes nothing.
 
-Either way, nothing is written until you have seen it: in Identify before Use, in an album's own sheet, or in the preview. The one exception is a library whose profile is later set to write sure releases when identifying ends.
+Either way, nothing is written until you have seen it: in Identify before Use, in an album's own sheet, or in the sheet of an action started for several albums. The one exception is a library whose profile is later set to write sure releases when identifying ends.
