@@ -17,6 +17,15 @@
 2. **Per album, the user picks the default artist.** That artist's picture and biography are the album's default: shown with the album, and written into its folder. Until the user picks, it is the first artist's.
 3. **Per artist, the user picks the default picture and biography.** The user chooses from those found, rather than the curator taking the first source's.
 
+4. **In the album's folder:** the picture of the artist shown with the album is written as `artist.jpg` and their biography as `artist.nfo`. No `folder.jpg` goes there, because many players read it as the album's cover (George, 22 December 2026).
+
+## Drawn
+
+The canvas page "Albums with two artists" shows these screens:
+- the opened album, with both artists as chips and "Shown with this album";
+- the Artists view, with the album under each artist;
+- an artist's page, with its picture and biography and their chooser.
+
 ## Consequences
 
 - The index keeps the album artists each file credits (read version 4, #135), which the screens need to show each artist.
