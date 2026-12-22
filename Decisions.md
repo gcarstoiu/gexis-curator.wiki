@@ -85,6 +85,7 @@ George's decisions are short records, paraphrased in the intent of what he said.
 | [0077](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0077-two-albums-in-one-folder-split) | 2026-12-21 | A folder holding two albums is split, each to its own folder, each sure enough on its own or the folder waits in Review (George's); Match as one album on the row (Claude's) |
 | [0078](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0078-tracks-go-to-their-album) | 2026-12-21 | Tracks stored in another album's folder go to their album's folder when it is applied (George's); Leave them here or there on the rows, found by fingerprints or tags (Claude's) |
 | [0079](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0079-identify-and-library-apart) | 2026-12-22 | Identify and Library apart: a release used is written at once (tags only); Library shows identified albums as today's page and acts on one album in place or on several through the preview; joins at Rename; Actions page, recipes and Review go; M2 reworded (George's); one panel acts on the albums shown or selected (Claude's) |
+| [0080](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0080-albums-with-several-artists-shown-each-with-its-picture) | 2026-12-22 | An album credited to several artists shows each, with their own picture, biography and page, as Discogs does; per album the user picks which artist is the default (first until then), per artist which picture and biography; drawn before it is built |
 
 ## Technical log (Claude)
 

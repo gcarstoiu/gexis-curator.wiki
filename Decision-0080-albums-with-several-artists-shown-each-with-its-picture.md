@@ -1,0 +1,24 @@
+# 0080 An album with several artists shows each, with its own picture
+
+- **Date:** 2026-12-22
+- **Decided by:** George, on 22 December 2026, in Claude Code, from his findings on rc.19 (paraphrased, not his exact words).
+- **Status:** Accepted. It is drawn on the design canvas before it is built.
+
+## Context
+
+- An album credited to several artists is filed under the first of them ([0062](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0062-collaborations-filed-under-the-first-credited-artist)).
+- Library shows its credit as one name, and the artist look-up writes a picture and a biography into one artist's own folder.
+- George asked for such albums to be shown the way Discogs shows them: each artist named, each with a picture.
+- Claude asked where the second artist's picture should go when that artist has no folder of their own. George answered that the user decides, case by case. Asked whether he meant per album or per artist, he chose both.
+
+## Decision
+
+1. **Each artist is shown.** An album credited to several artists shows each of them, as Discogs does, and each has their own picture, biography and artist page. In Artists, the album is listed under each of them.
+2. **Per album, the user picks the default artist.** That artist's picture and biography are the album's default: shown with the album, and written into its folder. Until the user picks, it is the first artist's.
+3. **Per artist, the user picks the default picture and biography.** The user chooses from those found, rather than the curator taking the first source's.
+
+## Consequences
+
+- The index keeps the album artists each file credits (read version 4, #135), which the screens need to show each artist.
+- The artist look-up asks for each credited artist by their own MusicBrainz artist ID.
+- Pictures and biographies found are kept for each artist, with the user's choice of default.
