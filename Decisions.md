@@ -86,6 +86,7 @@ George's decisions are short records, paraphrased in the intent of what he said.
 | [0078](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0078-tracks-go-to-their-album) | 2026-12-21 | Tracks stored in another album's folder go to their album's folder when it is applied (George's); Leave them here or there on the rows, found by fingerprints or tags (Claude's) |
 | [0079](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0079-identify-and-library-apart) | 2026-12-22 | Identify and Library apart: a release used is written at once (tags only); Library shows identified albums as today's page and acts on one album in place or on several through the preview; joins at Rename; Actions page, recipes and Review go; M2 reworded (George's); one panel acts on the albums shown or selected (Claude's) |
 | [0080](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0080-albums-with-several-artists-shown-each-with-its-picture) | 2026-12-22 | An album credited to several artists shows each, with their own picture, biography and page, as Discogs does; per album the user picks which artist is the default (first until then), per artist which picture and biography; drawn before it is built |
+| [0081](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0081-check-and-write-where-it-started) | 2026-12-22 | No preview page: what an action finds for several albums is checked and written in the sheet that started it, kept as a chip on Library when closed; Undo with each album's Changes; Jobs shows only what runs |
 
 ## Technical log (Claude)
 
