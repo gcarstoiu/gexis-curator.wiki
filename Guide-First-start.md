@@ -26,11 +26,11 @@ AcoustID identifies a song by its sound, which matters for files whose tags are 
 
 - **Connect with AcoustID:** opens acoustid.org to approve the curator; the key arrives by itself.
 - **Paste a key:** copied from acoustid.org after signing in.
-- **Not now:** matching still works from the tags, track count and lengths. Files with wrong or missing tags can't be identified until a key is added, in Settings → Services and keys.
+- **Not now:** identifying still works from the tags, track count and lengths. Files with wrong or missing tags can't be identified until a key is added, in Settings → Services and keys.
 
 ## 4. Ready
 
 - **Open the curator:** opens it without reading anything, to look around first.
 - **Check the library now:** reads each file's tags, covers and folder for the health report. It changes nothing.
 
-Either way, nothing is written until a change has been seen in the preview and applied, unless the library's profile is later set to apply sure matches when matching ends.
+Either way, nothing is written until you have seen it: in Identify before Use, in an album's own sheet, or in the preview. The one exception is a library whose profile is later set to write sure releases when identifying ends.

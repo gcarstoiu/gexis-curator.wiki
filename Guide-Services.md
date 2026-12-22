@@ -19,7 +19,7 @@ Before saving, the curator asks the mirror for a release and runs a search. It s
 - something answers, but not as MusicBrainz does;
 - there are no search indexes yet.
 
-A mirror is asked as fast as it answers. Albums already matched keep their results.
+A mirror is asked as fast as it answers. Albums already identified keep their results.
 
 ## AcoustID
 
@@ -27,7 +27,7 @@ AcoustID identifies songs by their sound. The curator fingerprints files with Ch
 - **Connect with AcoustID** opens acoustid.org to approve.
 - **Or paste the key** from acoustid.org.
 
-From 1 January 2027, AcoustID's lookups need a user key as well as the application's ([acoustid.org/webservice](https://acoustid.org/webservice)). Without a key, matching still works from tags, track counts and lengths.
+From 1 January 2027, AcoustID's lookups need a user key as well as the application's ([acoustid.org/webservice](https://acoustid.org/webservice)). Without a key, identifying still works from tags, track counts and lengths.
 
 ## The Cover Art Archive
 

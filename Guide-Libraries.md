@@ -44,11 +44,11 @@ A profile holds:
 
 A library cleaned in place can watch a folder for new music, such as where downloads or rips land: **Watched folder** in its settings. The folder must be inside a mounted folder, outside every library's, and writable. The curator looks there every minute, 5 minutes, 15 minutes or hour (5 at first).
 
-- A new album is checked and matched once its files have stopped changing for 2 minutes, and its folder's listing hasn't changed for 2 minutes either, so a copy still under way is left alone.
-- A sure match waits in the preview, or is applied, as the library's profile says. The others wait in Review.
+- A new album is checked and identified once its files have stopped changing for 2 minutes, and its folder's listing hasn't changed for 2 minutes either, so a copy still under way is left alone.
+- A sure release waits in Identify for Use, or is written when identifying ends, as the library's profile says. For the others, you pick the release in Identify.
 - Applied, the album is tagged and moved into the library's folder by its names, players and ID3 version. The emptied folder is removed; the watched folder itself never is. **Put back** moves it back and returns its tags.
 - Until then it stays in the watched folder. So does an album whose folder already exists in the library: it is never merged.
-- The watched folder shows in the library picker as **Incoming for** the library, with its own Home, Review and preview; the library's Home lists its new albums among the to-dos.
+- The watched folder shows in the library picker as **Incoming for** the library, with its own Home, Identify and preview; the library's Home lists its new albums among the to-dos.
 - Turning it off leaves the albums there as they are and drops what waits for them. It is refused while an album moved in can still be put back.
 
 ## Folder and file names
@@ -95,7 +95,7 @@ Tags are written so that every ticked player reads them: Gexis Player, Lyrion, J
 
 The new library is shown at once. **Add and check it** starts its first check, which only reads; **Add it** reads nothing yet.
 
-**The library shown:** Home, Library, Review, Preview and Jobs show one library.
+**The library shown:** Home, Identify, Library, Preview and Jobs show one library.
 - On a computer it is named at the top of the side menu.
 - On a phone it is named in the top bar, beside the page.
 - Tapping it lists every library, with **New library** and **Library settings**.
