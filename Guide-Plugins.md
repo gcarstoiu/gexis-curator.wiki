@@ -28,7 +28,7 @@ Sends a message when a job finishes, through [Apprise](https://github.com/caronc
 **Settings:**
 - **Where to send:** one or more Apprise addresses, separated by spaces, such as `gotifys://gotify.example.org/token` or `ntfys://ntfy.sh/your-topic`.
 - **After a check:** on by default.
-- **After matching:** on by default. Says how many albums are ready and how many wait for review.
+- **After matching:** on by default, after folders are identified. Says how many are sure and waiting for Use, and how many wait for a release to be picked.
 - **After applying or putting back:** off by default.
 
 **Send a test message** on its sheet checks the address. The sheet also shows the last result.
