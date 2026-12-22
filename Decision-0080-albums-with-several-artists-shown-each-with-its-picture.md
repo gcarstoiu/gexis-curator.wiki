@@ -31,3 +31,15 @@ The canvas page "Albums with two artists" shows these screens:
 - The index keeps the album artists each file credits (read version 4, #135), which the screens need to show each artist.
 - The artist look-up asks for each credited artist by their own MusicBrainz artist ID.
 - Pictures and biographies found are kept for each artist, with the user's choice of default.
+
+## Claude's calls while building it (#138, #139)
+
+For George's review at the phase's end:
+
+- **Only albums credited to several artists** get `artist.jpg` and `artist.nfo` in their own folder; an album of one artist keeps today's files in the artist's folder.
+- **The choice is kept by release**, so it holds when Rename moves the album, and two copies of one release share it.
+- **Written when the artist's pictures are written** (Write in Artist pictures) and when another artist is picked; never the background, which stays in the artist's own folder.
+- **An artist with no folder of their own**, credited on an album, is looked up too; with no album shown with them, what is found is kept, with nothing waiting to be written.
+- **Change on an artist's page** asks the services afresh for pictures, as Find a picture… does; the picture shown now is in the sheet's head rather than ticked among them. Every source's biography is kept by the look-up, for the choice.
+- The drawing's "Jobs can undo it" became **Put back, on the artist's page**, which removes what was written into the album's folder too.
+
