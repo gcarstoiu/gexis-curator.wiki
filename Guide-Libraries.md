@@ -3,7 +3,7 @@
 A library is one music folder and how the curator treats it.
 
 - **Its profile** says how its files are written and what is looked up for them. Several libraries can share one. Profiles are in **Settings → Profiles**.
-- **What is the library's own:** its folder, what happens to the files there, where its copies go, and its watched folder. These are in **Settings → Libraries**, beside the profile it uses.
+- **What is the library's own:** its folder, what happens to the files there, the folder they are moved or copied into, and its watched folder. These are in **Settings → Libraries**, beside the profile it uses.
 
 ## Profiles
 
@@ -30,18 +30,32 @@ A profile holds:
 ## What happens to the files
 
 - **Clean in place:** changes the files where they are, once you have checked what changes. The undo record keeps what each file had.
-- **Build a clean copy:** leaves the originals untouched and writes a tidied copy into another folder. The originals are never written to.
+- **Move into another folder:** each identified album moves into another folder, named by the library's pattern. What isn't identified stays where it is.
+- **Build a clean copy:** leaves the originals untouched, and works on a copy of each identified album in another folder. That needs room for both.
 
-**Copying into another library:** when a library's copies go into another library's folder, they are written the way that library is: its players, names and ID3 version. One folder never mixes two styles.
+**With another folder, that folder is the library.** Library, its actions, Duplicates and the health report are about the albums there, and every action works on them, as often as you like. Identify lists the folders of the old one.
 
-**Changing it later:** it is each library's own, with where its copies go, and can be changed at any time under **What happens to the files** in Settings → Libraries. Two libraries that share a profile can differ.
-- Albums with changes waiting to be written are worked out again for the new place, with no new lookups.
-- Albums already written stay as they are.
-- Put back returns each album the way it was written: a copy is removed, and an album changed in place gets back what it had.
+- **Albums that are ready:** once the old folder is loaded, Library says how many albums are ready to go, such as those whose files named their release from the start. **Move** (or **Copy**) opens a sheet with each album's folder now and after, how much there is to copy, and how much room there is. Nothing goes before you say so.
+- **Albums still to identify:** use a release in Identify, and the album goes at once, with its tags written.
+- **A folder edited by hand** stays where it is, with its new tags, until you add it: **Add to Library** opens the same sheet for it. With a clean copy the original isn't written to: the copy is made at once, and waits in Identify under the new folder.
+- **What goes with an album:** its covers, booklets, scans and whatever else its folder holds. A music file the curator can't read stays behind.
+- **An album whose folder is there already stays** where it is, and Library says which stayed and why. Put right what is in the way, then move it again.
+- **Two mounts:** when the two folders are mounted separately, each file is copied and checked before the old one goes, so a large library takes a while. On one mount an album takes a moment. The sheet says which it is.
+- **Undo**, in an album's Changes, moves it back, or removes its copy. What was written to it since has to be undone first.
+
+**Into another library's folder:** the albums become that library's. They show there, and are written the way it is: its players, names and ID3 version. One folder never mixes two styles.
+
+**Changing it later:** it is each library's own, under **What happens to the files** in Settings → Libraries. Two libraries that share a profile can differ.
+- While no album has gone, the library can be its old folder again, or use another new one.
+- Once albums are in the new folder, the library stays there. The ones still to go can be moved instead of copied, or the other way round.
+- **Clean in place** then lets go of the old folder: the curator forgets it, and what is still in it stays on disk as it is.
+- Albums with changes waiting to be written are worked out again for the new place, with no new look-ups.
+
+**Libraries that built a clean copy before this** are brought over when the new version starts: the copies' folder is the library, under the same name, and the originals' folder is where its albums come from. No file is touched.
 
 ## Watched folder
 
-A library cleaned in place can watch a folder for new music, such as where downloads or rips land: **Watched folder** in its settings. The folder must be inside a mounted folder, outside every library's, and writable. The curator looks there every minute, 5 minutes, 15 minutes or hour (5 at first).
+A library can watch a folder for new music, such as where downloads or rips land: **Watched folder** in its settings. The folder must be inside a mounted folder, outside every library's, and writable. The curator looks there every minute, 5 minutes, 15 minutes or hour (5 at first).
 
 - A new album is checked and identified once its files have stopped changing for 2 minutes, and its folder's listing hasn't changed for 2 minutes either, so a copy still under way is left alone.
 - A sure release waits in Identify for Use, or is written when identifying ends, as the library's profile says. For the others, you pick the release in Identify.
@@ -89,7 +103,7 @@ Tags are written so that every ticked player reads them: Gexis Player, Lyrion, J
 
 **New library** is on the Library page, and in the list of libraries. It asks in three steps:
 1. a profile;
-2. where the music is, and what happens to the files there: cleaned in place, or a clean copy built in another folder you pick;
+2. where the music is, and what happens to the files there: cleaned in place, moved into another folder you pick, or copied there;
 3. a name.
 
 Its last step offers:

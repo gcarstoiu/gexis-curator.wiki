@@ -209,7 +209,7 @@ The copy to keep is chosen for you: every track first, then lossless, then the h
 
 **Delete can't be undone; only a backup brings the files back.** It asks first, listing each folder that goes with its files and size, and works only once you tick that you understand. Just before each copy goes, the curator checks that the kept one is there and can be read, and that nothing has changed. If anything has, that copy isn't touched and a message says why.
 
-It isn't offered for a library that builds a clean copy, a folder the curator can't write to, or a watched folder.
+It isn't offered in a folder the curator can't write to, a watched folder, or the folder a library's music comes from.
 
 ## Lyrics
 

@@ -13,9 +13,12 @@ The curator's page always asks for a password, which is set here.
 ## 2. Library
 
 - **Folder:** Browse opens the folders mounted into the container; open folders until you're in the one that holds the library's music, then use it. It can be a whole mounted folder or any folder inside one, but not a folder inside another library, nor one that holds another library. A folder mounted read-only can only build a clean copy.
-- **What it does with the files:**
+- **What happens to the files:**
   - **Clean in place** changes the files where they are, once you have checked what changes. The undo record keeps what each file had.
-  - **Build a clean copy** leaves the originals untouched and writes a tidied copy into another folder, chosen the same way. That needs room for a second copy, and a folder mounted with write access, outside the library's own.
+  - **Move into another folder** moves each identified album into another folder, chosen the same way, once you say so. What isn't identified stays where it is.
+  - **Build a clean copy** leaves the originals untouched, and works on a copy of each identified album in another folder. That needs room for both.
+
+  The other folder must be mounted with write access, outside the one the music is in. It is the library from then on: see [Libraries](https://github.com/gcarstoiu/gexis-curator/wiki/Guide-Libraries).
 - **The players that read it:** Gexis Player, Lyrion, Jellyfin and Plex. Tags are written so that every ticked player reads them; see [Libraries](https://github.com/gcarstoiu/gexis-curator/wiki/Guide-Libraries).
 
 They become the library's profile, named after it, and can be changed later in Settings → Profiles.
