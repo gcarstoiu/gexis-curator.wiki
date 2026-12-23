@@ -95,8 +95,12 @@ Tags are written so that every ticked player reads them: Gexis Player, Lyrion, J
 
 Its last step offers:
 - **Load and identify:** adds the library, reads every file, then looks up on MusicBrainz each folder whose files don't name a release yet. It carries on with the browser closed. A release is written only when you use it, unless the profile writes sure releases when identifying ends.
-- **Just load:** adds the library and reads every file. Nothing is changed.
+- **Load only:** adds the library and reads every file. Nothing is looked up or changed. Albums whose files already name their MusicBrainz release show in Library; the rest wait in Identify.
 - **Close:** closes the window. No library is added.
+
+**While it loads,** the window is closed and Library shows how far it is: first the folders found so far, then how many are read and about how long is left. Library and Identify fill as the files are read. You can use the curator meanwhile, or close the page: loading carries on.
+
+**If the library's folder can't be read,** as when its share isn't mounted, the check fails and says so. What the curator knows of the library stays as it was.
 
 **The library shown:** Home, Identify, Library and Jobs show one library.
 - On a computer it is named at the top of the side menu.
