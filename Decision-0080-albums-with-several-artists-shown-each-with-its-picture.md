@@ -42,4 +42,5 @@ For George's review at the phase's end:
 - **An artist with no folder of their own**, credited on an album, is looked up too; with no album shown with them, what is found is kept, with nothing waiting to be written.
 - **Change on an artist's page** asks the services afresh for pictures, as Find a picture… does; the picture shown now is in the sheet's head rather than ticked among them. Every source's biography is kept by the look-up, for the choice.
 - The drawing's "Jobs can undo it" became **Put back, on the artist's page**, which removes what was written into the album's folder too.
+- **Only albums in Library are written into** (23 December 2026, #140): an album waiting in Identify, identified again for instance, gets nothing new, and an artist's page doesn't count it, as Library acts only on its own albums ([0079](Decision-0079-identify-and-library-apart)). The artist picked for it is kept and applies once it is back in Library; Put back still removes what was written into it before.
 
