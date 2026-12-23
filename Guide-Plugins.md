@@ -25,10 +25,14 @@ Fingerprints name MusicBrainz recordings, so they can't confirm a Discogs releas
 
 Sends a message when a job finishes, through [Apprise](https://github.com/caronc/apprise), to Gotify, ntfy and many others. It works inside the curator's container, with no other container.
 
+Each message says what was done and in which library, names up to three albums and says what waits for you. From version 0.2.0 of the plugin it also shows a strip of up to six of their covers, where the service takes pictures: ntfy, Telegram, Discord, Pushover, email and Matrix do; Gotify and Home Assistant get the words alone.
+
+**The services you set see your library's and albums' names, and their covers.** To keep them at home, use a service you run yourself, such as Gotify or your own ntfy server.
+
 **Settings:**
 - **Where to send:** one or more Apprise addresses, separated by spaces, such as `gotifys://gotify.example.org/token` or `ntfys://ntfy.sh/your-topic`.
 - **After a check:** on by default.
-- **After matching:** on by default, after folders are identified. Says how many are sure and waiting for Use, and how many wait for a release to be picked.
+- **After matching:** on by default, after folders are identified. Says how many are sure and waiting for Use, and which wait for a release to be picked.
 - **After applying or putting back:** off by default.
 
 **Send a test message** on its sheet checks the address. The sheet also shows the last result.

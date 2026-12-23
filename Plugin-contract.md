@@ -147,9 +147,10 @@ Only the curator's own plugins have these, since their code is the curator's:
 | Field | Meaning |
 | --- | --- |
 | `event` | One of the events below. |
-| `title` | A short heading, such as `Matching finished`. |
-| `body` | One sentence, such as `Music: 54 ready in the preview, 12 waiting for review.` |
+| `title` | A short heading: what was done, and in which library, such as `Lyrics written · Music`. |
+| `body` | A few sentences, such as `Copper Hills, Salt Flats and Low Tide: 31 tracks now have lyrics, 22 of them synced.` Plain text: album names may hold any sign, so a notifier sending HTML or Markdown escapes it. |
 | `library` | The library's name, or `null` for a test message. |
+| `picture` | The path of a small JPEG, a strip of up to six covers of the albums the message is about, or `null` when there is none. The file is there until `notify` returns; a notifier that sends later copies it. Added within version 1: a curator from before it doesn't send the field, so read it with `message.get("picture")`. |
 
 #### Events
 

@@ -30,6 +30,10 @@ Every component in the curator's image, its licence, and how the curator meets t
   - **Permissive licences** are compatible with GPL-3.0, according to the FSF's list: MIT (Expat), BSD-2-Clause, BSD-3-Clause, zlib, the Python licence (PSF-2.0) and Apache-2.0. The FSF notes that Apache-2.0 is compatible with version 3 of the GPL but not version 2.
   - **MPL-2.0** (`certifi`) is compatible through its section 3.3, unless a file carries an "Incompatible With Secondary Licenses" notice. `certifi` 2026.11.20 carries none.
   - **GPL-2.0-or-later** (`mutagen`, `Unidecode`) may be used under GPL-3.0 through its "or later" clause.
+  - **MIT-CMU** (`pillow`) is the CMU form of the Historical Permission Notice and Disclaimer, which the FSF's list, read on 23 December 2026, calls compatible with the GPL.
+    - **Built into its wheel**, each read in the wheel's LICENSE: FreeType (the FreeType License, chosen over GPL-2.0-or-later; the FSF lists it as compatible with GPLv3), HarfBuzz (Old MIT), Raqm, Little CMS and Brotli (MIT), libjpeg-turbo (IJG, compatible by the FSF's list), libpng (PNG Reference Library License), libtiff (libtiff's own permissive licence), libwebp, libyuv and Zstandard (BSD-3-Clause), OpenJPEG, libavif, libaom and dav1d (BSD-2-Clause; libavif also has Apache-2.0 build files), zlib-ng (Zlib), bzip2 (its BSD-like licence), liblzma (public domain, as the wheel states it), libXau and libxcb (X11 style).
+    - Its component list also names libimagequant (GPL-3.0-or-later) and FriBiDi (LGPL-2.1-or-later). Neither is in the wheel: the first isn't compiled in, the second is used only if the system has it.
+    - One open advisory, GHSA-rr9w-vmjp-9cg9, is in ImageMath, which the curator doesn't use.
   - **0BSD and CC0-1.0** cover parts of `numpy`. Neither was in the part of the FSF's list that was read [UNVERIFIED]. Both waive conditions rather than add them.
   - **OFL-1.1** covers the fonts. It allows them to be bundled and redistributed with other software, and the FSF's list counts it as a free licence for fonts.
 - **The Debian packages are separate programs and libraries beside the curator**, such as `fpcalc`, `gpgv` and the libraries they use, so they are not checked against GPL-3.0 one by one:
@@ -70,6 +74,7 @@ From `python.json` of the image built on 16 December 2026. pip resolves the pack
 | mutagen | 1.48.1 | GPL-2.0-or-later | beets |
 | numpy | 2.5.5 | BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0 | beets |
 | packaging | 26.4 | Apache-2.0 OR BSD-2-Clause | beets |
+| pillow | 13.0.0 | MIT-CMU | chosen (the covers in a notification, [0085](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0085-notifications-say-what-was-done-and-show-the-covers)) |
 | pip | 26.3 | MIT | the base image, `python:3.14-slim` |
 | platformdirs | 4.15.1 | MIT | beets |
 | propcache | 0.5.4 | Apache-2.0 | aiohttp |
