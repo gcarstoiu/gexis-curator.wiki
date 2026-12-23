@@ -3,13 +3,12 @@
 A library is one music folder and how the curator treats it.
 
 - **Its profile** says how its files are written and what is looked up for them. Several libraries can share one. Profiles are in **Settings → Profiles**.
-- **What is the library's own:** its folder, where its copies go and its watched folder. These are in **Settings → Libraries**, beside the profile it uses.
+- **What is the library's own:** its folder, what happens to the files there, where its copies go, and its watched folder. These are in **Settings → Libraries**, beside the profile it uses.
 
 ## Profiles
 
 A profile holds:
 
-- what it does with the files;
 - the players that read them, the one favoured for tracks with several artists, and the ID3 version for MP3;
 - the folder and file names;
 - how close a match must be to be chosen without asking, and what sure matches do;
@@ -28,14 +27,14 @@ A profile holds:
 
 **Libraries made before profiles** each got a profile of their own, named after them, holding their settings as they were.
 
-## What it does with the files
+## What happens to the files
 
 - **Clean in place:** changes the files where they are, once you have checked what changes. The undo record keeps what each file had.
 - **Build a clean copy:** leaves the originals untouched and writes a tidied copy into another folder. The originals are never written to.
 
 **Copying into another library:** when a library's copies go into another library's folder, they are written the way that library is: its players, names and ID3 version. One folder never mixes two styles.
 
-**Changing it later:** it is the profile's, and can be changed there at any time. A profile that builds a clean copy asks, for each library that uses it, where its copies go.
+**Changing it later:** it is each library's own, with where its copies go, and can be changed at any time under **What happens to the files** in Settings → Libraries. Two libraries that share a profile can differ.
 - Albums with changes waiting to be written are worked out again for the new place, with no new lookups.
 - Albums already written stay as they are.
 - Put back returns each album the way it was written: a copy is removed, and an album changed in place gets back what it had.
@@ -90,7 +89,7 @@ Tags are written so that every ticked player reads them: Gexis Player, Lyrion, J
 
 **New library** is on the Library page, and in the list of libraries. It asks in three steps:
 1. a profile;
-2. the folder, and where copies go if the profile builds a copy;
+2. where the music is, and what happens to the files there: cleaned in place, or a clean copy built in another folder you pick;
 3. a name.
 
 Its last step offers:

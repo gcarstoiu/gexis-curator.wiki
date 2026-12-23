@@ -2,7 +2,7 @@
 
 - **Date:** 2026-12-19
 - **Decided by:** George, on 19 December 2026, from the canvas page "Library profiles". The rest are Claude's calls under [0029](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0029-claude-merges-and-carries-on), listed below for his review.
-- **Status:** Accepted
+- **Status:** Accepted; what a profile does with the files is the library's again since [0090](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0090-folders-are-the-librarys-alone)
 
 ## Context
 
