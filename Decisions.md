@@ -92,6 +92,7 @@ George's decisions are short records, paraphrased in the intent of what he said.
 | [0084](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0084-identify-one-artist-or-folder-at-a-time) | 2026-12-23 | Identify's list can be grouped by artist or by folder; each group is ticked, folded and identified on its own |
 | [0085](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0085-notifications-say-what-was-done-and-show-the-covers) | 2026-12-23 | One notification for each finished job says what was done, names up to three albums and shows a strip of up to six covers |
 | [0086](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0086-jobs-say-what-they-do-and-leave-nothing-out-in-silence) | 2026-12-23 | Each job is named by what it does; Lyrics and Sound take up later the albums they had to leave; the sound analysis is one job; New library ends with Load and identify, Just load or Close |
+| [0087](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0087-duplicate-releases-deleted-from-disk) | 2026-12-23 | Copies of one release are found where each is, in Identify and in Library, and the ones not kept can be deleted from disk after the warnings (being built) |
 
 ## Technical log (Claude)
 
