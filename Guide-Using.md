@@ -59,13 +59,13 @@ What the players show of them ([Finding 015](https://github.com/gcarstoiu/gexis-
 - **Sure enough at**, from 75% to 100% (96% unless changed). 100% is a perfect match: every track, length and tag agrees. A lower score asks you to pick a release for fewer folders, but more of the sure ones can be the wrong release: another edition, or another album with the same songs. A higher one asks you about more.
 - **Releases that are sure enough:**
   - **Wait for Use**, the default: nothing is written until you use the release in Identify.
-  - **Write when identifying ends:** their tags are written as soon as identifying ends, without being shown first, as one job on **Jobs** ("Write sure releases"). A wrong release is written before anyone sees it; each album can still be undone from its **Changes**, in Library.
+  - **Write when identifying ends:** their tags are written as soon as identifying ends, without being shown first, as one job on **Jobs**. A wrong release is written before anyone sees it; each album can still be undone from its **Changes**, in Library.
 
 Both hold from the next time folders are identified; folders identified already stay as they are until they are identified again. Identifying can be paused and resumed on **Jobs**, and carries on after a restart. Each outside service keeps its own limit, shared by every library.
 
 ## Jobs
 
-**Jobs**, in the menu, shows what runs now, each thing started with every job it takes: a check with its health report, identifying with the writing of its sure releases, and each look at a watched folder with its check, identifying and writing, marked **Watched folder**. **Now** is what runs, with how far it has got, **Pause** and **Cancel**; **Up next**, what waits and for what. Finished jobs aren't listed: what was written is in each album's **Changes**, in Library, with **Undo**, and what an action found waits in its sheet, on Library.
+**Jobs**, in the menu, shows what runs now, each thing started with every job it takes: a check with its health report, identifying with the writing of its sure releases, and each look at a watched folder with its check, identifying and writing, marked **Watched folder**. **Now** is what runs, with how far it has got, **Pause** and **Cancel**; **Up next**, what waits and for what. Each job is named by what it does, such as "Write lyrics to 3 albums", and the log uses the same names. Finished jobs aren't listed: what was written is in each album's **Changes**, in Library, with **Undo**, and what an action found waits in its sheet, on Library.
 
 The **Jobs** button at the top of every page shows a ring for how far what runs has got and how many jobs run or wait. It opens what runs and waits, and the watched folder; **All jobs** opens the page. On a phone it sits beside **Menu**.
 
@@ -143,7 +143,7 @@ Putting folders together and setting a file aside each change what an album is, 
 
 An action started for several albums, in Library's panel or from Home, runs in its own sheet, in three steps:
 
-- **Start:** for which albums, what it changes, which services it asks, how long it takes, and that nothing is written until you write it. Albums with something else waiting to be written are left out, and the sheet says which. Clean up's sheet lists the old tags to clear, with ticks.
+- **Start:** for which albums, what it changes, which services it asks, how long it takes, and that nothing is written until you write it. Albums with something else waiting to be written are left out, and the tile and the sheet say how many and what to write first. **Sound** and **Lyrics** keep them instead: once what waits is written or discarded, they are analysed or looked up without another click. Until then they are under **Up next** in Jobs, with **Cancel**. Clean up's sheet lists the old tags to clear, with ticks.
 - **Find:** how far it has got, with **Stop**. **Close** leaves it running: a chip under Library's heading names the action, how many albums and how far it has got, and **Open** shows the sheet again. A sound analysis waits for its hours, as set in **Settings → Sound**.
 - **Check and write:** every album it found something for, ticked. An album opens on what changes: the folders and file names now and after; the old tags removed; the cover and where it comes from; each track's tempo, key and moods; each track's lyrics; or each tag from and to. Untick an album to leave it as it is.
 
@@ -195,7 +195,7 @@ The analysis is slow: measured on a six-core desktop processor, about 9 seconds 
 - **Albums at the same time:** each album uses one processor core and, on very long tracks, up to 2.4 GB of memory;
 - **Priority:** lowest, so playing and transcoding on the same server come first, or normal.
 
-It runs beside identifying and writing, which don't wait for it, and carries on after a restart. The **Jobs** page shows it with Pause and Cancel, and says when its hours hold it. One album asked for from its panel runs at once, whatever the hours.
+It runs beside identifying and writing, which don't wait for it, and carries on after a restart. The **Jobs** page shows it with Pause and Cancel, how many albums it does at once and which, and says when its hours hold it. An album that changed while it was analysed, as when its lyrics were found meanwhile, is proposed again in the same job, without analysing it again. One album asked for from its panel runs at once, whatever the hours.
 
 ## Lyrics
 

@@ -93,7 +93,10 @@ Tags are written so that every ticked player reads them: Gexis Player, Lyrion, J
 2. the folder, and where copies go if the profile builds a copy;
 3. a name.
 
-The new library is shown at once. **Add and check it** starts its first check, which only reads; **Add it** reads nothing yet.
+Its last step offers:
+- **Load and identify:** adds the library, reads every file, then looks up on MusicBrainz each folder whose files don't name a release yet. It carries on with the browser closed. A release is written only when you use it, unless the profile writes sure releases when identifying ends.
+- **Just load:** adds the library and reads every file. Nothing is changed.
+- **Close:** closes the window. No library is added.
 
 **The library shown:** Home, Identify, Library and Jobs show one library.
 - On a computer it is named at the top of the side menu.
