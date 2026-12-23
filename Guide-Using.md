@@ -22,7 +22,7 @@ On a phone, Now, To do and Health come first.
 
 ## Identify
 
-**Identify** lists every folder the check found, and the release each one is. Its chips show **To do**, then each state: **Not identified**, **Sure**, **Pick a release**, **No match**, **Edited** and **In Library**.
+**Identify** lists every folder the check found, and the release each one is. Its chips show **To do**, then each state: **Not identified**, **Sure**, **Pick a release**, **No match**, **Edited** and **In Library**; and **Duplicates**, when there are any.
 
 **Group by** puts the folders under their **Artist**, as their files' tags name it, or under the **Folder** they sit in. A group's heading says how its folders stand, folds them, ticks them all, and has **Identify N folders** to look up one artist, or one folder, at a time. The browser remembers the choice.
 
@@ -196,6 +196,20 @@ The analysis is slow: measured on a six-core desktop processor, about 9 seconds 
 - **Priority:** lowest, so playing and transcoding on the same server come first, or normal.
 
 It runs beside identifying and writing, which don't wait for it, and carries on after a restart. The **Jobs** page shows it with Pause and Cancel, how many albums it does at once and which, and says when its hours hold it. An album that changed while it was analysed, as when its lyrics were found meanwhile, is proposed again in the same job, without analysing it again. One album asked for from its panel runs at once, whatever the hours.
+
+## Duplicates
+
+A release in more than one folder of a library is listed in two places:
+- **Library → Duplicates**, a tile in the panel, for albums that are in Library more than once;
+- **Identify → Duplicates**, a chip, for folders that are a release Library has already, and for two folders in Identify that are the same release.
+
+**The same release** is the same MusicBrainz release with the same tracks. Another edition is another release, and a song that is also on a compilation isn't a duplicate.
+
+The copy to keep is chosen for you: every track first, then lossless, then the higher resolution or bit rate. Tap another to keep it instead. What a copy has that the kept one lacks is said on it, and files only it has can move into the kept one first. **Keep both** leaves them and stops listing them until another copy turns up; the **Kept copies** chip lists them again.
+
+**Delete can't be undone; only a backup brings the files back.** It asks first, listing each folder that goes with its files and size, and works only once you tick that you understand. Just before each copy goes, the curator checks that the kept one is there and can be read, and that nothing has changed. If anything has, that copy isn't touched and a message says why.
+
+It isn't offered for a library that builds a clean copy, a folder the curator can't write to, or a watched folder.
 
 ## Lyrics
 

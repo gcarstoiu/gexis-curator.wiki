@@ -2,7 +2,7 @@
 
 - **Date:** 2026-12-23
 - **Decided by:** George, on 23 December 2026, in Claude Code, from the canvas page "Duplicates · three takes" (paraphrased, not his exact words). The details under "Claude's calls" are Claude's, under [0029](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0029-claude-merges-and-carries-on), for his review.
-- **Status:** Accepted; being built
+- **Status:** Accepted
 
 ## Context
 
@@ -21,6 +21,41 @@
 
 ## Claude's calls
 
-- **The service checks again just before deleting**, and refuses a folder when anything differs from what was shown: the kept copy gone or with fewer tracks, either folder changed, or both being the same folder.
-- **Not offered** for a library that builds a clean copy, a read-only folder, or a watched folder.
-- **Red** is used for Delete alone. The design had none.
+**What counts**
+
+- Tracks are the same by their disc and number, or by the recording each names. One more than 10 seconds shorter doesn't stand in for another. Of equal copies, the one in Library is kept.
+- Not listed: two copies that each lack something the other has, albums without track numbers, and a folder holding two albums.
+- With three or more copies, several can be kept.
+
+**What goes, and what moves**
+
+- Files about a copy's own files (rip logs, cue sheets, playlists, `.nfo`, `.lrc`, checksums, the artist's picture) go with it and aren't offered to the other; the confirmation names them.
+- A larger cover takes the cover's name in the folder kept, and the smaller one stays beside it as `cover (before).jpg`. Any other file whose name is taken gets "(2)". Nothing is replaced.
+- A folder inside a copy that holds other music is left alone. Music the curator can't account for stops the delete.
+
+**Checked again just before each copy goes**
+
+- The copy kept is there, unchanged since it was shown, and read to its end. This is slow for large albums, and it is the only way to know the disk still gives it back.
+- The two are two places on the disk: not one folder reached twice, nor the same files under two names.
+- Neither folder has changed. Otherwise that copy isn't touched, and a message says why.
+- A read-only file stays, and is named.
+
+**Where it isn't offered:** a library that builds a clean copy, a read-only folder, a watched folder.
+
+**On the screens, beyond the drawing**
+
+- In Identify, "Delete the one in Library…" where the folder there is the better copy.
+- A Kept copies chip, to list again what was kept with Keep both.
+- "Can't go", with why, on a copy that is being looked up, edited or written, or has finds waiting.
+- The warning about Changes shows only where something could still be undone.
+- Library's tiles sit in two rows on narrower screens, as seven don't fit in one.
+
+**After a stop:** a delete that was confirmed carries on after a restart, by the plan the user was shown. A cancelled one finishes the copy it is on. No notification is sent.
+
+**Red** is used for Delete alone. The design had none.
+
+## Consequences
+
+- This can't be undone by the curator; only a backup brings the files back.
+- The database goes to schema 27, so an earlier release can't open it again.
+- Not tried on a network share.
