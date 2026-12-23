@@ -24,6 +24,8 @@ On a phone, Now, To do and Health come first.
 
 **Identify** lists every folder the check found, and the release each one is. Its chips show **To do**, then each state: **Not identified**, **Sure**, **Pick a release**, **No match**, **Edited** and **In Library**.
 
+**Group by** puts the folders under their **Artist**, as their files' tags name it, or under the **Folder** they sit in. A group's heading says how its folders stand, folds them, ticks them all, and has **Identify N folders** to look up one artist, or one folder, at a time. The browser remembers the choice.
+
 - **Not identified:** **Identify** looks the folder up on MusicBrainz, after a sheet saying how many folders, which services are asked, and roughly how long it takes. Tick several to identify them together.
 - **Sure:** its best release scores at least the library's **Sure enough at**, and AcoustID agrees on every file whose fingerprint it knows. It still waits for you: **Use** writes the release's tags into the folder's files, at once, and the album moves to Library. Names, covers and the rest are done in Library, where the album's **Changes** can undo it. Tick several sure folders to use them together.
 - **Pick a release:** no release came close enough. Open the row to see the releases it could be, with their scores, and each track beside its file; choose one and **Use** it. **Paste a release link** takes a MusicBrainz release, or a Discogs release once the Discogs plugin is on.
