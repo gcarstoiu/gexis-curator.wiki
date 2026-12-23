@@ -12,7 +12,7 @@
 ## Decision
 
 1. **To do starts with Identify:** how many albums wait there, and why (sure of their release, a release to pick, no match, edited by hand, not identified yet). It opens Identify.
-2. **Then, of the albums identified, each of Library's actions:** Rename, Covers, Clean up, Sound, Lyrics and Artist pictures, each with the count its tile on Library shows, for the same albums. It opens Library.
+2. **Then, of the albums identified, each of Library's actions:** Rename, Covers, Clean up, Sound, Lyrics and Artist pictures, each with the count its tile on Library shows, for the same albums.
 3. What only a person can fix (albums without tags, split across folders, files that can't be read) and upkeep stay below, as before.
 
 ## Claude's calls
@@ -21,4 +21,4 @@ For George's review, as drawn:
 
 - **Nothing to identify** is still said, quietly, so the count is always there.
 - **An action with nothing to do** says All done and isn't a button; one that runs, or whose finds wait to be written, says so, as its tile does.
-- **Each action opens Library**, where its tile acts on the albums that need it, rather than starting anything from Home.
+- **Each action opens Library with its sheet**, for every album identified that needs it, as its tile would; the sheet says what it does before anything starts, so nothing starts from Home itself.

@@ -164,7 +164,7 @@ Each picture and text comes from the first source, in the order the library's pr
 - `fanart.jpg`, a background, when one was found;
 - `artist.nfo`, with the biography and its credits, read by Jellyfin and Lyrion's Music & Artist Information plugin.
 
-A file already there is never replaced, except a picture the curator wrote there that is still as it wrote it, when another is chosen. On the Library page's **Artists** view, an artist opens its page with its picture, facts, biography and credits, and **Put back** removes what the curator wrote, each file only while it is unchanged. Gexis Player shows its own picture sources first, so a picture written here shows there only for artists they lack.
+A file already there is never replaced, except a picture the curator wrote there that is still as it wrote it, when another is chosen. On the Library page's **Artists** view, an artist opens its page with its picture, facts, biography and credits, and **Put back** removes what the curator wrote, each file only while it is unchanged; what was found doesn't wait to be written again, and the next **Artist pictures** looks the artist up again. Gexis Player shows its own picture sources first, so a picture written here shows there only for artists they lack.
 
 **An album credited to several artists**, such as Duets by two bands, shows each of them under its title, with their picture, else their initials; each opens that artist's page. In **Artists**, the album counts under each of them. **Shown with this album** names the artist whose picture and biography go with the album: the first credited, until **Change** picks another. Their picture and biography are written into the album's folder as `artist.jpg` and `artist.nfo`, never `folder.jpg`, which many players read as the album's cover, and never over a file of your own. Each credited artist is looked up by their own MusicBrainz artist, also one without a folder of their own: what is found is kept in the curator, and written only into the albums shown with them.
 
@@ -218,6 +218,7 @@ Each album's **Changes**, in its panel on the Library page, or on its opened row
 
 - **Undo** asks first, then puts back the album's files as they were before that write. Right after a run's Write, the message at the bottom offers **Undo** for every album of the run.
 - A file changed since it was written is left as it is, and a message names it.
+- Nothing the action found waits to be written again: the album is as it was before the action, and Library counts it among the albums that could use that action. Undoing Use puts the album back in Identify, sure of its release.
 
 The undo records are kept until they are cleared, in Settings → Undo, which shows the space they use.
 
