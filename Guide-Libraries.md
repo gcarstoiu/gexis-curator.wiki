@@ -38,7 +38,7 @@ A profile holds:
 - **Albums that are ready:** once the old folder is loaded, Library says how many albums are ready to go, such as those whose files named their release from the start. **Move** (or **Copy**) opens a sheet with each album's folder now and after, how much there is to copy, and how much room there is. Nothing goes before you say so.
 - **Albums still to identify:** use a release in Identify, and the album goes at once, with its tags written.
 - **A folder edited by hand** stays where it is, with its new tags, until you add it: **Add to Library** opens the same sheet for it. With a clean copy the original isn't written to: the copy is made at once, and waits in Identify under the new folder.
-- **What goes with an album:** its covers, booklets, scans and whatever else its folder holds. A music file the curator can't read stays behind.
+- **What goes with an album:** its covers, booklets, scans and whatever else its folder holds. An album without a cover arrives without one; **Covers**, in Library, finds it. A music file the curator can't read stays behind.
 - **An album whose folder is there already stays** where it is, and Library says which stayed and why. Put right what is in the way, then move it again.
 - **Two mounts:** when the two folders are mounted separately, each file is copied and checked before the old one goes, so a large library takes a while. On one mount an album takes a moment. The sheet says which it is.
 - **Undo**, in an album's Changes, moves it back, or removes its copy. What was written to it since has to be undone first.

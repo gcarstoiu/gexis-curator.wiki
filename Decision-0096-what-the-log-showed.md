@@ -26,7 +26,7 @@ The log covers 18 to 24 December 2026, release candidate 25 among them. It showe
 
 ## Consequences
 
-- Loading 1,400 made-up albums, each file held back by 16 ms, took 68 seconds, not 266. On one disk the gain is smaller: how much smaller has not been measured.
+- Loading 1,400 made-up albums, each file held back by 16 ms, took 68 seconds, not 266. On George's server the gain was much smaller: 12 minutes 21 seconds for the 4,049 albums with release candidate 26, against 16 minutes 54 before (his log of 24 December 2026).
 - A check uses up to four workers' memory, some 58 MB each, while it reads.
 - 240 made-up covers of 1,400 pixels are 11 MB for a list, not 106. The covers kept take some 25 to 50 KB for each album.
 - A cover changed by another program under the same name shows in the lists at most 10 minutes after they are next opened.
