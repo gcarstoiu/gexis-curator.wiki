@@ -104,6 +104,8 @@ George's decisions are short records, paraphrased in the intent of what he said.
 | [0096](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0096-what-the-log-showed) | 2026-12-24 | A long check reads four folders at once; lists get small covers kept in /config; and the rest of what George's log showed |
 | [0097](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0097-loose-tracks) | 2026-12-24 | A folder of single tracks from many albums is kept together as one collection, or each goes to its own album or by artist, as the library's setting says |
 | [0098](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0098-identifying-looks-for-no-covers-and-takes-four-folders-at-once) | 2026-12-24 | Identifying looks for no covers, which Library's Covers does, and takes four folders at once |
+| [0099](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0099-a-damaged-file-is-left-out-of-identifying) | 2026-12-24 | A file that can't be read is left out of identifying and stays where it is; a track in another album's folder goes to one album; no name stays in the log |
+| [0100](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0100-lists-read-only-what-they-show) | 2026-12-24 | Lists read only what they show, and a finished match no longer holds every page up |
 
 ## Technical log (Claude)
 

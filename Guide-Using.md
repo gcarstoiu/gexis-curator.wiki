@@ -37,6 +37,8 @@ An opened folder that had something written to it, such as an edit, shows its **
 
 A folder that failed because a service was busy or couldn't be reached is tried again with **Identify**.
 
+**A file that can't be read** is left out, and the rest of its folder is identified. The folder's row says how many there are, and names them once opened. The file stays where it is, untouched. The curator can't repair it: put a new copy from the original source in its place, then check the library again.
+
 **How folders make albums.** A folder holding audio files is an album, with these exceptions, each said on its row with its choice:
 - **Disc folders** (CD1 and CD2, Disc 1 and Disc 2) inside one folder are one album. **Identify each folder on its own** splits them; **Join the discs again** undoes that.
 - **A folder holding two albums** is two albums when the files the best release leaves over are another album, both sure enough on their own. **Identify as one album** keeps it whole; **Split into two albums** undoes that.
@@ -148,7 +150,7 @@ An album's sound analysis or lyrics look-up asked for here runs at once, whateve
 
 Fields edited by hand stay as they were set. Identifying the album again leaves them alone. **Undo**, in the album's Changes, returns the files as they were, and the fields count as edited no longer.
 
-An album with a file that can't be read can't be edited until that file is set aside or left as it is.
+An album with a file that can't be read can't be edited with it: **Leave it as it is**, at the top, keeps the file where it is, and editing and identifying skip it from then on.
 
 ## From the health report
 

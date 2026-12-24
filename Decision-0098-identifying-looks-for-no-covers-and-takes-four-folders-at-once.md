@@ -22,6 +22,6 @@ From his diagnostics:
 ## Consequences
 
 - 76 freely licensed albums of 772 files, against George's mirror, with a stand-in for AcoustID that answers as fast as his log shows and is held to 3 requests a second: 393 s one folder at a time, 262 s with four at once, of which AcoustID's pace alone takes 257. Every folder came out the same.
-- AcoustID is asked about every file, so at 3 a second the 25,000 or so files of George's 1,825 folders take about 2.4 hours at the least. One at a time they were to take 5.3. How long it takes on his server is still to be seen.
+- AcoustID is asked about every file, so at 3 a second the 25,000 or so files of George's 1,825 folders take about 2.4 hours at the least. One at a time they were to take 5.3. On his server it took 2 hours 40 minutes with release candidate 27, 5.3 s a folder (his log of 24 December 2026).
 - Not used: AcoustID's server [can take up to 20 fingerprints in one request](https://github.com/acoustid/acoustid-server/blob/master/acoustid/api/v2/__init__.py) (read on 24 December 2026), but its documentation doesn't offer that for look-ups, and the code calls the number temporary. It would get round the limit its page asks for. AcoustID would have to be asked first.
 - With MusicBrainz's own servers, which allow one request a second, four folders at once help less: that is the slowest part there.
