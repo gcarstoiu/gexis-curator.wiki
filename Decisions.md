@@ -102,6 +102,7 @@ George's decisions are short records, paraphrased in the intent of what he said.
 | [0094](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0094-long-lists-are-kept-and-sent-once) | 2026-12-24 | Long lists are compressed, kept until something in the database changes, and sent to a screen again only when they did |
 | [0095](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0095-library-shows-its-albums-first) | 2026-12-24 | Library shows its albums first, its actions in one row; and what a check of every page found, such as an editor that asks before it throws changes away |
 | [0096](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0096-what-the-log-showed) | 2026-12-24 | A long check reads four folders at once; lists get small covers kept in /config; and the rest of what George's log showed |
+| [0097](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0097-loose-tracks) | 2026-12-24 | A folder of single tracks from many albums is kept together as one collection, or each goes to its own album or by artist, as the library's setting says |
 
 ## Technical log (Claude)
 
