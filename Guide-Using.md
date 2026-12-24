@@ -18,7 +18,7 @@ Home shows how the library stands now, from the last check. **Open Identify**, a
 
 On a phone, Now, To do and Health come first.
 
-**Waiting for you**, on every page, shows how many folders wait in Identify and how many albums are ready to write, which opens Library: under the top bar on a computer, at the bottom of the screen on a phone.
+**Waiting for you**, on every page, shows how many folders wait in Identify and how many albums are ready to write, which opens Library: at the top on a computer, at the bottom of the screen on a phone. The page each opens doesn't repeat it.
 
 ## Identify
 
@@ -28,7 +28,7 @@ On a phone, Now, To do and Health come first.
 
 - **Not identified:** **Identify** looks the folder up on MusicBrainz, after a sheet saying how many folders, which services are asked, and roughly how long it takes. Tick several to identify them together.
 - **Sure:** its best release scores at least the library's **Sure enough at**, and AcoustID agrees on every file whose fingerprint it knows. It still waits for you: **Use** writes the release's tags into the folder's files, at once, and the album moves to Library. Names, covers and the rest are done in Library, where the album's **Changes** can undo it. Tick several sure folders to use them together.
-- **Pick a release:** no release came close enough. Open the row to see the releases it could be, with their scores, and each track beside its file; choose one and **Use** it. **Paste a release link** takes a MusicBrainz release, or a Discogs release once the Discogs plugin is on.
+- **Pick a release:** no release came close enough. The row names the best one. Open it to see why it isn't sure, and the releases it could be, with their scores, and each track beside its file; choose one and **Use** it. **Paste a release link** takes a MusicBrainz release, or a Discogs release once the Discogs plugin is on.
 - **No match:** nothing was found. **Edit** sets every tag by hand. **Save** writes them into the files at once; the folder stays in Identify, marked **Edited**, until **Add to Library** moves it there.
 - **In Library:** the folders already identified; **Open in Library** goes to the album.
 
@@ -79,7 +79,7 @@ The **Library** page lists the albums of the library shown that are identified: 
 - **Filters:** **+ Add a condition** narrows the albums shown by what they are (artist, album artist, title, genre, year, folder, format, lossless or lossy, number of tracks, when added: in the last so many minutes, hours, days or weeks, or longer ago than that, and old tags), by their sound (sample rate, bit depth, bit rate, tempo, key and mood: an album counts when one of its tracks does), by what the curator did (cover, lyrics, tempo, key and moods, artist picture, changed by the curator), or by a section of the health report. Every condition must hold; a condition with several values takes any of them. A chip opens its condition to change it, and its × removes it. **Save as…** keeps the conditions under a name in the **Filters** menu of every library, where they can be renamed or deleted; a folder condition only finds albums in the library it was made in. Lyrics, tempo, key, moods and hi-res come from the files themselves: the first check after updating to 0.1.0-rc.8 or later reads every file once more to learn them.
 - **What each album could use** shows as small icons on its card, and in the list's **Could use** column.
 
-**Library's actions,** in one panel above the albums, "What the 6 albums could use": **Rename**, **Covers**, **Clean up**, **Sound**, **Lyrics** and **Artist pictures**, each counting the albums that need it, such as "3 named differently" or "7 without a cover". They act on the albums shown, after search and filter; once albums are selected (**Select**), on those, and the panel stays in view while you select. Each acts only on the albums that need it. A tile counts what its action found and isn't written yet ("2 found · not written"), or how far it has got ("Finding · 3 of 12"), and opens it. Writing is done in the action's own sheet, in three steps shown at its top (see [Check and write](#check-and-write)): **Start**, **Find**, **Check and write**.
+**Library's actions,** in one row above the albums, **Could use**: **Rename**, **Covers**, **Clean up**, **Sound**, **Lyrics** and **Artist pictures**, each with how many albums need it. They act on the albums shown, after search and filter; once albums are selected (**Select**), on those, in a panel that stays in view while you select. Each acts only on the albums that need it, and its sheet says first what it will do. An action also says how much it found that isn't written yet ("2 found"), how far it has got ("finding 3 of 12"), or how many albums wait for what another action found ("3 wait"), and opens it. Writing is done in the action's own sheet, in three steps shown at its top (see [Check and write](#check-and-write)): **Start**, **Find**, **Check and write**.
 
 - **Rename:** folder and file names, by the library's names (see [Folder and file names](https://github.com/gcarstoiu/gexis-curator/wiki/Guide-Libraries#folder-and-file-names)). It puts disc folders in one folder, numbering each file by its disc (1-01, 2-01); brings an album's tracks from another album's folder; and gives each album of a folder holding two its own folder. Audio files that fit no track stay where they are. No tag is touched.
 - **Covers:** the front cover of each album, from the first of your cover sources, in the order set in **Settings → Profiles**, that has one for the release its files name. Embedded in its files and saved as `cover.jpg`.
@@ -87,6 +87,8 @@ The **Library** page lists the albums of the library shown that are identified: 
 - **Sound:** tempo, key, moods and styles (see below).
 - **Lyrics:** from LRCLIB, once turned on in the library's profile (see below).
 - **Artist pictures:** pictures, backgrounds and biographies for the albums' artists (see below).
+
+**Edit** asks before it closes with changes that aren't saved; **Cancel** throws them away at once.
 
 **Edit together**, with albums selected, changes their album artist, genre or year. **Work out the changes** shows what each album would get, to check and write as an action's are.
 
@@ -200,7 +202,7 @@ It runs beside identifying and writing, which don't wait for it, and carries on 
 ## Duplicates
 
 A release in more than one folder of a library is listed in two places:
-- **Library → Duplicates**, a tile in the panel, for albums that are in Library more than once;
+- **Library → Duplicates**, in the same row as the actions, for albums that are in Library more than once;
 - **Identify → Duplicates**, a chip, for folders that are a release Library has already, and for two folders in Identify that are the same release.
 
 **The same release** is the same MusicBrainz release with the same tracks. Another edition is another release, and a song that is also on a compilation isn't a duplicate.
