@@ -2,7 +2,7 @@
 
 - **Date:** 2026-12-24
 - **Decided by:** George, on 24 December 2026, in Claude Code (paraphrased, not his exact words): kept together, with the other two ways as the library's settings, and one more setting for whether to ask for each folder. The details under "Claude's calls" are Claude's, under [0029](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0029-claude-merges-and-carries-on), for his review.
-- **Status:** Accepted; being built. Drawn on the canvas page "Loose tracks" (`Loose.dc.html`).
+- **Status:** Accepted; the last part, for tracks missing from an album in Library, is being built. Drawn on the canvas page "Loose tracks" (`Loose.dc.html`).
 
 ## Context
 
@@ -25,12 +25,20 @@ George asked how to handle files stored together that belong to no common releas
 - **No release is offered for such a folder,** and none can be used, until the user says that it is one album.
 - **Each track is recognised on its own,** by its sound first, then by its tags. Its album is the one its tag names, if the recording is on it; else the earliest official album that isn't a compilation, live or a remix.
 - **Tracks that make up at least half of an album, and three or more,** become that album, whichever way is chosen for the rest.
-- **Kept together, no single track moves.** The other two ways move them at once, as the sheet says first.
+- **Kept together, no single track moves.** The other two ways move them at once, as the sheet says first. The collection is named after its folder, and the sheet lets the user name it otherwise. Its tracks are numbered in the order of their file names. What names a release (its IDs, label, barcode and the like) isn't written into them.
+- **By artist,** the album is called Loose tracks, in a folder of that name under the artist's. A track of a compilation goes under its own artist.
+- **In Library** a collection says Loose tracks. It has no year or genre of its own, and shows for each track which album it is from. Rename leaves it alone, and Covers doesn't count it as lacking one.
+- **Files added to a collection later** are looked at by the next identifying. The tracks already in it keep their numbers, so only the new ones are written. Identified again with nothing new, it stays in Library.
+- **A name taken where a track would go,** or a second file of the same track: that file stays, with its tags as they are, and the others go.
 - **Files that aren't recognised** keep their tags and stay where they are.
 - **Ask for each folder is on** until the user turns it off.
-- **Undo** puts all of it back.
+- **Undo** puts all of it back, from the Changes of any album it made; its sheet says that the whole folder goes back. What was written to one of those albums since has to be undone first.
 
 ## Consequences
 
 - Of the sample's 76 whole albums, none was taken for loose tracks; the three folders made of loose tracks all were.
-- Built in parts: recognising such a folder first, so that no wrong tags are written; then sorting it out.
+- Of the tracks whose recording was given, as AcoustID gives it, each was put on the album it was taken from: 51 of 51, 50 of 50 and 32 of 32 in the three folders. By tags alone, on a mirror that can't search recordings, 35 of 60 were recognised, and none was put on another album than its own.
+- Each way was written to those files and undone: every byte came back.
+- Not tried: a folder of loose tracks with a real AcoustID key.
+- The database is schema 31, so an earlier version can't open it.
+- Built in three parts: recognising such a folder ([#167](https://github.com/gcarstoiu/gexis-curator/pull/167)), so that no wrong tags are written; then sorting it out ([#168](https://github.com/gcarstoiu/gexis-curator/pull/168)); then offering tracks to the albums in Library that miss them.

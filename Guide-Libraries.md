@@ -53,6 +53,15 @@ A profile holds:
 
 **Libraries that built a clean copy before this** are brought over when the new version starts: the copies' folder is the library, under the same name, and the originals' folder is where its albums come from. No file is touched.
 
+## Loose tracks
+
+A folder can hold single tracks of many albums. Two settings of a library, in **Settings → Libraries**, say what becomes of them:
+
+- **Loose tracks:** kept together as one collection (at first), each in its own album, or by artist. [What each way does](Guide-Using#loose-tracks).
+- **Ask for each folder of loose tracks:** on (at first), **Sort out…** in Identify lets you choose another way for a folder. Off, every folder follows the setting, and the sheet only shows what will happen.
+
+Folders sorted out already stay as they are when these change. A watched folder, and a folder the library's music comes from, follow the library's settings.
+
 ## Watched folder
 
 A library can watch a folder for new music, such as where downloads or rips land: **Watched folder** in its settings. The folder must be inside a mounted folder, outside every library's, and writable. The curator looks there every minute, 5 minutes, 15 minutes or hour (5 at first).

@@ -22,7 +22,7 @@ On a phone, Now, To do and Health come first.
 
 ## Identify
 
-**Identify** lists every folder the check found, and the release each one is. Its chips show **To do**, then each state: **Not identified**, **Sure**, **Pick a release**, **No match**, **Edited** and **In Library**; and **Duplicates**, when there are any.
+**Identify** lists every folder the check found, and the release each one is. Its chips show **To do**, then each state: **Not identified**, **Sure**, **Pick a release**, **Loose tracks**, **No match**, **Edited** and **In Library**; and **Duplicates**, when there are any.
 
 **Group by** puts the folders under their **Artist**, as their files' tags name it, or under the **Folder** they sit in. A group's heading says how its folders stand, folds them, ticks them all, and has **Identify N folders** to look up one artist, or one folder, at a time. The browser remembers the choice.
 
@@ -30,6 +30,7 @@ On a phone, Now, To do and Health come first.
 - **Sure:** its best release scores at least the library's **Sure enough at**, and AcoustID agrees on every file whose fingerprint it knows. It still waits for you: **Use** writes the release's tags into the folder's files, at once, and the album moves to Library. Names, covers and the rest are done in Library, where the album's **Changes** can undo it. Tick several sure folders to use them together.
 - **Pick a release:** no release came close enough. The row names the best one. Open it to see why it isn't sure, and the releases it could be, with their scores, and each track beside its file; choose one and **Use** it. **Paste a release link** takes a MusicBrainz release, or a Discogs release once the Discogs plugin is on.
 - **No match:** nothing was found. **Edit** sets every tag by hand. **Save** writes them into the files at once; the folder stays in Identify, marked **Edited**, until **Add to Library** moves it there.
+- **Loose tracks:** the folder holds single tracks of many albums, so no release is offered for it. **Sort out…** shows what it holds and where each track would go; see [below](#loose-tracks).
 - **In Library:** the folders already identified; **Open in Library** goes to the album.
 
 An opened folder that had something written to it, such as an edit, shows its **Changes**, each with **Undo** (see [Put back](#put-back)).
@@ -62,6 +63,27 @@ What the players show of them ([Finding 015](https://github.com/gcarstoiu/gexis-
   - **Write when identifying ends:** their tags are written as soon as identifying ends, without being shown first, as one job on **Jobs**. A wrong release is written before anyone sees it; each album can still be undone from its **Changes**, in Library.
 
 Both hold from the next time folders are identified; folders identified already stay as they are until they are identified again. Identifying can be paused and resumed on **Jobs**, and carries on after a restart. Each outside service keeps its own limit, shared by every library.
+
+### Loose tracks
+
+A folder can hold single tracks of tens or hundreds of albums. The curator takes a folder for one when its files name three albums or more, none holding half of them, and no release explains the folder. Without album tags, it goes by the artists.
+
+Each track is then recognised on its own: by its sound, with an AcoustID key, else by its tags. Its album is the one its tag names, if the track is on it; otherwise the earliest official album that isn't a compilation or a live one. That takes about two look-ups for each track, so with MusicBrainz's own servers, which allow one a second, 1,000 tracks take more than half an hour.
+
+**Sort out…** says what was found:
+
+- **Nearly whole albums:** three tracks or more, and at least half of the album. Each becomes an album in its own folder. Untick one to leave its tracks with the single ones.
+- **The single tracks**, one of three ways:
+  - **Keep them together:** one collection by Various Artists, in the folder they are in, with the name you give it. Each track gets its title, artist and year. Players show one entry.
+  - **Each in its own album:** every track goes to its album's folder, with that album's tags. Players show each album, most with a single track.
+  - **By artist:** each artist gets a folder called Loose tracks.
+- **Not recognised:** these files keep their tags and stay where they are.
+
+Nothing is written before you press the button, which says how many files it writes and moves. **Undo** is in the Changes of every album it makes, and puts the whole folder back. A track whose name is taken where it would go stays, as does the second of two files of one track.
+
+In Library, loose tracks say so. They keep their folder and file names, so **Rename** leaves them alone. When files are added to a collection, the next identifying looks at them: the folder comes back to Identify with the new tracks, and those already in it keep their numbers.
+
+**It is one album**, in the sheet and on the row, says that the curator took the folder wrongly: it is then identified as one album. [Settings → Libraries](Guide-Libraries#loose-tracks) says which way is chosen at first, and whether you are asked.
 
 ## Jobs
 
