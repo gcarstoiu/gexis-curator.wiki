@@ -73,6 +73,7 @@ Each track is then recognised on its own: by its sound, with an AcoustID key, el
 **Sort out…** says what was found:
 
 - **Nearly whole albums:** three tracks or more, and at least half of the album. Each becomes an album in its own folder. Untick one to leave its tracks with the single ones.
+- **Missing from albums in Library:** tracks that an album you have lacks. Each goes into that album's folder, with the tags its other tracks have, your own edits included. Untick an album to leave its tracks with the others. Only albums the curator identified are looked at, and not those of disc folders.
 - **The single tracks**, one of three ways:
   - **Keep them together:** one collection by Various Artists, in the folder they are in, with the name you give it. Each track gets its title, artist and year. Players show one entry.
   - **Each in its own album:** every track goes to its album's folder, with that album's tags. Players show each album, most with a single track.
