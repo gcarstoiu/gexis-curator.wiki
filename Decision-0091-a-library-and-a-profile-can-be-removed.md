@@ -2,7 +2,7 @@
 
 - **Date:** 2026-12-23
 - **Decided by:** George, on 23 December 2026, in Claude Code, from his findings on rc.24 (paraphrased, not his exact words). The details under "Claude's calls" are Claude's, under [0029](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0029-claude-merges-and-carries-on), for his review.
-- **Status:** Accepted
+- **Status:** Accepted, changed in part by [0093](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0093-a-library-loading-has-its-pages-to-itself): a library is gone at once, and the curator stays open after the last one
 
 ## Context
 

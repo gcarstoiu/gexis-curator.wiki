@@ -1,6 +1,6 @@
 # First start
 
-The first time the curator's page is opened, it asks for four things in turn. Nothing is read or written in your music folders during first start.
+The first time the curator's page is opened, it asks for four things in turn. Nothing in your music folders is read before the last step, and nothing is written.
 
 ## 1. Password
 
@@ -29,11 +29,13 @@ AcoustID identifies a song by its sound, which matters for files whose tags are 
 
 - **Connect with AcoustID:** opens acoustid.org to approve the curator; the key arrives by itself.
 - **Paste a key:** copied from acoustid.org after signing in.
+- **Keep the key you have:** offered when the curator has one already.
 - **Not now:** identifying still works from the tags, track count and lengths. Files with wrong or missing tags can't be identified until a key is added, in Settings → Services and keys.
 
-## 4. Ready
+## 4. Load
 
-- **Open the curator:** opens it without reading anything, to look around first.
-- **Check the library now:** reads each file's tags, covers and folder for the health report. It changes nothing.
+- **Load and identify:** reads every file, then looks up on MusicBrainz each folder whose files don't name a release yet.
+- **Load only:** reads every file. Nothing is looked up.
+- **Back:** returns to the AcoustID step.
 
-Either way, nothing is written until you have seen it: in Identify before Use, in an album's own sheet, or in the sheet of an action started for several albums. The one exception is a library whose profile is later set to write sure releases when identifying ends.
+Home, Identify and Library show how far it is until every file is read. Either way, nothing is written until you have seen it: in Identify before Use, in an album's own sheet, or in the sheet of an action started for several albums. The one exception is a library whose profile is later set to write sure releases when identifying ends.

@@ -109,13 +109,13 @@ Tags are written so that every ticked player reads them: Gexis Player, Lyrion, J
 Its last step offers:
 - **Load and identify:** adds the library, reads every file, then looks up on MusicBrainz each folder whose files don't name a release yet. It carries on with the browser closed. A release is written only when you use it, unless the profile writes sure releases when identifying ends.
 - **Load only:** adds the library and reads every file. Nothing is looked up or changed. Albums whose files already name their MusicBrainz release show in Library; the rest wait in Identify.
-- **Close:** closes the window. No library is added.
+- **Back:** returns to the folder. Closing the window before this step's end adds no library.
 
-**While it loads,** the window is closed and Library shows how far it is: first the folders found so far, then how many are read and about how long is left. Library and Identify fill as the files are read. You can use the curator meanwhile, or close the page: loading carries on.
+**While it loads,** Home, Identify and Library show how far it is, and nothing else: first the folders found so far, then how many are read and about how long is left. They open as usual once every file is read. Jobs, Settings and Plugins work meanwhile, and so does another library. You can close the page: loading carries on.
 
 **If the library's folder can't be read,** as when its share isn't mounted, the check fails and says so. What the curator knows of the library stays as it was.
 
-**Removing a library:** **Settings → Libraries → Remove … from the curator** makes the curator forget it: what was read and found for it, its health report, its jobs, its watched folder and its undo records. No music file is touched, and its folder can be added again. What only reads or looks things up stops by itself; while albums are being written, wait until that job has finished. Its profile stays.
+**Removing a library:** **Remove**, beside its name in **Settings → Libraries**, makes the curator forget it: what was read and found for it, its health report, its jobs, its watched folder and its undo records. No music file is touched. It is gone from every page at once, and its folder can be added again straight away; its records are cleared in the background. What only reads or looks things up stops by itself; while albums are being written, wait until that job has finished. Its profile stays, and so do your keys and settings, also after the last library.
 
 **The library shown:** Home, Identify, Library and Jobs show one library.
 - On a computer it is named at the top of the side menu.
