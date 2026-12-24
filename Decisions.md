@@ -106,6 +106,8 @@ George's decisions are short records, paraphrased in the intent of what he said.
 | [0098](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0098-identifying-looks-for-no-covers-and-takes-four-folders-at-once) | 2026-12-24 | Identifying looks for no covers, which Library's Covers does, and takes four folders at once |
 | [0099](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0099-a-damaged-file-is-left-out-of-identifying) | 2026-12-24 | A file that can't be read is left out of identifying and stays where it is; a track in another album's folder goes to one album; no name stays in the log |
 | [0100](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0100-lists-read-only-what-they-show) | 2026-12-24 | Lists read only what they show, and a finished match no longer holds every page up |
+| [0101](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0101-all-at-once-and-what-stays-behind) | 2026-12-24 | All the sure folders are used at once; a release's tracks stand beside it, or under it on a phone; what a copy leaves behind is said before and listed after |
+| [0102](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0102-matching-by-hand) | 2026-12-24 | A folder can be matched by hand, by a corrected artist or album or from the artist's albums, and releases are found by sound too; not built yet |
 
 ## Technical log (Claude)
 
