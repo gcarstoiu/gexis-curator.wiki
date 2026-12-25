@@ -22,7 +22,7 @@ On a phone, Now, To do and Health come first.
 
 ## Identify
 
-**Identify** lists every folder the check found, and the release each one is. Its chips show **To do**, then each state: **Not identified**, **Sure**, **Pick a release**, **Loose tracks**, **No match**, **Edited** and **In Library**; and **Duplicates**, when there are any.
+**Identify** lists every folder the check found, and the release each one is. Its chips show **To do**, then each state: **Not identified**, **Sure**, **Pick a release**, **Loose tracks**, **No match**, **Edited** and **In Library**; and, when there are any, **Ready to copy** (or **move**), **Not copied**, **Can’t be read**, **Duplicates** and **On their way**.
 
 **Group by** puts the folders under their **Artist**, as their files' tags name it, or under the **Folder** they sit in. A group's heading says how its folders stand, folds them, ticks them all, and has **Identify N folders** to look up one artist, or one folder, at a time. The browser remembers the choice.
 
@@ -33,6 +33,14 @@ On a phone, Now, To do and Health come first.
 - **Loose tracks:** the folder holds single tracks of many albums, so no release is offered for it. **Sort out…** shows what it holds and where each track would go; see [below](#loose-tracks).
 - **In Library:** the folders already identified; **Open in Library** goes to the album.
 
+Where the library's music comes from another folder ([Libraries](https://github.com/gcarstoiu/gexis-curator/wiki/Guide-Libraries)), the albums are sent on their way from here:
+- **Ready to copy** (or **move**): the folder's tags name its release already, so there is nothing to look up and no tag is changed.
+- **Copy all**, under **To do**, takes every album that can go: those sure of their release, which get its tags, and those that are ready. Its sheet says how many of each, where each goes, what stays, and how much there is to copy.
+- **On their way:** asked for, and waiting their turn or being copied. Nothing more is needed.
+- **Not copied:** it couldn't go, and says why. Nothing of it was changed.
+  - Where its folder is in the library already, **See the one in Library** opens that one, and **Leave this one here** takes it off the list.
+  - Otherwise put right what is in the way, then **Try again**, or **Identify again** where a file has changed. **Try all again…** takes them together.
+
 An opened folder that had something written to it, such as an edit, shows its **Changes**, each with **Undo** (see [Put back](#put-back)).
 
 Under **Pick a release** and **No match**, **Identify all N again…** looks for all the folders shown again, such as after an update that finds more.
@@ -40,6 +48,10 @@ Under **Pick a release** and **No match**, **Identify all N again…** looks for
 A folder that failed because a service was busy or couldn't be reached is tried again with **Identify**.
 
 **A file that can't be read** is left out, and the rest of its folder is identified. The folder's row says how many there are, and names them once opened. The file stays where it is, untouched. The curator can't repair it: put a new copy from the original source in its place, then check the library again.
+
+**Can’t be read** lists all of them. Each is read again as the list opens, and says what is wrong: it is empty, holds only zeros, ends too soon, is another sort of file than its name says, or the disk failed. A disk's failure may pass; the others are in the file. **Put them in quarantine…** puts them together in one folder, where you can look at them:
+- It is `Quarantine`, beside the library's folder, unless you choose another outside the libraries. Each file is in a folder named as its album's, and `What is wrong with these files.txt` lists them.
+- In a library the curator changes, they are moved there, and each album's **Changes** can undo it. Out of a folder that albums are only copied from, they are copied, as nothing there is ever changed. They are no longer listed then.
 
 **How folders make albums.** A folder holding audio files is an album, with these exceptions, each said on its row with its choice:
 - **Disc folders** (CD1 and CD2, Disc 1 and Disc 2) inside one folder are one album. **Identify each folder on its own** splits them; **Join the discs again** undoes that.
@@ -109,6 +121,8 @@ Identify looks a folder up by the artist and the album in its files' tags. Where
 
 **Jobs**, in the menu, shows what runs now, each thing started with every job it takes: a check with its health report, identifying with the writing of its sure releases, and each look at a watched folder with its check, identifying and writing, marked **Watched folder**. **Now** is what runs, with how far it has got, **Pause** and **Cancel**; **Up next**, what waits and for what. Each job is named by what it does, such as "Write lyrics to 3 albums", and the log uses the same names. Finished jobs aren't listed: what was written is in each album's **Changes**, in Library, with **Undo**, and what an action found waits in its sheet, on Library.
 
+A job that copies or moves albums, opened, counts what has gone so far: tracks, covers, booklets and scans, lyrics files, artist pictures and biographies, and other files. They were in the old folder already, and go as they are. It also says how many albums couldn't go, and why.
+
 The **Jobs** button at the top of every page shows a ring for how far what runs has got and how many jobs run or wait. It opens what runs and waits, and the watched folder; **All jobs** opens the page. On a phone it sits beside **Menu**.
 
 ## Library
@@ -134,7 +148,7 @@ The **Library** page lists the albums of the library shown that are identified: 
 
 **Edit together**, with albums selected, changes their album artist, genre or year. **Work out the changes** shows what each album would get, to check and write as an action's are.
 
-**An album** opens on a page of its own, as an artist does. The search, the filters, the actions for several albums and **New library** are on Library's list alone. **‹** at the top, or the browser's Back, returns to the same place in the list. The page shows its cover, its tag (**Identified**, or **Edited** for one added by hand), its release, its folder, its sound (format, bit depth and sample rate, bit rate; the range of its tempos, its moods and how many tracks have lyrics) and its tracks, each with its tempo, key, moods and whether it has synced (S) or plain (P) lyrics. A track opens on every tag it has, its audio and loudness, the old tags other programs left, and its lyrics; **Edit this track** opens Edit there. **Edit** and **Identify again** come first.
+**An album** opens on a page of its own, as an artist does. The search, the filters, the actions for several albums and **New library** are on Library's list alone. **‹** at the top, or the browser's Back, returns to the same place in the list. The page shows its cover, its tag (**Identified**, or **Edited** for one added by hand), its release, its folder, its sound (format, bit depth and sample rate, bit rate; the range of its tempos, its moods and how many tracks have lyrics) and its tracks, each with its tempo, key, moods and whether it has synced (S) or plain (P) lyrics. A track opens on every tag it has, its audio and loudness, the old tags other programs left, and its lyrics, also those in a file beside it; **Edit this track** opens Edit there. **Edit** and **Identify again** come first.
 
 **For this album**, on the album's page, lists the same actions, each saying what the album has, such as "No front cover yet", "Analysed" or "In 2 disc folders; Rename puts them in one", with its button. **Rename…**, **Analyse…** and **Find lyrics…** work out what they would change for this album, then show it: the folders and file names now and after, each track's tempo, key and moods, or what LRCLIB had for each track. **Rename**, **Write these tags** or **Write lyrics** writes it at once; **Cancel** leaves the album as it was. **Clean up…** lists the album's old tags, then **Remove them** writes at once. **Find a cover…** and **Find a picture…** open the finders below. While what an action found for several albums waits to be written, the album's row says **Found, not written yet**, with **Open** for that action's sheet; Rename, Clean up, Sound and Lyrics wait until it is written or discarded.
 
@@ -177,11 +191,11 @@ Each finding of the health report, on Home, has a button for what can be done ab
 - **Albums without MusicBrainz IDs:** **Identify** for an album not identified yet, **Open Identify** for one that waits there, **Open Library** for one with changes waiting to be written, **Edit** otherwise.
 - **Albums without a front cover:** **Add a cover** opens Edit at the album's folder.
 - **Albums split across folders** hold different tracks of one album; two copies of an album are under **Duplicates** instead. **Put together** asks which folder the album goes into; the other folders' files move there at once. A file whose name is taken is kept as "name (2)". A folder emptied by the move is removed only if nothing else is in it. Not in a library that builds a clean copy: its originals are never moved. Identified as the same release, the parts land in one folder of the copy.
-- **Albums with files that can't be read:** **Choose** between two things.
-  - **Move it aside:** into `.set-aside`, a hidden folder in the library's folder, at once. **Undo**, in the album's Changes, returns it. The curator's checks skip hidden folders; whether a player shows them depends on the player, which wasn't checked.
+- **Albums with files that can't be read:** **Choose** reads the file again and says what is wrong with it.
+  - **Move it there** puts it in quarantine, as above. Identify has the list of all of them, with one button.
   - **Leave it:** nothing changes on disk. The file moves to "Albums with files left as they are", where **Flag it again** undoes that. Identifying and editing skip it, so the rest of its album can be identified and edited.
 
-Putting folders together and setting a file aside each change what an album is, so it is identified again.
+Putting folders together changes what an album is, so it is identified again.
 
 ## Check and write
 
@@ -274,7 +288,7 @@ What the players show, checked with their default settings:
 
 ## Put back
 
-Each album's **Changes**, on its page in Library, or on its opened row in Identify, lists what was written to it: Identify's Use, a run's Write, one album's action, a cover, Edit, putting folders together or setting a file aside, each with when.
+Each album's **Changes**, on its page in Library, or on its opened row in Identify, lists what was written to it: Identify's Use, a run's Write, one album's action, a cover, Edit, putting folders together or files in quarantine, each with when.
 
 - **Undo** asks first, then puts back the album's files as they were before that write. Right after a run's Write, the message at the bottom offers **Undo** for every album of the run.
 - A file changed since it was written is left as it is, and a message names it.
