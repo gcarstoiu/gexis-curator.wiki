@@ -28,12 +28,14 @@ On a phone, Now, To do and Health come first.
 
 - **Not identified:** **Identify** looks the folder up on MusicBrainz, after a sheet saying how many folders, which services are asked, and roughly how long it takes. Tick several to identify them together. From 24 folders on, four are looked up at once. With an AcoustID key every file is asked about, and AcoustID answers three a second, so 10,000 files take about an hour at the least. Covers aren't looked for here: that is **Covers**, in Library.
 - **Sure:** its best release scores at least the library's **Sure enough at**, and AcoustID agrees on every file whose fingerprint it knows. It still waits for you: **Use** writes the release's tags into the folder's files, at once, and the album moves to Library. Names, covers and the rest are done in Library, where the album's **Changes** can undo it. **Use all**, above the list, takes every sure folder at once; tick some to use only those.
-- **Pick a release:** no release came close enough. The row names the best one. Open it to see why it isn't sure, and the releases it could be, with their scores. The tracks of the release chosen, each with its file, stand beside the releases, or under the one you tap on a phone; **Use** is with them. **Paste a release link** takes a MusicBrainz release, or a Discogs release once the Discogs plugin is on.
-- **No match:** nothing was found. **Edit** sets every tag by hand. **Save** writes them into the files at once; the folder stays in Identify, marked **Edited**, until **Add to Library** moves it there.
+- **Pick a release:** no release came close enough. The row names the best one. Open it to see why it isn't sure, and the releases it could be, with their scores. The tracks of the release chosen, each with its file, stand beside the releases, or under the one you tap on a phone; **Use** is with them. **Find the release…** looks for another one by hand, as below. **Paste a release link** takes a MusicBrainz release, or a Discogs release once the Discogs plugin is on.
+- **No match:** nothing was found. **Find the release…** looks for it by hand. **Edit** sets every tag by hand. **Save** writes them into the files at once; the folder stays in Identify, marked **Edited**, until **Add to Library** moves it there.
 - **Loose tracks:** the folder holds single tracks of many albums, so no release is offered for it. **Sort out…** shows what it holds and where each track would go; see [below](#loose-tracks).
 - **In Library:** the folders already identified; **Open in Library** goes to the album.
 
 An opened folder that had something written to it, such as an edit, shows its **Changes**, each with **Undo** (see [Put back](#put-back)).
+
+Under **Pick a release** and **No match**, **Identify all N again…** looks for all the folders shown again, such as after an update that finds more.
 
 A folder that failed because a service was busy or couldn't be reached is tried again with **Identify**.
 
@@ -87,6 +89,21 @@ Nothing is written before you press the button, which says how many files it wri
 In Library, loose tracks say so. They keep their folder and file names, so **Rename** leaves them alone. When files are added to a collection, the next identifying looks at them: the folder comes back to Identify with the new tracks, and those already in it keep their numbers.
 
 **It is one album**, in the sheet and on the row, says that the curator took the folder wrongly: it is then identified as one album. [Settings → Libraries](Guide-Libraries#loose-tracks) says which way is chosen at first, and whether you are asked.
+
+### Find the release by hand
+
+**Find the release…**, on a folder's opened row, opens a sheet with an artist and an album, filled in from the files' tags, or from the folder's name where the tags are empty. **Fill in from** puts in what the tags say, what the folder's name says, or the artist its sound was recognised as.
+
+1. **Correct a name and search.** What you type is for the search alone: the files get the release's own names once you use it. A letter or two wrong is found all the same. With only the artist, the sheet lists all their albums, those with as many tracks as the folder has files first. Bootlegs and promotional releases aren't in that list; they are found by their name.
+2. **Choose an album.** The edition that fits the files best is taken, and **N other editions** offers the rest, each with its score. Files without titles make every score low; the sheet says so.
+3. **Check the files.** Each track names its file. Tap a file to give the track another one, or none.
+4. **Use** writes the release's tags, as Use does everywhere. A file on no track stays where it is. Then the sheet offers the next folder in the list.
+
+After you correct an artist's name, the sheet offers the other folders that name them the same wrong way: one tap identifies those again by the right name. The names you type are kept with a folder until its files change.
+
+### What identifying goes by
+
+Identify looks a folder up by the artist and the album in its files' tags. Where a tag says nothing, the name of the folder, such as `Artist/2008 - Album`, and of each file, such as `01 - Title.mp3`, stands in for it. Where that finds nothing sure, it compares every edition of the album found. Where nothing near is found, it goes by the albums the recognised recordings are on, by names spelled slightly differently, and by the folder's own name.
 
 ## Jobs
 

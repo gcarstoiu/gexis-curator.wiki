@@ -2,7 +2,7 @@
 
 - **Date:** 2026-12-24
 - **Decided by:** George, in an interview he asked for in Claude Code on 24 December 2026 (paraphrased, not his exact words). The proposals under "Claude's calls" are Claude's, under [0029](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0029-claude-merges-and-carries-on), for his review.
-- **Status:** Accepted, not built yet. It comes after release candidate 28, and is drawn on the canvas first.
+- **Status:** Accepted and built, after release candidate 28. Drawn on the canvas page "Matching by hand" (`Hand.dc.html`), which George agreed to on 25 December 2026.
 
 ## Context
 
@@ -26,3 +26,17 @@ That a release isn't on MusicBrainz at all is not what he sees.
 
 - **Releases are found by sound too.** What AcoustID hears of a folder's files only ranks the releases found by name today. Where the names find nothing close enough, the releases that most of the recognised recordings are on are tried as well. What was heard is kept from the last time, so AcoustID isn't asked again.
 - **A corrected name is for the search alone.** What is written into the files is the release's, once it is used.
+- **Where it is.** **Find the release…** is on every folder identified and not yet used: to pick, without a match, failed, or sure of the wrong one. Without a match it takes Edit's place on the row. A folder that holds two albums or loose tracks doesn't have it.
+- **Names nearly right are enough.** Where nothing has the names as typed, they are looked for with a letter or two wrong.
+- **Several artists of one name:** the likeliest is listed, and the others are offered by what MusicBrainz says of them.
+- **An artist's albums** leave out bootlegs, promotional releases and the like, as MusicBrainz's own pages do. Searched for by name, they are found.
+- **What was typed is kept** with the folder while its files stay as they are, so identifying it again goes by it. A folder whose files changed since, such as by Edit, goes by its tags again.
+- **What AcoustID told of a file is kept** the same way. Identifying again asks it only about the files it didn't know.
+- **All at once:** under Pick a release and under No match, one button identifies all the folders shown again.
+
+## Consequences
+
+- The sheet asks MusicBrainz alone. A Discogs release is still given by its link.
+- A search is answered by a worker of its own, ahead of what jobs ask, and nothing of it shows in Jobs. The worker stays for a minute, as beets takes a second or two to start.
+- An album's editions come in one request for about 30 of them. With George's mirror a search and the first scores took about a second; an artist with 515 releases took about a second too, once the mirror had read them. With MusicBrainz's own servers, at a request every two seconds, scoring the first ten albums takes some 20 seconds by that count; the list is there meanwhile.
+- An artist's first 1,000 releases are read. For one with more, the albums with as many tracks as the folder are asked for as well, and the sheet says that not every album is listed.
