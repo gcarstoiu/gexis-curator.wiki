@@ -2,7 +2,7 @@
 
 - **Date:** 2026-12-14
 - **Decided by:** George (paraphrased, not his exact words)
-- **Status:** Accepted
+- **Status:** Accepted; amended by [0106](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0106-small-tag-changes-in-the-file-itself): small tag changes go into the file itself
 
 ## Decision
 
