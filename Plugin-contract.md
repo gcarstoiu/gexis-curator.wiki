@@ -123,7 +123,7 @@ Only the curator's own plugins have these, since their code is the curator's:
 
 - It runs in the library's worker after the curator's own checks, each time the library is checked. Its class is made with one argument: its settings' values.
 - The class's optional `title` and `about` name its section in the report; without them, the plugin's name is used.
-- `report(albums)` gets each album as `{"folder", "cover", "files"}`, each file as its index entry: `name`, `format`, `length`, `tags` (mediafile's names), `images`, `front` and `error`.
+- `report(albums)` gets each album as `{"folder", "cover", "files"}`, each file as its index entry: `name`, `format`, `length`, `tags` (mediafile's names), `images`, `front` and `error`. An album in disc folders is one album, by the folder that holds them, its files named `CD1/01 Title.flac`.
 - A check that raises is listed with its error, and the other checks still run.
 
 ### `player_profile`

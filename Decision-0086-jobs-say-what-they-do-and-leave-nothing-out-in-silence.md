@@ -2,7 +2,7 @@
 
 - **Date:** 2026-12-23
 - **Decided by:** George, on 23 December 2026, in Claude Code, from his findings on rc.21 and the canvas page "rc.21 findings" (paraphrased, not his exact words). The details under "Claude's calls" are Claude's, under [0029](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0029-claude-merges-and-carries-on), for his review.
-- **Status:** Accepted
+- **Status:** Accepted. Albums no longer wait for what another action found ([0107](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0107-one-go-found-and-written)).
 
 ## Context
 

@@ -2,7 +2,7 @@
 
 - **Date:** 2026-12-16
 - **Decided by:** George (paraphrased, not his exact words), in Claude Code, on the sources and on ordering them. The layout and the default orders are Claude's calls under [0029](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0029-claude-merges-and-carries-on), shown to George before building; he raised nothing against the layout.
-- **Status:** Accepted
+- **Status:** Accepted. What is found is written at once since [0107](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0107-one-go-found-and-written).
 - **Amends:** S7's wording in [Roadmap](https://github.com/gcarstoiu/gexis-curator/wiki/Roadmap#outcomes) (the Kodi artist information folder)
 
 ## Decision

@@ -2,7 +2,7 @@
 
 - **Date:** 2026-12-22
 - **Decided by:** George, on 22 December 2026, in Claude Code, from the canvas page "Preview and Jobs · three ways" (paraphrased, not his exact words). The details are Claude's calls, under [0029](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0029-claude-merges-and-carries-on), for his review.
-- **Status:** Accepted
+- **Status:** Accepted. Its second go-ahead for Library's actions is replaced by [0107](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0107-one-go-found-and-written).
 
 ## Context
 
