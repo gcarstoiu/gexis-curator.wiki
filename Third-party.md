@@ -96,7 +96,7 @@ From `python.json` of the image built on 16 December 2026. pip resolves the pack
 
 ## Debian packages, in the image
 
-From `debian.json` of the image built on 16 December 2026: 211 packages from 154 source packages, every one from Debian's main area. The licences are the names each machine-readable copyright file (Debian's copyright-format 1.0) gives for its files, as Debian writes them; "and" and "or" are the file's own.
+From `debian.json` of the image built on 16 December 2026: 211 packages from 154 source packages, every one from Debian's main area. Added since: `opus-tools` (17 December 2026), and `flac` 1.5.0+ds-2 (26 December 2026), FLAC's own program, whose copyright file names BSD-3-clause, GFDL-1.1+, GPL-2+, ISC, LGPL-2+, LGPL-2.1+ and the public domain; `debian.json` in the image has every package as it is now. The licences are the names each machine-readable copyright file (Debian's copyright-format 1.0) gives for its files, as Debian writes them; "and" and "or" are the file's own.
 
 For "not machine-readable", the copyright file is in another form, and its licences weren't parsed: 36 packages from 20 source packages. On 16 December 2026 every copyright file in the image was searched for "AGPL" and "Affero". There were three hits, none of them a package under the AGPL:
 - `base-files` ships the AGPL's text among the GNU licence texts in `/usr/share/common-licenses`.

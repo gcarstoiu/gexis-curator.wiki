@@ -9,7 +9,7 @@
 
 1. **The analysis is scheduled, and the user sets the schedule** (George). The measurement put a first analysis of 100,000 tracks at about 205 CPU hours. In Settings → Sound:
    - **When it runs:** any time (default), between two times the user sets, or paused.
-   - **Albums at the same time:** from 1 (default) up to the server's processor count. Each album uses one core and, on a 40-minute track, up to 2.4 GB of memory.
+   - **Albums at the same time:** from 1 (default) up to the server's processor count. Each album uses one core and, on a 40-minute track, up to 2.4 GB of memory. Several at once share much of it: 7 took 6.5 GB, and 7.1 GB at most (measured on 26 December 2026).
    - **Priority:** lowest (default), or normal. Full power, every core at normal priority, is the user's choice.
 2. **Written when the analysis is:** Sure (default), Fairly sure or Every value, one setting for tempo, key, moods and styles. The cut-offs for each level are in Finding 011. Values below the chosen level are shown in the preview, in grey, and not written. (Claude's call.)
 3. **What is written, and over what** (Claude's calls):

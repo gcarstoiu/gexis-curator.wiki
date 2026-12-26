@@ -64,6 +64,23 @@ LRCLIB (lrclib.net) has plain and synced lyrics, free and crowd-sourced; it asks
 
 Move a source up or down, or switch it off. The first source that has something is used; a source without its key is skipped. Wikimedia Commons, Wikipedia and the Cover Art Archive need no key.
 
+## Web picture search
+
+For artists and covers that no service has. It is asked only while you look for a picture, and only the name you look for is sent. **Settings → Services and keys → Web picture search**:
+
+- **None**, to begin with.
+- **Your own SearXNG server:** free, and it runs beside the curator. Its settings must allow the `json` format:
+  ```yaml
+  search:
+    formats:
+      - html
+      - json
+  ```
+  Give its address, such as `http://192.168.1.10:8080`. The curator searches once before it saves it.
+- **Brave Search, with your key:** $5 (US) for 1,000 searches, with $5 of credit each month; Brave wants a payment card (its price page of 26 December 2026).
+
+A search finds pictures; it doesn't say whether you may use them. Each shows the site it is from.
+
 ## Discogs
 
-Discogs is a plugin, installed from the catalogue; see [Plugins](https://github.com/gcarstoiu/gexis-curator/wiki/Guide-Plugins).
+Discogs is a plugin, installed from the catalogue; see [Plugins](https://github.com/gcarstoiu/gexis-curator/wiki/Guide-Plugins). It is a second place to look for a **release** in Identify. It has no part in covers, artist pictures or biographies.

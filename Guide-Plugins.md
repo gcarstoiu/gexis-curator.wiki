@@ -14,7 +14,14 @@ The catalogue is a signed list, read from GitHub. The curator checks its signatu
 
 ## Discogs
 
-Adds Discogs as a second source of releases. It is asked only for albums MusicBrainz has no sure match for, and its candidates join the review list, marked as from Discogs. A Discogs link can also be pasted in review.
+Adds Discogs as a second source of releases.
+
+**Where it is used:** in **Identify**, and nowhere else.
+- When a folder is identified and MusicBrainz has no sure match for it, Discogs is asked too. Its releases stand among those to choose from under **Pick a release**, each marked Discogs.
+- **Paste a release link**, on a folder's opened row, takes a Discogs link too.
+- Folders identified before the plugin was on are asked about when they are identified again.
+
+It gives no covers, artist pictures or biographies.
 
 **Setting:**
 - **Personal access token:** from discogs.com, Settings → Developers → Generate new token.

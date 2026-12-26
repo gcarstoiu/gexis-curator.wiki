@@ -4,7 +4,7 @@ The curator works in three places. **Identify** holds every folder a check finds
 
 ## Check the library
 
-**Check the library**, at the top of Home (**Check again** once it has been checked), reads every file's tags, covers and folder, and writes the health report. It changes no file. A check also runs by itself after albums are written or put back, so Home stays current; Jobs shows it with what it follows. Later checks read only what is new or changed, unless an update keeps more about each file: the next check then reads those files once more, and **Check again** says how many.
+**Check the library**, at the top of Home (**Check again** once it has been checked), reads every file's tags, covers and folder, and writes the health report. It changes no file. A check also runs by itself after albums are written or put back, so Home stays current; Jobs shows it with what it follows. Later checks read only what is new or changed, unless an update keeps more about each file: the next check then reads those files once more, and **Check again** says how many. As it reads a file, the check plays its first seconds, without a sound, and looks for its end, so that one that can’t be opened or stops early is known before anything is done with it.
 
 ## Home
 
@@ -48,7 +48,10 @@ Under **Pick a release** and **No match**, **Identify all N again…** looks for
 
 A folder that failed because a service was busy or couldn't be reached is tried again with **Identify**.
 
-**A file that can't be read** is left out, and the rest of its folder is identified. The folder's row says how many there are, and names them once opened. The file stays where it is, untouched. The curator can't repair it: put a new copy from the original source in its place, then check the library again.
+**Files that don't play** are listed under **Don't play**, each with what is wrong with it, such as "Stops early: 2:51 of 4:40 are there":
+- One that can't be read is left out, and the rest of its folder is identified. One that can be read is identified with its album.
+- The files stay where they are, untouched. The curator can't repair them: put a new copy from the original source in their place, then check the library again.
+- **Try them again** plays each once more, from beginning to end.
 
 **Can’t be read** lists all of them. Each is read again as the list opens, and says what is wrong: it is empty, holds only zeros, ends too soon, is another sort of file than its name says, or the disk failed. A disk's failure may pass; the others are in the file. A file that plays but is of a sort that holds no tags, such as bare AAC, says so and stays where it is. **Put them in quarantine…** puts them together in one folder, where you can look at them:
 - It is `Quarantine`, beside the library's folder, unless you choose another outside the libraries. Each file is in a folder named as its album's, and `What is wrong with these files.txt` lists them.
@@ -136,7 +139,7 @@ The **Library** page lists the albums of the library shown that are identified: 
 - **Filters:** **+ Add a condition** narrows the albums shown by what they are (artist, album artist, title, genre, year, folder, format, lossless or lossy, number of tracks, when added: in the last so many minutes, hours, days or weeks, or longer ago than that, and old tags), by their sound (sample rate, bit depth, bit rate, tempo, key and mood: an album counts when one of its tracks does), by what the curator did (cover, lyrics, tempo, key and moods, artist picture, changed by the curator), or by a section of the health report. Every condition must hold; a condition with several values takes any of them. A chip opens its condition to change it, and its × removes it. **Save as…** keeps the conditions under a name in the **Filters** menu of every library, where they can be renamed or deleted; a folder condition only finds albums in the library it was made in. Lyrics, tempo, key, moods and hi-res come from the files themselves: the first check after updating to 0.1.0-rc.8 or later reads every file once more to learn them.
 - **What each album could use** shows as small icons on its card, and in the list's **Could use** column.
 
-**Library's actions,** in one row above the albums, **Could use**: **Rename**, **Covers**, **Clean up**, **Sound**, **Lyrics** and **Artist pictures**, each with how many albums need it. They act on the albums shown, after search and filter; once albums are selected (**Select**), on those, in a panel that stays in view while you select. Each acts only on the albums that need it, and its sheet says first what it will do. **Start** is your go-ahead: each album is written as soon as something is found for it. All six can run at the same time (see [Start, and see what came of it](#start-and-see-what-came-of-it)).
+**Library's actions,** in one row above the albums, **Could use**: **Rename**, **Covers**, **Clean up**, **Sound**, **Lyrics**, **Artist pictures** and **Health check**, each with how many albums need it. They act on the albums shown, after search and filter; once albums are selected (**Select**), on those, in a panel that stays in view while you select. Each acts only on the albums that need it, and its sheet says first what it will do. **Start** is your go-ahead: each album is written as soon as something is found for it. All of them can run at the same time (see [Start, and see what came of it](#start-and-see-what-came-of-it)).
 
 - **Rename:** folder and file names, by the library's names (see [Folder and file names](https://github.com/gcarstoiu/gexis-curator/wiki/Guide-Libraries#folder-and-file-names)). It puts disc folders in one folder, numbering each file by its disc (1-01, 2-01); brings an album's tracks from another album's folder; and gives each album of a folder holding two its own folder. Audio files that fit no track stay where they are. It never goes into a folder that holds another album: it then gets one beside it, such as `2001 - Tide (MP3)`. No tag is touched.
 - **Covers:** the front cover of each album, from the first of your cover sources, in the order set in **Settings → Profiles**, that has one for the release its files name. Embedded in its files and saved as `cover.jpg`.
@@ -144,6 +147,7 @@ The **Library** page lists the albums of the library shown that are identified: 
 - **Sound:** tempo, key, moods and styles (see below).
 - **Lyrics:** from LRCLIB, once turned on in the library's profile (see below).
 - **Artist pictures:** pictures, backgrounds and biographies for the albums' artists (see below).
+- **Health check:** plays every file from beginning to end, without a sound, and writes nothing (see below).
 
 **Edit** asks before it closes with changes that aren't saved; **Cancel** throws them away at once.
 
@@ -192,9 +196,12 @@ Each finding of the health report, on Home, has a button for what can be done ab
 - **Albums without MusicBrainz IDs:** **Identify** for an album not identified yet, **Open Identify** for one that waits there, **Edit** otherwise.
 - **Albums without a front cover:** **Add a cover** opens Edit at the album's folder.
 - **Albums split across folders** hold different tracks of one album; two copies of an album are under **Duplicates** instead. **Put together** asks which folder the album goes into; the other folders' files move there at once. A file whose name is taken is kept as "name (2)". A folder emptied by the move is removed only if nothing else is in it. Not in a library that builds a clean copy: its originals are never moved. Identified as the same release, the parts land in one folder of the copy.
-- **Albums with files that can't be read:** **Choose** reads the file again and says what is wrong with it.
+- **Files that don't play:** **Choose** says what is wrong with the file.
   - **Move it there** puts it in quarantine, as above. Identify has the list of all of them, with one button.
-  - **Leave it:** nothing changes on disk. The file moves to "Albums with files left as they are", where **Flag it again** undoes that. Identifying and editing skip it, so the rest of its album can be identified and edited.
+  - **Leave it, and stop flagging it:** nothing changes on disk. The file moves to "Albums with files left as they are", where **Flag it again** undoes that. Identifying and editing skip one that can't be read, so the rest of its album can be identified and edited; one that can be read stays with its album.
+- **Tracks shorter than on their release,** by 20 seconds or more: a file that was cut without a trace, or another version of the track. **Open the album** shows it.
+- **Artists written in several ways:** albums of one artist whose tags spell the name differently, which players show as different artists. **Use one name** writes one spelling into the albums that have another.
+- **Albums in more than one format:** as when two copies became one album.
 
 Putting folders together changes what an album is, so it is identified again.
 
@@ -231,7 +238,11 @@ A file already there is never replaced, except a picture the curator wrote there
 
 An artist's page shows its **Picture** and **Biography**, each with where it comes from and **Change**: every service's pictures, as Find a picture… shows them, and every biography found, the one shown marked; **Save** makes the ticked ones the ones shown, written again where they were written. **Put back** removes what was written for the artist, in its own folder and in the albums shown with it.
 
-**Find a picture…** on an artist's page asks every source at once for its pictures, and for backgrounds under **Background**, and shows all they offer in one grid, largest first, with each one's size and source; Wikimedia Commons' keep their author and licence. A source without its key or switched off says so. The one chosen is written into the artist's folder at once, and **Put back** on the artist's page removes it; **Upload one** takes a JPEG of your own.
+**Look for**, at the top of **Find a picture…**, changes the name that is looked for. When an artist is several, such as two names joined by "&", each name is a tap away; any other can be typed. MusicBrainz says which artists have that name: pick one, or look by the name alone. What you choose is written for the artist whose page you came from.
+
+**The web** can be searched too, once you set how in Settings → Services and keys. **Or paste a picture's address** takes one you found yourself.
+
+**Find a picture…** on an artist's page asks every source at once for its pictures, and for backgrounds under **Background**, and shows all they offer in one grid, largest first, with each one's size and source; Wikimedia Commons' keep their author and licence. A source without its key or switched off says so. The one chosen is written into the artist's folder at once, and **Put back** on the artist's page removes it; **Upload one** takes a picture of your own. Whatever it was, it is written as JPEG.
 
 ## Tempo, key, moods and styles
 
@@ -251,10 +262,23 @@ What the players show, checked with their default settings:
 
 The analysis is slow: measured on a six-core desktop processor, about 9 seconds of processor time per track with the models, 4 without. **Settings → Sound** sets:
 - **When it runs:** any time, between two times you choose each day, or paused;
-- **Albums at the same time:** each album uses one processor core and, on very long tracks, up to 2.4 GB of memory;
+- **Albums at the same time:** each album uses one processor core. The sheet says how much memory the number you choose takes: 7 at once took 6.5 GB when measured. More than your processor has cores for makes it little faster;
 - **Priority:** lowest, so playing and transcoding on the same server come first, or normal.
 
 It runs beside identifying and writing, which don't wait for it, and carries on after a restart. The **Jobs** page shows it with Pause and Cancel, how many albums it does at once and which, and says when its hours hold it. It takes an album another action is on once that is done. One album asked for from its panel runs at once, whatever the hours.
+
+## Health check
+
+**Health check**, in Library's row of actions and on each album's page, plays every file from beginning to end, without a sound. It finds:
+- files that can't be opened, or stop early;
+- files damaged inside, with where, if the format tells;
+- FLAC files that no longer hold what was recorded: each has a checksum of its music.
+
+It writes nothing. Its sheet lists what doesn't play, with **Put them in quarantine…** and **Show the albums**. Home's health report keeps the list until the files play, or you say to leave them.
+
+Every file is read whole, so a large library takes hours. It can go on beside the other actions, at low priority, and be stopped: what was played stays known, also after the curator writes or renames the files.
+
+What it can't tell: damage inside WAV, AIFF, DSF and WMA files, which players play as noise; and an MP3 that was cut and doesn't say how long it was, unless its release says so.
 
 ## Duplicates
 
@@ -302,7 +326,7 @@ The undo records are kept until they are cleared, in Settings → Undo, which sh
 
 - **Covers**, in Library's panel, finds the front cover of the albums shown or selected, by the release their files name, from the first of your cover sources, in the order set in **Settings → Profiles**, that has one. What it finds shows in its sheet to check and write. From the Cover Art Archive it takes the release's front cover at 1200 pixels, else at 500, used only when its shorter side is at least 500 pixels and its sides differ by at most 5%.
 - **Otherwise** the files keep the cover they have.
-- **Find a cover…**, on an album's page in Library and beside the cover in Edit, asks every source at once: the Cover Art Archive (the release's front, back and booklet, then its release group's front), fanart.tv and TheAudioDB where their keys are set, and the pictures in the album's own folder. All they offer shows in one grid, largest first, each with its size, source and what it is; one smaller than 500 pixels or not square is marked. From an album's panel, **Write this cover** writes the one chosen at once, and the album's Changes can undo it; from Edit, it goes back to Edit and is written with Save. **Upload one** sits beside it.
+- **Find a cover…**, on an album's page in Library and beside the cover in Edit, asks every source at once: the Cover Art Archive (the release's front, back and booklet, then its release group's front), fanart.tv and TheAudioDB where their keys are set, and the pictures in the album's own folder. All they offer shows in one grid, largest first, each with its size, source and what it is; one smaller than 500 pixels or not square is marked. From an album's panel, **Write this cover** writes the one chosen at once, and the album's Changes can undo it; from Edit, it goes back to Edit and is written with Save. **Upload one** sits beside it. The web is asked too, once you set how in Settings → Services and keys.
 - **Where it goes:** the cover is embedded in each file and saved in the album's folder as `cover.jpg` (or `cover.png`). A folder's own cover file is kept, unless the cover comes from the Cover Art Archive.
 
 ## Diagnostics and errors

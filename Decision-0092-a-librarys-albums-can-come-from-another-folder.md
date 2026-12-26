@@ -2,7 +2,7 @@
 
 - **Date:** 2026-12-24
 - **Decided by:** George, on 23 December 2026, in Claude Code, from his findings on rc.24 (paraphrased, not his exact words). The details under "Claude's calls" are Claude's, under [0029](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0029-claude-merges-and-carries-on), for his review.
-- **Status:** Accepted; amends [0004](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0004-library-mode-per-library), [0023](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0023-copies-follow-the-library-they-land-in), [0079](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0079-identify-and-library) and [0090](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0090-folders-are-the-librarys-alone)
+- **Status:** Accepted; amends [0004](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0004-library-mode-per-library), [0023](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0023-copies-follow-the-library-they-land-in), [0079](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0079-identify-and-library-apart) and [0090](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0090-folders-are-the-librarys-alone)
 
 ## Context
 
