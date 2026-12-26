@@ -66,12 +66,16 @@ Settings use the same vocabulary as Gexis Player's:
 | `key` | Lower-case letters, digits and `_`, unique within the plugin. A row called `enabled` is left out: the switch is the curator's own. |
 | `type` | One of the setting types below. |
 | `label` | Shown to the user. |
-| `default` | Fits the type; without one: off, empty, 0, or a choice's first option. |
-| `secret` | `true` for a value never written to a log, and shown to the screens only by its last four characters. |
+| `default` | Fits the type, and `min` and `max` where they are given; without one: off, empty, 0 (or the nearest to 0 that `min` and `max` allow), or a choice's first option. |
+| `min` | Optional, for a `number` only: the lowest value it takes. The curator refuses a lower one and names the range. |
+| `max` | Optional, for a `number` only: the highest value it takes, in the same way. |
+| `secret` | `true` for a value never written to a log, wherever it stands in a line, and shown to the screens only by its last four characters. A text that isn't marked secret is kept out of the log only as a whole word of 4 characters or more, so mark every token and password. |
 | `scope` | One of the scopes below; `global` if left out. |
 | `options` | A `choice` row's values, as strings. |
 | `onlyWhen` | `[key, value]`: shown only while that row of its own, or `enabled`, has that value. |
 | `note` | A line under the label. |
+
+`min` and `max` were added within version 1. A curator from before them refuses a plugin that uses them, as it refuses any field it doesn't know, so its listing in the catalogue has to ask for a curator release that knows them. A value kept from before that no longer fits counts as not set: the plugin gets its default.
 
 ### Setting types
 
@@ -79,7 +83,7 @@ Settings use the same vocabulary as Gexis Player's:
 | --- | --- |
 | `toggle` | `true` or `false` |
 | `text` | a string; an empty one puts the default back |
-| `number` | a number |
+| `number` | a number, from `min` to `max` where they are given |
 | `choice` | one of its `options` |
 
 ### Setting scopes
@@ -162,7 +166,7 @@ Only the curator's own plugins have these, since their code is the curator's:
 | `undo` | Putting albums back finished. |
 | `test` | The user asked for a test message. |
 
-- A notifier may skip events its settings turn off. One that raises isn't asked again for that message. Its last result, sent or failed and why, is shown on its sheet, and a failure on its row.
+- A notifier may skip events its settings turn off. One that raises, or doesn't return within a minute, isn't asked again for that message, and the others get theirs; set time limits of your own on what it asks. Its last result, sent or failed and why, is shown on its sheet, and a failure on its row.
 
 ## Packages
 
@@ -176,7 +180,7 @@ A plugin from the catalogue is a `.tar.gz` with `plugin.json` at its top and the
 | Unpacked | 100 MB |
 | Files | 5000 |
 
-Installed from the catalogue, a plugin's folder is `plugins/<id>`. It arrives switched off. An update replaces the folder and keeps its switch and settings; removing it keeps its settings. An update reaches a worker that is already running only for code that worker hasn't imported yet: a library's worker loads plugins when it starts, and a new one starts when the library next has work after an idle spell. A plugin placed in the folder by hand is listed as added by hand; the screens never update or remove it.
+Installed from the catalogue, a plugin's folder is `plugins/<id>`. It arrives switched off. An update replaces the folder and keeps its switch and settings; removing it switches it off and keeps its settings. An update reaches a worker that is already running only for code that worker hasn't imported yet: a library's worker loads plugins when it starts, and a new one starts when the library next has work after an idle spell. A plugin placed in the folder by hand is listed as added by hand; the screens never update or remove it.
 
 ## The catalogue
 
