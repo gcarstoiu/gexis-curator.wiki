@@ -26,6 +26,8 @@
 - One track in 11 forms, whole, cut, damaged and ending in zeros, 44 files in all, and 50 more from other encoders and with other programs' tags. All damage was found but for what is listed below, and nothing whole was called damaged.
 - 780 freely licensed files of the test music: two were said to stop early. Both do: 280 of 284 seconds and 223 of 364, by their releases on MusicBrainz.
 - Loading took 21 ms a file where it took 15, on the model of a disk array ([0110](https://github.com/gcarstoiu/gexis-curator/wiki/Decision-0110-small-writes-side-by-side)).
+- On the same model, a health check read 1.4 GB in 27 s, about 50 MB a second. Clean up beside it took 0.7 s an album, as it does alone.
+- Three actions at once over 1,007 albums (Health check, Clean up and Rename), the service killed half way and started again: every album was played, renamed and cleaned, and nothing known of a file was lost.
 - The versions checked: `fpcalc` 1.5.1 with FFmpeg 7.1, as in the image, and `flac` 1.5.0.
 
 ## What it doesn't find
